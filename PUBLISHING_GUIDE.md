@@ -4,7 +4,7 @@
 - Making Sense (`making-sense/`): statistics, mathematics, research methods, technical notes, and research explained for general readers. Bangla, English, or paired editions.
 - Debabrata Basu (`making-sense/debabrata-basu/`): English-only long-term personal founding vision; update only when a real milestone occurs.
 - East Bengal Renaissance (`east-bengal-renaissance/`): society, labour, policy, world affairs, history, culture, and public-health issues. Bangla, English, or paired editions.
-- Yellow Journalism (`yellow-journalism/`): US-based independent working-class media; licensing in progress. Its editorial lens draws on dialectical materialism, social democracy, and democratic socialism. It does not endorse political parties or candidates and accepts no corporate funding. Publish reporting, explainers, fact-checks, clearly labeled satire and comedy, and multimedia in Bangla and English.
+- Lokbani — Working People’s Media (`lokbani/`): US-based independent international working-class media house; licensing in progress. Its editorial lens draws on dialectical materialism, social democracy, and democratic socialism. It does not endorse political parties or candidates and accepts no corporate funding. Publish reporting, explainers, fact-checks, clearly labeled satire and comedy, and multimedia in Bangla and English. Yellow Journalism is the satire/comedy desk label, not the newsroom masthead.
 - Probash Watch (`east-bengal-renaissance/probash-watch/`): EBR subsection; maintain dashboard source and public data here only. Follow its UPDATE_POLICY.md.
 - Academic profile (root): biography, CV, research records, publications, teaching, contact; link to full writing rather than reproduce it.
 
