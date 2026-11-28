@@ -26,5 +26,6 @@ Keep drafts outside this public repository until they are suitable for public vi
 | Marxist Vocabulary: Alienation and Alliance Politics in Bangladesh | East Bengal Renaissance | Bangla + English | Published | Review the Bangladesh examples if new evidence or movement cases are added |
 | Marxist Vocabulary: Selected Terms Beginning with P | East Bengal Renaissance | Bangla + English | Published | Review the Bangladesh illustrations if new evidence or interpretations are added |
 | Balkh women’s names in health records: claim, source, and evidence boundaries | Lokbani | Bangla + English | Published | Recheck the primary reporting, evidence limits, and any corrections |
+| An Evidence-Free Counter-Narrative in the Name of Exposing Propaganda | Lokbani | Bangla + English | Published | Recheck source links and add corrections or primary documentation if available |
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 | How AI Models Work: A Statistical Perspective | Making Sense / Biggan Jiggasha | English | Published | Check source links and update if model-training practices materially change |
