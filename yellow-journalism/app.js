@@ -1,0 +1,72 @@
+(() => {
+  const buttons = [...document.querySelectorAll('[data-filter]')];
+  const cards = [...document.querySelectorAll('.story-card')];
+  const search = document.querySelector('#search');
+  const empty = document.querySelector('#empty-state');
+  let category = 'all';
+
+  function updateCards() {
+    const query = search.value.trim().toLocaleLowerCase();
+    let visible = 0;
+    for (const card of cards) {
+      const categoryMatch = category === 'all' || card.dataset.category === category;
+      const textMatch = !query || `${card.dataset.search} ${card.innerText}`.toLocaleLowerCase().includes(query);
+      card.hidden = !(categoryMatch && textMatch);
+      if (!card.hidden) visible++;
+    }
+    empty.hidden = visible > 0;
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      category = button.dataset.filter;
+      for (const item of buttons) {
+        const active = item === button;
+        item.classList.toggle('is-active', active);
+        item.setAttribute('aria-pressed', String(active));
+      }
+      updateCards();
+    });
+  }
+  search.addEventListener('input', updateCards);
+
+  if (new URLSearchParams(location.search).get('lang') === 'en') {
+    const title = document.querySelector('title');
+    const titleObserver = new MutationObserver(() => {
+      if (document.documentElement.dataset.edition === 'en') {
+        applyEnglishPageMetadata();
+        titleObserver.disconnect();
+      }
+    });
+    titleObserver.observe(title, {childList: true, subtree: true, characterData: true});
+    if (document.documentElement.dataset.edition === 'en') {
+      applyEnglishPageMetadata();
+      titleObserver.disconnect();
+    }
+  }
+
+  function applyEnglishPageMetadata() {
+    document.title = 'Yellow Journalism | Free facts for working-class people';
+    const description = 'Independent, working-class media. Free reporting and fact-checks, guided by dialectical materialism, social democracy, and democratic socialism. No party endorsements or corporate funding.';
+    document.querySelector('meta[name="description"]')?.setAttribute('content', description);
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', 'Yellow Journalism — Free facts for working-class people');
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', description);
+    for (const link of document.querySelectorAll('a[href*="/reuse-privacy.html"], .site-policy-footer a[href*="/accessibility.html"]')) {
+      link.href = link.href.replace('?lang=bn', '?lang=en');
+    }
+  }
+
+  document.querySelector('#share-link').addEventListener('click', async event => {
+    event.preventDefault();
+    const message = document.documentElement.lang.startsWith('en')
+      ? 'Yellow Journalism — Free facts for working-class people'
+      : 'Yellow Journalism — শ্রমজীবী মানুষের জন্য বিনামূল্যে যাচাই করা তথ্য';
+    try {
+      if (navigator.share) await navigator.share({title: document.title, text: message, url: location.href});
+      else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(location.href);
+        event.currentTarget.textContent = document.documentElement.lang.startsWith('en') ? 'Link copied' : 'লিংক কপি হয়েছে';
+      } else location.hash = 'top';
+    } catch {}
+  });
+})();
