@@ -3,6 +3,13 @@
   const cards = [...document.querySelectorAll('.story-card')];
   const search = document.querySelector('#search');
   const empty = document.querySelector('#empty-state');
+  const articleLinks = [...document.querySelectorAll('[data-bn-href][data-en-href]')];
+  function syncArticleLinks() {
+    const edition = document.documentElement.dataset.edition || document.documentElement.lang;
+    for (const link of articleLinks) link.href = edition === 'en' ? link.dataset.enHref : link.dataset.bnHref;
+  }
+  syncArticleLinks();
+  new MutationObserver(syncArticleLinks).observe(document.documentElement, {attributes: true, attributeFilter: ['data-edition', 'lang']});
   let category = 'all';
 
   function updateCards() {
