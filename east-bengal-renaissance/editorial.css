@@ -75,3 +75,6 @@ body{font-family:"Noto Sans Bengali","Hind Siliguri","Nirmala UI",Vrinda,system-
 .heritage article{font-size:19px;line-height:1.95}
 .heritage article p,.heritage article li{line-height:1.95}
 .heritage-head nav{gap:.75rem 1.1rem}
+
+.article-body{font-size:19px;line-height:1.95}
+.article-body h1,.article-body h2,.article-body h3{letter-spacing:normal}
