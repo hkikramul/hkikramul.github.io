@@ -4,8 +4,8 @@
 - Making Sense: https://hkikramul.github.io/making-sense/
 - Debabrata Basu founding vision (English): https://hkikramul.github.io/making-sense/debabrata-basu/
 - East Bengal Renaissance: https://hkikramul.github.io/east-bengal-renaissance/
-- Lokbani — Working People’s Media: https://hkikramul.github.io/lokbani/
-- Yellow Journalism is the clearly labeled satire and comedy desk within Lokbani.
+- The Commons Wire — independent grassroots media for working people: https://hkikramul.github.io/lokbani/
+- Yellow Journalism is the clearly labeled satire and comedy desk within The Commons Wire.
 - Probash Watch, an EBR subsection: https://hkikramul.github.io/east-bengal-renaissance/probash-watch/
 
 Maintain these GitHub Pages sites in this repository. Do not create duplicate hosted websites. See PUBLISHING_GUIDE.md for ownership, languages, redirects, editing and the maintenance routine; PUBLISHING_QUEUE.md is the single editorial queue. Old public HTML URLs remain forwarding pages.
