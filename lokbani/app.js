@@ -53,10 +53,10 @@
   }
 
   function applyEnglishPageMetadata() {
-    document.title = 'Lokbani | Free facts for working-class people';
-    const description = 'Independent, working-class media. Free reporting and fact-checks, guided by dialectical materialism, social democracy, and democratic socialism. No party endorsements or corporate funding.';
+    document.title = 'The Commons Wire | Grassroots media for working people';
+    const description = 'Independent, grassroots multimedia journalism for working people. Community-led coverage, transparent verification and corrections, and reader support in development. No party endorsements, corporate funding, or PAC money.';
     document.querySelector('meta[name="description"]')?.setAttribute('content', description);
-    document.querySelector('meta[property="og:title"]')?.setAttribute('content', 'Lokbani — Free facts for working-class people');
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', 'The Commons Wire — news from the ground up');
     document.querySelector('meta[property="og:description"]')?.setAttribute('content', description);
     for (const link of document.querySelectorAll('a[href*="/reuse-privacy.html"], .site-policy-footer a[href*="/accessibility.html"]')) {
       link.href = link.href.replace('?lang=bn', '?lang=en');
@@ -66,8 +66,8 @@
   document.querySelector('#share-link').addEventListener('click', async event => {
     event.preventDefault();
     const message = document.documentElement.lang.startsWith('en')
-      ? 'Lokbani — Free facts for working-class people'
-      : 'Lokbani — শ্রমজীবী মানুষের জন্য বিনামূল্যে যাচাই করা তথ্য';
+      ? 'The Commons Wire — news from the ground up'
+      : 'The Commons Wire — শ্রমজীবী মানুষের জন্য মাটি থেকে উঠে আসা সংবাদ';
     try {
       if (navigator.share) await navigator.share({title: document.title, text: message, url: location.href});
       else if (navigator.clipboard) {
