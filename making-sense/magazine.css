@@ -155,3 +155,64 @@ body:has(.wrap)>footer .wrap{padding-inline:0}
 .article-page{display:block;max-width:980px}
 .article-page>h1,.article-page>.eyebrow,.article-page>.intro,.article-page>.micro,.article-page>.takeaway,.article-page>.contents{max-width:860px}
 .article-page>figure,.article-page>.graphic,.article-page>.wide-figure{width:100%;max-width:980px}
+
+/* Biggan Jiggasha magazine layout: image-led feature and compact story rail. */
+.wrap{width:min(1560px,94vw)}
+.wrap .strip{font-size:.76rem;padding:8px 0}
+.wrap .mast{padding:14px 0 13px;gap:16px}
+.wrap .mast h1{font-size:clamp(38px,4vw,58px);line-height:1.18}
+.wrap .latin{font-size:.9rem;letter-spacing:.1em}
+.wrap nav{padding:10px 0;font-size:.84rem}
+.wrap .lead{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:0;align-items:stretch;margin:28px 0 44px;padding:0;background:#1e302d;border:0;color:#fff;min-height:440px}
+.wrap .lead>div{align-self:center;padding:clamp(25px,4vw,64px)}
+.wrap .lead .rubric{color:#c3d5c8;font-size:.72rem;letter-spacing:.11em}
+.wrap .lead h2{font-size:clamp(2rem,3.2vw,3.25rem);line-height:1.36;color:#fff;margin-bottom:18px}
+.wrap .lead h2 a{color:inherit;text-decoration:none}
+.wrap .lead>div>p:not(.rubric){color:#e2e8e2;font-size:1rem;line-height:1.85}
+.wrap .lead .read{color:#fff;border-color:#c4d5c9}
+.wrap .lead>div>p:last-child a{font-size:.86rem;color:#e6ece7}
+.wrap .lead .lead-media{position:relative;align-self:stretch;margin:0;padding:0;border:0;min-height:440px;background:#d9e1d8}
+.wrap .lead-media img{display:block;width:100%;height:100%;min-height:440px;object-fit:cover;object-position:center}
+.wrap .lead-media figcaption{position:absolute;right:14px;bottom:12px;color:#fff;background:#172420b8;padding:5px 10px;font-size:.68rem}
+.story-rail{padding:0 0 46px!important;border-top:0!important}
+.rail-head{display:flex;justify-content:space-between;align-items:end;border-bottom:2px solid var(--science-ink);padding:0 0 12px;margin-bottom:0;gap:18px}
+.rail-head .eyebrow{margin:0 0 3px;color:var(--science-warm);font-size:.69rem;letter-spacing:.1em}
+.rail-head h2{font:700 clamp(1.55rem,2.2vw,2.1rem)/1.35 Bengal,Georgia,serif;margin:0}
+.rail-head>a{font:600 .82rem/1.5 system-ui,sans-serif;text-decoration:none;color:var(--science-accent);white-space:nowrap}
+.story-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--science-line)}
+.story-card{min-width:0;border-right:1px solid var(--science-line);padding:18px 18px 22px}
+.story-card:first-child{padding-left:0}
+.story-card:last-child{border-right:0;padding-right:0}
+.story-art{display:block;overflow:hidden;background:#edf1ed;aspect-ratio:1.75}
+.story-art svg{width:100%;height:100%;display:block;transition:transform .25s ease}
+.story-art:hover svg{transform:scale(1.035)}
+.story-copy{padding-top:12px}
+.story-label{font:700 .68rem/1.5 system-ui,sans-serif;letter-spacing:.06em;color:var(--science-warm);margin:0 0 7px}
+.story-copy h3{font:700 clamp(1.05rem,1.3vw,1.28rem)/1.55 Bengal,Georgia,serif;margin:0 0 7px}
+.story-copy h3 a{text-decoration:none}
+.story-copy>p:last-child{font:400 .8rem/1.75 Bengal,Georgia,serif;color:var(--science-muted);margin:0}
+.wrap #topics{padding-top:26px}
+@media(max-width:900px){
+ .wrap .lead{grid-template-columns:1fr 1fr}
+ .wrap .lead h2{font-size:clamp(1.8rem,4vw,2.7rem)}
+ .story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .story-card:nth-child(2){border-right:0;padding-right:0}
+ .story-card:nth-child(3){padding-left:0}
+ .story-card:nth-child(3),.story-card:nth-child(4){border-top:1px solid var(--science-line)}
+}
+@media(max-width:620px){
+ .wrap{width:92vw}
+ .wrap .mast{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+ .wrap .mast h1{font-size:clamp(36px,9vw,48px)}
+ .wrap .latin{font-size:.68rem}
+ .wrap .lead{grid-template-columns:1fr;margin:20px 0 32px}
+ .wrap .lead>div{padding:24px 22px 18px}
+ .wrap .lead h2{font-size:2rem;line-height:1.5}
+ .wrap .lead .lead-media,.wrap .lead-media img{min-height:0}
+ .wrap .lead-media img{aspect-ratio:1.45}
+ .story-grid{grid-template-columns:1fr}
+ .story-card,.story-card:first-child,.story-card:nth-child(2),.story-card:nth-child(3),.story-card:last-child{padding:15px 0;border-right:0;border-top:1px solid var(--science-line)}
+ .story-card:first-child{border-top:0}
+ .story-art{aspect-ratio:1.8}
+}
+@media(prefers-reduced-motion:reduce){.story-art svg{transition:none}}
