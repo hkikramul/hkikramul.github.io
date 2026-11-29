@@ -216,3 +216,43 @@ body:has(.wrap)>footer .wrap{padding-inline:0}
  .story-art{aspect-ratio:1.8}
 }
 @media(prefers-reduced-motion:reduce){.story-art svg{transition:none}}
+
+/* Quanta-inspired editorial hierarchy, adapted for Biggan Jiggasha's own identity. */
+.wrap .mast{align-items:center}
+.wrap nav{justify-content:flex-start;gap:clamp(15px,2.2vw,31px);padding-block:12px;border-bottom:1px solid #b9c5bd}
+.wrap nav a{font-size:.83rem}
+.wrap .lead{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);min-height:470px}
+.wrap .lead .lead-media,.wrap .lead-media img{min-height:470px}
+.rail-head{border-bottom:1px solid var(--science-line)}
+.rail-head h2{font-size:clamp(1.65rem,2.45vw,2.3rem)}
+.story-grid{grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:0;gap:0}
+.story-card:first-child{grid-column:span 2;padding-inline:0 22px}
+.story-card:nth-child(2){padding-inline:22px}
+.story-card:nth-child(3){padding-inline:22px}
+.story-card:nth-child(4){padding-inline:22px 0;border-right:0}
+.story-card:first-child .story-art{aspect-ratio:1.58}
+.story-card:not(:first-child) .story-art{aspect-ratio:1.27}
+.story-card:not(:first-child) .story-copy h3{font-size:clamp(1rem,1.18vw,1.18rem);line-height:1.5}
+.story-copy h3 a:hover{color:var(--science-accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.wrap #topics .section-title{font-size:clamp(1.65rem,2.4vw,2.2rem)}
+.wrap .desk{border-top-color:#304b40}
+.wrap .desk h3{font-size:1.27rem}
+@media(max-width:900px){
+ .wrap .lead{grid-template-columns:1fr 1fr}
+ .wrap .lead .lead-media,.wrap .lead-media img{min-height:400px}
+ .story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .story-card:first-child{grid-column:span 2;padding:18px 0 22px;border-right:0}
+ .story-card:nth-child(2){padding:18px 18px 22px 0}
+ .story-card:nth-child(3){padding:18px 0 22px 18px}
+ .story-card:nth-child(4){grid-column:span 2;padding:18px 0 22px;border-top:1px solid var(--science-line)}
+ .story-card:not(:first-child) .story-art{aspect-ratio:1.75}
+}
+@media(max-width:620px){
+ .wrap nav{gap:6px 16px}
+ .wrap .lead{grid-template-columns:1fr}
+ .wrap .lead .lead-media,.wrap .lead-media img{min-height:0}
+ .story-grid{grid-template-columns:1fr}
+ .story-card:first-child,.story-card:nth-child(2),.story-card:nth-child(3),.story-card:nth-child(4){grid-column:auto;padding:15px 0;border-right:0;border-top:1px solid var(--science-line)}
+ .story-card:first-child{border-top:0}
+ .story-card:not(:first-child) .story-art,.story-card:first-child .story-art{aspect-ratio:1.8}
+}
