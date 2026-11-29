@@ -256,3 +256,6 @@ body:has(.wrap)>footer .wrap{padding-inline:0}
  .story-card:first-child{border-top:0}
  .story-card:not(:first-child) .story-art,.story-card:first-child .story-art{aspect-ratio:1.8}
 }
+
+/* Gini feature poster: preserve the complete portrait graphic. */
+.paper .gini-poster img{aspect-ratio:4/5;object-fit:contain;max-height:960px;background:#f8f7f1}
