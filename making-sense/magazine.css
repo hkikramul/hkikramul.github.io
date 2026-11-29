@@ -150,3 +150,8 @@ body:has(.wrap)>footer .wrap{padding-inline:0}
  .article-page section{padding:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Article body stays in a comfortable reading column; diagrams can use the full column. */
+.article-page{display:block;max-width:980px}
+.article-page>h1,.article-page>.eyebrow,.article-page>.intro,.article-page>.micro,.article-page>.takeaway,.article-page>.contents{max-width:860px}
+.article-page>figure,.article-page>.graphic,.article-page>.wide-figure{width:100%;max-width:980px}
