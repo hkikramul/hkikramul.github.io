@@ -1,5 +1,6 @@
 (() => {
 'use strict';
+if(location.pathname.startsWith('/east-bengal-renaissance/')||location.pathname.startsWith('/making-sense/'))return;
 const bn=document.documentElement.lang.startsWith('bn'), t=(b,e)=>bn?b:e;
 const safeGet=(k,f)=>{try{return localStorage.getItem(k)||f}catch{return f}},safeSet=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 const panel=document.createElement('details');panel.className='site-tools';panel.id='reading-tools';
