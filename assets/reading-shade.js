@@ -1,6 +1,7 @@
 /* Shared display algorithm, used by every publication. Coordinates stay in memory. */
 (() => {
   'use strict';
+if(location.pathname.startsWith('/east-bengal-renaissance/')||location.pathname.startsWith('/making-sense/'))return;
   const KEY = 'site-display-mode';
   const get = (key, fallback) => { try { return localStorage.getItem(key) || fallback; } catch { return fallback; } };
   const set = (key, value) => { try { localStorage.setItem(key, value); } catch {} };
