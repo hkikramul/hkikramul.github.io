@@ -9,3 +9,8 @@
 .article-page th,.article-page td{padding:10px 13px;border-bottom:1px solid #d9e2de;text-align:start}
 .article-page th{background:#edf2ee}
 @media(max-width:600px){.article-page figure{margin:1.5rem 0}.article-page figcaption{font-size:.8rem}}
+
+/* Bengali long-form reading defaults */
+.article-page{font-family:"Noto Sans Bengali","Hind Siliguri","Nirmala UI",Vrinda,system-ui,sans-serif;font-size:18px;line-height:1.9}
+.article-page h1,.article-page h2,.article-page h3{letter-spacing:normal}
+.article-page p,.article-page li{font-size:1.08rem;line-height:1.95}
