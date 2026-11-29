@@ -1,6 +1,5 @@
-@font-face{font-family:Bengal;src:url(fonts/bengali-serif.woff) format("woff");font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;background:#f8f7f1;color:#162f27;font:18px/1.65 Bengal,Georgia,serif}
+body{margin:0;background:#f8f7f1;color:#162f27;font:18px/1.85 "Noto Sans Bengali","Hind Siliguri","Nirmala UI",Vrinda,system-ui,sans-serif}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{color:#247658}a:focus-visible,summary:focus-visible{outline:3px solid #368467;outline-offset:4px}
 .wrap{width:min(1160px,92vw);margin:auto}.strip,nav,.rubric,figcaption,footer,.latin,.read{font-family:system-ui,sans-serif}
 .strip{display:flex;justify-content:space-between;gap:10px;padding:10px 0;font-size:.84rem;border-bottom:1px solid #98a89a}
@@ -259,3 +258,9 @@ body:has(.wrap)>footer .wrap{padding-inline:0}
 
 /* Gini feature poster: preserve the complete portrait graphic. */
 .paper .gini-poster img{aspect-ratio:4/5;object-fit:contain;max-height:960px;background:#f8f7f1}
+
+/* Bengali reading defaults */
+body{font-family:"Noto Sans Bengali","Hind Siliguri","Nirmala UI",Vrinda,system-ui,sans-serif;font-size:18px;line-height:1.85}
+h1,h2,h3,h4,.mast h1{letter-spacing:normal}
+.lead h2{line-height:1.45}
+.lead p,.story-copy p,.desk p{line-height:1.9}
