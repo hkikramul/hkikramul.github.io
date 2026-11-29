@@ -100,3 +100,53 @@ body:has(.wrap)>footer a{color:#fff}
  .wrap .paper h3{margin-top:2em}
  .wrap .paper figure{margin:1.5em 0;padding:11px}
 }
+
+/* Editorial refresh: clearer hierarchy, responsive science-desk illustrations, and readable long-form pages. */
+.wrap .strip{padding-block:11px;color:#455b55}
+.wrap .mast{padding-block:27px 22px}
+.wrap .mast h1{font-size:clamp(48px,7vw,84px);line-height:1.22}
+.wrap nav{border-bottom:3px double var(--science-ink);padding-block:13px}
+.wrap .lead{grid-template-columns:minmax(0,1.08fr) minmax(290px,.92fr);margin-block:38px 62px;padding:clamp(24px,4.3vw,54px);background:linear-gradient(128deg,#f2f6f2 0%,#f3f4ee 100%);border-top:4px solid var(--science-accent);border-radius:0}
+.wrap .lead h2{font-size:clamp(2.1rem,4.2vw,3.6rem);line-height:1.34}
+.wrap .lead figure{padding:0;background:#e7eee9;border:1px solid #cedbd2;box-shadow:none}
+.wrap .lead figure svg{min-height:220px}
+.wrap .lead figcaption{padding:0 14px 13px}
+.wrap #topics{border-top:3px double var(--science-ink);padding-top:24px}
+.wrap .departments{gap:0;border-block:1px solid var(--science-line)}
+.wrap .desk{padding:23px 22px 20px;border:0;border-right:1px solid var(--science-line);border-top:4px solid var(--science-accent);box-shadow:none;background:#fff}
+.wrap .desk:last-child{border-right:0}
+.wrap .desk-art{margin:0 0 17px;overflow:hidden;background:#edf1ee}
+.wrap .desk-art svg{display:block;width:100%;height:auto;aspect-ratio:3.15;object-fit:cover}
+.wrap .desk-art figcaption{font-size:.72rem;line-height:1.55;margin:0;padding:8px 10px 10px;background:#fafbf8}
+.wrap .desk h3{font-size:1.32rem;margin-bottom:15px}
+.wrap .desk li{font-size:.9rem;line-height:1.7;padding:9px 0}
+.wrap .notes{margin-top:38px;gap:0;border-top:3px double var(--science-ink)}
+.wrap .notes section{background:transparent;border:0;border-right:1px solid var(--science-line);padding:24px 28px 24px 0}
+.wrap .notes section+section{padding-left:28px;border-right:0}
+body:has(.wrap)>footer{padding-block:29px;border-top:3px double #71847a}
+body:has(.wrap)>footer .wrap{padding-inline:0}
+.article-page{max-width:1200px;display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,320px);column-gap:clamp(42px,7vw,100px);align-items:start}
+.article-page>*{grid-column:1}
+.article-page h1,.article-page>.eyebrow,.article-page>.intro,.article-page>.micro,.article-page>.takeaway,.article-page>.contents,.article-page>figure,.article-page>.graphic,.article-page>.wide-figure{grid-column:1/-1}
+.article-page h1{max-width:1000px;font-size:clamp(2.5rem,5vw,4rem);line-height:1.28}
+.article-page>.intro{max-width:880px;font-size:1.3rem;color:#43555d}
+.article-page>.takeaway,.article-page>.contents{max-width:880px;border-inline-start:4px solid var(--science-accent);background:#f0f4ef;padding:22px 26px}
+.article-page figure,.article-page .figure,.article-page .graphic{margin:2rem 0 2.4rem;padding:0}
+.article-page figure img,.article-page figure svg,.article-page .figure img,.article-page .graphic svg{display:block;width:100%;height:auto}
+.article-page figure img,.article-page figure svg{background:#eef2ed}
+.article-page figcaption,.article-page .caption{max-width:900px;padding:10px 0;border-bottom:1px solid var(--science-line);color:var(--science-muted);font-size:.83rem}
+.article-page blockquote{margin:2rem 0;padding:20px 26px;border-inline-start:4px solid var(--science-warm);background:#f8f2eb;font-size:1.1rem}
+.article-page table{width:100%;border-collapse:collapse;display:block;overflow-x:auto;margin:1.5rem 0}
+.article-page th,.article-page td{padding:11px 14px;border-bottom:1px solid var(--science-line);text-align:start}
+.article-page th{background:#edf2ee}
+.article-page section{max-width:820px;padding:0;margin:2.5rem 0}
+@media(max-width:800px){
+ .wrap .departments{grid-template-columns:1fr;border-top:0}
+ .wrap .desk{border-right:0;border-bottom:1px solid var(--science-line);padding:20px 0}
+ .wrap .desk-art svg{aspect-ratio:3.4}
+ .wrap .notes{grid-template-columns:1fr}
+ .wrap .notes section,.wrap .notes section+section{padding:22px 0;border-right:0;border-bottom:1px solid var(--science-line)}
+ .article-page{display:block;padding:42px 22px}
+ .article-page section{padding:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
