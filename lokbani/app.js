@@ -28,20 +28,20 @@
     document.querySelector('meta[name="description"]')?.setAttribute('content', description);
     document.querySelector('meta[property="og:title"]')?.setAttribute('content', 'The Commons Wire — News from the ground up');
     document.querySelector('meta[property="og:description"]')?.setAttribute('content', description);
+    for (const link of document.querySelectorAll('a[href*="reuse-privacy.html"], a[href*="accessibility.html"]')) {
+      link.href = link.href.replace(/\\?lang=(bn|en)$/, '?lang=en');
+    }
   }
   if (new URLSearchParams(location.search).get('lang') === 'en') {
-    const title = document.querySelector('title');
-    const titleObserver = new MutationObserver(() => {
-      if (document.documentElement.dataset.edition === 'en') {
+    const applyWhenEnglish = () => {
+      if (document.documentElement.dataset.edition === 'en' || document.documentElement.lang.startsWith('en')) {
         applyEnglishPageMetadata();
-        titleObserver.disconnect();
       }
-    });
-    titleObserver.observe(title, {childList: true, subtree: true, characterData: true});
-    if (document.documentElement.dataset.edition === 'en') {
-      applyEnglishPageMetadata();
-      titleObserver.disconnect();
-    }
+    };
+    const metadataObserver = new MutationObserver(applyWhenEnglish);
+    metadataObserver.observe(document.documentElement, {attributes: true, attributeFilter: ['data-edition', 'lang']});
+    metadataObserver.observe(document.querySelector('title'), {childList: true, subtree: true, characterData: true});
+    applyWhenEnglish();
   }
 
   document.querySelector('#share-link')?.addEventListener('click', async event => {
