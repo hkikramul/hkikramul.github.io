@@ -1,6 +1,7 @@
 /* Translates text in-place: the same DOM, styles, illustrations and reading order in both editions. */
 (() => {
 'use strict';
+if(location.pathname.startsWith('/east-bengal-renaissance/')||location.pathname.startsWith('/making-sense/'))return;
 const params=new URLSearchParams(location.search);
 const lockedEnglish=location.pathname.startsWith('/making-sense/debabrata-basu/')||(!location.pathname.startsWith('/making-sense/')&&!location.pathname.startsWith('/east-bengal-renaissance/')&&!document.documentElement.dataset.translationBn);
 const lang=lockedEnglish?'en':(params.get('lang')||document.documentElement.lang||'en');
