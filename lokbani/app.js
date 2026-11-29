@@ -29,7 +29,7 @@
     document.querySelector('meta[property="og:title"]')?.setAttribute('content', 'The Commons Wire — News from the ground up');
     document.querySelector('meta[property="og:description"]')?.setAttribute('content', description);
     for (const link of document.querySelectorAll('a[href*="reuse-privacy.html"], a[href*="accessibility.html"]')) {
-      link.href = link.href.replace(/\\?lang=(bn|en)$/, '?lang=en');
+      link.href = link.href.replace(/\?lang=(bn|en)$/, '?lang=en');
     }
   }
   if (new URLSearchParams(location.search).get('lang') === 'en') {
