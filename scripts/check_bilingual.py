@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Validate paired Bangla/English editions of changed editorial HTML files."""
+import os
+import re
+import subprocess
+import sys
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+
+ROOT = Path.cwd()
+SCOPES = sys.argv[1].split(",")
+BASE, HEAD = sys.argv[2:4]
+
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__()
+        self.lang = ""
+        self.canonical = ""
+        self.alternate = {}
+        self.links = []
+        self.article = False
+        self.feed(path.read_text(encoding="utf-8"))
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "html":
+            self.lang = a.get("lang", "")
+        elif tag == "article":
+            self.article = True
+        elif tag == "a":
+            self.links.append(a.get("href", ""))
+        elif tag == "link":
+            rel = a.get("rel", "").split()
+            if "canonical" in rel:
+                self.canonical = a.get("href", "")
+            if "alternate" in rel and a.get("hreflang"):
+                self.alternate[a["hreflang"]] = a.get("href", "")
+
+def scoped(p):
+    return any(s == "." or p.startswith(s.rstrip("/") + "/") for s in SCOPES)
+
+def points_to(href, page, target):
+    if not href:
+        return False
+    u = urlsplit(href)
+    if not u.path:
+        return False
+    path = unquote(u.path)
+    if u.netloc:
+        return path.rstrip("/") == "/" + target.as_posix()
+    candidate = Path(path.lstrip("/")) if path.startswith("/") else page.parent / path
+    return Path(os.path.normpath(candidate)) == target
+
+if not BASE or set(BASE) == {"0"}:
+    # Initial push: inspect the files in the tip commit rather than the legacy archive.
+    changed = subprocess.check_output(["git","diff-tree","--root","--no-commit-id","--name-only","-r",HEAD], text=True).splitlines()
+else:
+    changed = subprocess.check_output(["git","diff","--name-only","--diff-filter=AMR",BASE,HEAD], text=True).splitlines()
+
+pairs = set()
+for filename in changed:
+    p = Path(filename)
+    if not scoped(filename) or p.suffix != ".html" or p.name in {"index.html","404.html"} or not p.is_file():
+        continue
+    if not Page(p).article:
+        continue
+    stem = p.stem.removesuffix("-en")
+    pairs.add(p.parent / stem)
+
+errors = []
+for stem in sorted(pairs):
+    bn = stem.with_name(stem.name + ".html")
+    en = stem.with_name(stem.name + "-en.html")
+    for path, lang, other in [(bn,"bn",en),(en,"en",bn)]:
+        if not path.is_file():
+            errors.append(f"Missing {lang} edition: {path}")
+            continue
+        page = Page(path)
+        if page.lang != lang:
+            errors.append(f"{path}: expected html lang={lang}")
+        if not points_to(page.canonical, path, path):
+            errors.append(f"{path}: missing or incorrect self canonical")
+        for code, target in [("bn",bn),("en",en)]:
+            if not points_to(page.alternate.get(code,""), path, target):
+                errors.append(f"{path}: missing or incorrect hreflang={code}")
+        if not any(points_to(href,path,other) for href in page.links):
+            errors.append(f"{path}: missing reciprocal edition link to {other}")
+if errors:
+    print("\n".join(errors))
+    sys.exit(1)
+print(f"Bilingual structure verified for {len(pairs)} changed article pair(s). Translation quality and index links still require editorial review.")
