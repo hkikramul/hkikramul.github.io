@@ -1,0 +1,27 @@
+{
+  "id": "/making-sense/",
+  "start_url": "/making-sense/",
+  "scope": "/making-sense/",
+  "name": "বিজ্ঞানজিজ্ঞাসা | Biggan Jiggasha",
+  "short_name": "বিজ্ঞানজিজ্ঞাসা",
+  "description": "বিজ্ঞান, গবেষণা ও জীববৈচিত্র্য",
+  "lang": "bn",
+  "dir": "ltr",
+  "display": "standalone",
+  "background_color": "#faf9f3",
+  "theme_color": "#173e55",
+  "icons": [
+    {
+      "src": "/making-sense/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/making-sense/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

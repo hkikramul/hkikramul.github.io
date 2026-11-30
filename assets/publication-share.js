@@ -50,3 +50,4 @@ article.append(bottom);
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+(()=>{if(!window.__publicationApp&&!document.querySelector('script[src="/assets/publication-app.js"]')){const s=document.createElement('script');s.src='/assets/publication-app.js';s.defer=true;document.head.append(s);}})();
