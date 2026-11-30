@@ -27,10 +27,21 @@ box.append(field,row);
 const direct=el('div','publication-share-row');
 for(const [name,href] of services.slice(0,5)){const a=el('a','publication-share-button',name);a.href=href;a.target='_blank';a.rel='noopener noreferrer';direct.append(a);}
 box.append(direct);
+const publishing=el('div','publication-share-publishing');
+publishing.append(el('div','publication-share-heading',t('আন্তর্জাতিক লেখালেখি ও প্রকাশনা প্ল্যাটফর্ম','Writing & publishing platforms')));
+const pubrow=el('div','publication-share-row');
+const platforms=[['Medium','https://medium.com/new-story'],['Quora','https://www.quora.com/'],['Substack Notes','https://substack.com/notes'],['WordPress','https://wordpress.com/posts'],['Blogger','https://www.blogger.com/']];
+for(const [name,href] of platforms){
+ const a=el('a','publication-share-button',name+' ↗');a.href=href;a.target='_blank';a.rel='noopener noreferrer';
+ a.setAttribute('aria-label',t(name+' খুলুন — লেখা ও লিংক কপি করে পেস্ট করুন','Open '+name+' — paste the copied article details'));
+ pubrow.append(a);
+}
+publishing.append(button(t('প্রকাশনার জন্য শিরোনাম, সারাংশ ও লিংক কপি','Copy title, summary & link for publishing'),()=>copy(shareText)),pubrow,el('p','publication-share-note',t('প্রথমে কপি করুন, তারপর প্ল্যাটফর্ম খুলে নিজের পোস্ট, নোট বা উত্তরে পেস্ট করুন। প্রয়োজন হলে সাইন ইন করুন। পূর্ণ লেখা পুনঃপ্রকাশের আগে অনুমতি নিশ্চিত করুন।','Copy first, then open a platform and paste into your own post, note or answer. Sign in if required. Obtain permission before republishing the full article.')));
+box.append(publishing);
 const more=el('details','publication-share-more');more.append(el('summary','',t('আরও মাধ্যম ও লেখালেখি','More platforms & writing')));
 const extra=el('div','publication-share-row');for(const [name,href] of services.slice(5)){const a=el('a','publication-share-button',name);a.href=href;if(/^https:/.test(href)){a.target='_blank';a.rel='noopener noreferrer';}extra.append(a);}
 extra.append(button(t('উদ্ধৃতির লিংক কপি','Copy citation link'),()=>copy(title+' — '+(location.pathname.startsWith('/making-sense/')?'Biggan Jiggasha':'East Bengal Renaissance')+'. '+link)));
-more.append(extra,el('p','publication-share-note',t('Instagram, Messenger, Signal, Mastodon, Substack Notes, Medium ও অন্যান্য মাধ্যমে পাঠাতে ফোনের Share মেনু ব্যবহার করুন, অথবা লিংক/সারাংশ কপি করে পেস্ট করুন।','For Instagram, Messenger, Signal, Mastodon, Substack Notes, Medium and other apps, use your device’s share menu or paste the copied link/summary.')));box.append(more,status);return box;
+more.append(extra,el('p','publication-share-note',t('Instagram, Messenger, Signal, Mastodon ও অন্যান্য মাধ্যমে পাঠাতে ফোনের Share মেনু ব্যবহার করুন, অথবা লিংক/সারাংশ কপি করে পেস্ট করুন।','For Instagram, Messenger, Signal, Mastodon and other apps, use your device’s share menu or paste the copied link/summary.')));box.append(more,status);return box;
 }
 for(const old of root.querySelectorAll('.share-tools')){old.hidden=true;old.setAttribute('aria-hidden','true');}
 const top=panel('top'),bottom=panel('bottom');
