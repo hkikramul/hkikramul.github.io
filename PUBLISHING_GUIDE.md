@@ -1,9 +1,9 @@
 # One publishing system
 
 ## Permanent homes
-- Making Sense (`making-sense/`): statistics, mathematics, research methods, technical notes, and research explained for general readers. Bangla, English, or paired editions.
+- Making Sense (`making-sense/`): popular science and research explainers, with a primary focus on biology and life sciences, ecology, environment, health, sustainability, and meditation research. Statistics, mathematics, and technology support these questions. Bangla, English, or paired editions.
 - Debabrata Basu (`making-sense/debabrata-basu/`): English-only long-term personal founding vision; update only when a real milestone occurs.
-- East Bengal Renaissance (`east-bengal-renaissance/`): society, labour, policy, world affairs, history, culture, and public-health issues. Bangla, English, or paired editions.
+- East Bengal Renaissance (`east-bengal-renaissance/`): East Bengal’s land, rivers, Sundarbans, coastal life, sustainable agriculture, folk music and culture, ancient Bengal, colonialism and anticolonial resistance, society, labour, policy, world affairs, and public health. Bangla, English, or paired editions.
 - The Commons Wire (`lokbani/`): U.S.-based independent international digital newsroom for working people. Its editorial approach is grassroots and participatory, aiming to keep decision-making from becoming concentrated and to build coverage from community questions and workers’ experiences. Its lens draws on dialectical materialism, social democracy, and democratic socialism. It endorses no party or candidate; it plans a transparent reader-donation model and will accept no corporate, PAC, or party funding. Publish reporting, explainers, fact-checks, clearly labeled satire and comedy, and multimedia in Bangla and English. Yellow Journalism is the satire/comedy desk label, not the newsroom masthead.
 - Probash Watch (`east-bengal-renaissance/probash-watch/`): EBR subsection; maintain dashboard source and public data here only. Follow its UPDATE_POLICY.md.
 - Academic profile (root): biography, CV, research records, publications, teaching, contact; link to full writing rather than reproduce it.
