@@ -23,3 +23,5 @@ Public notices and source links: /reuse-privacy.html and /east-bengal-renaissanc
 - `making-sense/images/history-mathematics-tangent-circles.webp` — Original Biggan Jiggasha mathematical illustration. Default original-content terms.
 
 - `making-sense/assets/bkmr-dynamic-threshold-card.svg` and `.png` — original bilingual editorial infographic for the BKMR dynamic-threshold feature. The SVG is the editable source; the PNG is its rendered social-card export. Conceptual illustration and reported simulation summary, not a photograph or independently generated data visualization. Default original-content terms.
+
+- `east-bengal-renaissance/images/qayyum-chowdhury-photocard.svg` — photocard using “Qayyum Chowdhury in 1960.jpg,” photographer unknown, sourced from The Daily Star archive (2010 issue page); https://commons.wikimedia.org/wiki/File:Qayyum_Chowdhury_in_1960.jpg ; marked Public Domain under the applicable Pakistan term by Wikimedia Commons. The card adds original layout and text; it does not claim ownership of the photograph.

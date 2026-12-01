@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
+<title id="title">কাইয়ুম চৌধুরী স্মরণে</title><desc id="desc">১৯৬০ সালের আর্কাইভ প্রতিকৃতি, পূর্ববঙ্গের রঙ ও সুরের স্মরণ-ফটোকার্ড।</desc>
+<defs><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183d37"/><stop offset="1" stop-color="#3e573e"/></linearGradient><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".42" stop-color="#172d2b" stop-opacity="0"/><stop offset="1" stop-color="#172d2b" stop-opacity=".96"/></linearGradient></defs>
+<rect width="1080" height="1350" fill="#f5efdf"/><rect x="34" y="34" width="1012" height="1282" rx="10" fill="url(#paper)"/>
+<g opacity=".55"><path d="M55 98h270v12H55zM55 119h150v8H55z" fill="#ddb35f"/><circle cx="984" cy="94" r="34" fill="#d58254"/><path d="M932 168c44-40 82-38 124 1v12H932z" fill="#d6b865"/></g>
+<image x="200" y="132" width="680" height="930" preserveAspectRatio="xMidYMid meet" href="https://upload.wikimedia.org/wikipedia/commons/1/1a/Qayyum_Chowdhury_in_1960.jpg" xlink:href="https://upload.wikimedia.org/wikipedia/commons/1/1a/Qayyum_Chowdhury_in_1960.jpg"/>
+<rect x="200" y="855" width="680" height="207" fill="url(#fade)"/>
+<g fill="#f7f0dd" font-family="'Noto Sans Bengali','Noto Serif Bengali',sans-serif">
+<text x="104" y="1102" font-size="36" letter-spacing="3" fill="#e4c16f">শিল্পী স্মরণ · ১৯৩২—২০১৪</text>
+<text x="104" y="1174" font-size="72" font-weight="800">কাইয়ুম চৌধুরী</text>
+<text x="104" y="1238" font-size="35">রঙ, রেখা ও সুরে আঁকা বাংলার স্মৃতি</text>
+<text x="104" y="1292" font-size="25" fill="#d8dfcf">পূর্ববঙ্গ নবজাগরণ · East Bengal Renaissance</text>
+</g>
+<path d="M94 1308h892" stroke="#d4b65f" stroke-width="3"/>
+<text x="94" y="1322" dy="0" fill="#d8dfcf" font-family="Arial,sans-serif" font-size="14">Portrait: Unknown photographer / The Daily Star archive, via Wikimedia Commons · Public domain (Pakistan)</text>
+</svg>
