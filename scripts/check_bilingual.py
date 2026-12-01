@@ -20,6 +20,8 @@ class Page(HTMLParser):
         self.alternate = {}
         self.links = []
         self.article = False
+        self.visual = False
+        self.visual_css = False
         self.feed(path.read_text(encoding="utf-8"))
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -27,17 +29,23 @@ class Page(HTMLParser):
             self.lang = a.get("lang", "")
         elif tag == "article":
             self.article = True
+        elif tag == "main" and (set(a.get("class", "").split()) & {"article-body", "article-page", "reading"}):
+            self.article = True
+        elif tag == "figure" and "editorial-visual" in a.get("class", "").split() and a.get("data-editorial-visual"):
+            self.visual = True
         elif tag == "a":
             self.links.append(a.get("href", ""))
         elif tag == "link":
             rel = a.get("rel", "").split()
+            if "stylesheet" in rel and a.get("href", "").split("?")[0].endswith("/editorial-visuals.css"):
+                self.visual_css = True
             if "canonical" in rel:
                 self.canonical = a.get("href", "")
             if "alternate" in rel and a.get("hreflang"):
                 self.alternate[a["hreflang"]] = a.get("href", "")
 
 def scoped(p):
-    return any(s == "." or p.startswith(s.rstrip("/") + "/") for s in SCOPES)
+    return not p.startswith(("docs/", "assets/", "scripts/", ".github/")) and any(s == "." or p.startswith(s.rstrip("/") + "/") for s in SCOPES)
 
 def points_to(href, page, target):
     if not href:
@@ -76,6 +84,10 @@ for stem in sorted(pairs):
             errors.append(f"Missing {lang} edition: {path}")
             continue
         page = Page(path)
+        if not page.visual:
+            errors.append(f"{path}: missing marked explanatory visual")
+        if page.visual and not page.visual_css:
+            errors.append(f"{path}: missing editorial visual stylesheet")
         if page.lang != lang:
             errors.append(f"{path}: expected html lang={lang}")
         if not points_to(page.canonical, path, path):
@@ -88,4 +100,4 @@ for stem in sorted(pairs):
 if errors:
     print("\n".join(errors))
     sys.exit(1)
-print(f"Bilingual structure verified for {len(pairs)} changed article pair(s). Translation quality and index links still require editorial review.")
+print(f"Bilingual structure verified for {len(pairs)} changed article pair(s). Visual accuracy, translation quality and index links still require editorial review.")
