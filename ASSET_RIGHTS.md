@@ -21,3 +21,5 @@ Public notices and source links: /reuse-privacy.html and /east-bengal-renaissanc
 
 - `making-sense/images/history-mathematics-indian-subcontinent.webp` — National Geographic / Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Bakhshali_manuscript.jpg · Public domain (PD-Art) (https://creativecommons.org/publicdomain/mark/1.0/). Resized where needed and converted to WebP under the source terms.
 - `making-sense/images/history-mathematics-tangent-circles.webp` — Original Biggan Jiggasha mathematical illustration. Default original-content terms.
+
+- `making-sense/assets/bkmr-dynamic-threshold-card.svg` and `.png` — original bilingual editorial infographic for the BKMR dynamic-threshold feature. The SVG is the editable source; the PNG is its rendered social-card export. Conceptual illustration and reported simulation summary, not a photograph or independently generated data visualization. Default original-content terms.
