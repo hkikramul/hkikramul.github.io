@@ -27,3 +27,5 @@ Public notices and source links: /reuse-privacy.html and /east-bengal-renaissanc
 - `east-bengal-renaissance/images/qayyum-chowdhury-photocard.svg` — photocard using “Qayyum Chowdhury in 1960.jpg,” photographer unknown, sourced from The Daily Star archive (2010 issue page); https://commons.wikimedia.org/wiki/File:Qayyum_Chowdhury_in_1960.jpg ; marked Public Domain under the applicable Pakistan term by Wikimedia Commons. The card adds original layout and text; it does not claim ownership of the photograph.
 
 - `east-bengal-renaissance/images/qayyum-chowdhury-photocard.png` — Facebook photocard created from a portrait image supplied by the site owner. The photographer, original publication and license of the underlying portrait have not been verified; use is at the owner’s direction. The card layout and typography are generated for this publication; no ownership claim is made over the underlying photograph.
+
+- `east-bengal-renaissance/images/qayyum-chowdhury-portrait.png` — portrait image supplied by the site owner/user for this feature. Photographer, original publication, date and license have not been verified; no open license is claimed.
