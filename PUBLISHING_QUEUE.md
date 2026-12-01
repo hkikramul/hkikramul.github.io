@@ -31,3 +31,5 @@ Keep drafts outside this public repository until they are suitable for public vi
 | এআই ও গণিত: দ্বান্দ্বিক বস্তুবাদী দৃষ্টিতে | East Bengal Renaissance | Bangla + English | Published | Review both editions and cited research if significant evidence changes |
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 | How AI Models Work: A Statistical Perspective | Making Sense / Biggan Jiggasha | English | Published | Check source links and update if model-training practices materially change |
+
+| A Simple Way to Work with Claude | Making Sense / Biggan Jiggasha | Bangla + English | Published | Recheck the product rollout if the unified experience changes |
