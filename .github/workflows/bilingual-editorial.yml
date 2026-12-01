@@ -4,6 +4,7 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -18,3 +19,12 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
           HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
         run: python3 scripts/check_bilingual.py 'making-sense,east-bengal-renaissance' "$BASE" "$HEAD"
+      - name: Inventory archive editorial gaps
+        if: always()
+        run: python3 scripts/audit_editorial.py 'making-sense,east-bengal-renaissance' > editorial-audit.csv
+      - name: Save archive inventory
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-audit
+          path: editorial-audit.csv
