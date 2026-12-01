@@ -1,5 +1,15 @@
 [
   {
+    "title": "একটি কাট-অফ বদলালে গবেষণার সিদ্ধান্তও বদলায়",
+    "url": "https://hkikramul.github.io/making-sense/bkmr-dynamic-threshold.html",
+    "description": "BKMR-এ স্থির ও পরিবর্তনশীল PIP cutoff, সিমুলেশন-ফল এবং গবেষণাটির সীমা।"
+  },
+  {
+    "title": "When a Cutoff Changes the Research Decision (English)",
+    "url": "https://hkikramul.github.io/making-sense/bkmr-dynamic-threshold-en.html",
+    "description": "A dynamic PIP cutoff for BKMR: the simulation results, environmental-health example, and limits."
+  },
+  {
     "title": "উচ্চতর পরিসংখ্যান",
     "url": "https://hkikramul.github.io/making-sense/advanced.html"
   },
