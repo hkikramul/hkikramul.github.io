@@ -4,6 +4,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | Title | Destination | Language | Stage | Next action |
 | --- | --- | --- | --- | --- |
+| Seeking Truth Through Theoretical Statistics: A Personal Intellectual and Spiritual Journey | East Bengal Renaissance | Bangla + English | Published | Review historical citations and correct if needed |
+| A Statistician’s Search for Truth: Theoretical Statistics | Biggan Jiggasha | Bangla + English | Idea | Develop the first installment after reviewing the EBR personal essay |
 | Islam in Bengal: folk traditions, literature, and nineteenth-century reform | East Bengal Renaissance | Bangla + English | Published | Review linked scholarship if new evidence or corrections emerge |
 | “Islam made us Bengali”: a historical fact-check of a quote attributed to Farhad Mazhar | East Bengal Renaissance | Bangla + English | Published | Verify the quotation if its original source becomes available |
 | Bangladesh’s International Crimes Tribunal: History and Controversy | East Bengal Renaissance | Bangla + English | Published | Verify paired article links and homepage feature |
