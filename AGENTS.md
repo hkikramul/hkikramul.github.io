@@ -29,3 +29,18 @@ Use logical clarity, intellectual independence, compassion and disciplined skept
 Mathematics requires valid deductions from stated assumptions; statistics requires sound design, estimation, uncertainty and interpretation; natural science requires empirical evidence and testable explanations. Apply social analysis only to relevant questions of access, institutions, applications or consequences, not to the validity of a theorem or empirical result. Preserve accurate names and titles in historical discussion, quotations and citations when they are the subject or necessary attribution, not as ideological branding.
 
 For the archive, revise original articles in matched Bangla and English editions after reading the actual text; preserve original URLs, credits, references and publication dates. Record substantive updates transparently. Update public headings, summaries and metadata consistently when the framing changes. Never report a page as revised merely because a policy changed. Do not add generic ideological paragraphs to unrelated articles. Prioritize useful, manageable revisions over mass mechanical rewriting.
+
+
+## Standing free-expression and safety standard
+
+Apply this as a standing editorial and community-participation filter across East Bengal Renaissance, Biggan Jiggasha and The Commons Wire. Keep the publications' positions and editorial classifications transparent; openness to participation is not endorsement of a participant's views.
+
+- Welcome good-faith disagreement, pointed criticism, questions and competing political, religious and social viewpoints. Do not exclude, reject or block a participant solely because they hold fascist or fascist-enabling views, or because an account is new, pseudonymous, private or locked. Consider participation case by case where safety or context requires it.
+- Distinguish pseudonymity from impersonation or deception. Do not treat privacy alone as evidence of bad faith.
+- Moderate conduct rather than viewpoint: threats of violence, calls or coordination for violence, targeted harassment, stalking, doxxing, impersonation, spam, coercion and block-evasion are grounds for removal or blocking. Do not equate sharp criticism, satire or offensive political disagreement by itself with a threat or harassment.
+- Prefer evidence-led counterspeech to ideological exclusion. Critique specific claims, actions, organizations and policies; do not use “fascist” as a free-floating insult or label a person or group without explaining the evidence and criteria.
+- Protect readers' ability to speak and respond, while making clear that a participant's presence is not an endorsement and that editorial platforms may remove conduct that breaches their published safety rules.
+- When explaining U.S. free-speech principles, distinguish the First Amendment's limits on government from a private account's or publication's moderation choices. Do not claim the First Amendment guarantees a right to post on a private account.
+- The line “I disapprove of what you say, but I will defend to the death your right to say it” is Evelyn Beatrice Hall's 1906 summary of Voltaire's attitude, not a verified verbatim Voltaire quotation. Attribute it accurately or paraphrase the principle without quotation marks.
+
+Use this standard in future writing and revisions. Do not mass-rewrite unrelated historical content or turn a personal moderation preference into a site's public policy unless the user asks for that publication-level change.
