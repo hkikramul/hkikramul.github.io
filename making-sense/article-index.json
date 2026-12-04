@@ -1,5 +1,15 @@
 [
   {
+    "title": "হিন্টনের এআই-লেখা: ভিত্তি, গণিত ও সীমা",
+    "url": "https://hkikramul.github.io/making-sense/hinton-ai-guide.html",
+    "description": "হিন্টন ও সহলেখকদের নয়টি গুরুত্বপূর্ণ এআই-প্রবন্ধ: ধারণা, গাণিতিক যুক্তি, প্রমাণের অবস্থা ও সীমা।"
+  },
+  {
+    "title": "Reading Hinton’s AI Work: Foundations, Mathematics and Limits (English)",
+    "url": "https://hkikramul.github.io/making-sense/hinton-ai-guide-en.html",
+    "description": "A guide to nine landmark AI papers: their ideas, mathematics, evidence status and limits."
+  },
+  {
     "title": "ক্লডে কাজ সহজ করার একটি কৌশল",
     "url": "https://hkikramul.github.io/making-sense/claude-simple-task-workflow.html",
     "description": "লক্ষ্য, প্রেক্ষাপট, কাঙ্ক্ষিত ফল ও যাচাই—ক্লডকে কাজ বুঝিয়ে বলার চার ধাপ।"
