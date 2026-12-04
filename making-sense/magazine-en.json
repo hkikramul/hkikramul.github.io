@@ -119,5 +119,8 @@
   "স্থির ০.৫ সীমা ও নমুনার আকার এবং CV অনুযায়ী বদলানো সীমার তুলনা।": "A fixed 0.5 cutoff compared with one adapted to sample size and CV.",
   "স্থির ০.৫": "Fixed 0.5",
   "ডেটা-উপযোগী": "Data-adaptive",
-  "সিমুলেশনে কাছাকাছি ≠ নিশ্চয়তাপ্রাপ্ত ত্রুটি-নিয়ন্ত্রণ": "Closer in simulations ≠ guaranteed error control"
+  "সিমুলেশনে কাছাকাছি ≠ নিশ্চয়তাপ্রাপ্ত ত্রুটি-নিয়ন্ত্রণ": "Closer in simulations ≠ guaranteed error control",
+  "বিশেষ বিশ্লেষণ · ওষুধ আবিষ্কার ও এআই": "Feature analysis · Drug discovery and AI",
+  "এআই কি ওষুধ আবিষ্কার করছে, নাকি সম্ভাব্য অণু বাছছে?": "Is AI Discovering Drugs, or Shortlisting Molecules to Test?",
+  "কম্পিউটার shortlist, পরীক্ষাগারের প্রমাণ, Rentosertib এবং বাংলাদেশের গবেষণা-সক্ষমতা।": "Computational shortlists, laboratory evidence, rentosertib and research capacity in Bangladesh."
 }
