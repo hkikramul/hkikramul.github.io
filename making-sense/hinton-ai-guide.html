@@ -78,7 +78,7 @@
 <section id="backprop">
 <h3>২. Backpropagation: ভুল থেকে স্তরভিত্তিক শেখা (১৯৮৬)</h3>
 <p><strong>মূল প্রবন্ধ:</strong> David Rumelhart, Geoffrey Hinton ও Ronald Williams, <em>Learning Representations by Back-propagating Errors</em>.</p>
-<p>প্রবন্ধটি দেখায় কীভাবে একাধিক স্তরের নেটওয়ার্কে আউটপুটের ভুলকে chain rule দিয়ে ಹಿಂದಿನ স্তরগুলোর ওজন পর্যন্ত বিশ্লেষণ করা যায়। ওজনের প্রতিটির ক্ষেত্রে <code>∂L/∂w</code> বলে—ওজনটি সামান্য বদলালে loss কোন দিকে ও কতটা বদলাবে। এরপর optimization নিয়ম সেই হিসাব অনুযায়ী ওজন সরায়।</p>
+<p>প্রবন্ধটি দেখায় কীভাবে একাধিক স্তরের নেটওয়ার্কে আউটপুটের ভুলকে chain rule দিয়ে আগের স্তরগুলোর ওজন পর্যন্ত বিশ্লেষণ করা যায়। ওজনের প্রতিটির ক্ষেত্রে <code>∂L/∂w</code> বলে—ওজনটি সামান্য বদলালে loss কোন দিকে ও কতটা বদলাবে। এরপর optimization নিয়ম সেই হিসাব অনুযায়ী ওজন সরায়।</p>
 <p>এটি গুরুত্বপূর্ণ, কারণ মধ্যবর্তী স্তরগুলোর উপস্থাপনাও প্রশিক্ষণ থেকে বদলাতে পারে; প্রতিটি বৈশিষ্ট্য মানুষকে হাতে লিখে দিতে হয় না। তবে এই প্রবন্ধ তিন লেখকের যৌথ অবদান, এবং backpropagation-এর ধারণারও өмнের ইতিহাস আছে. “Хин्टন একাই আবিষ্কার করেছেন” বলা ভুল।</p>
 <p><a href="https://www.nature.com/articles/323533a0" target="_blank" rel="noopener">Nature-এ মূল প্রবন্ধ দেখুন</a>.</p>
 </section>
@@ -111,7 +111,7 @@
 <h3>৬. Dropout: অতিরিক্ত মানিয়ে নেওয়া কমানোর কৌশল (২০১৪)</h3>
 <p><strong>মূল প্রবন্ধ:</strong> Nitish Srivastava, Geoffrey Hinton, Alex Krizhevsky, Ilya Sutskever ও Ruslan Salakhutdinov, <em>Dropout: A Simple Way to Prevent Neural Networks from Overfitting</em>.</p>
 <p>প্রশিক্ষণের প্রতিটি ধাপে কিছু unit সাময়িকভাবে বাদ দেওয়ার মাধ্যমে dropout একাধিক পাতলা নেটওয়ার্কের মতো প্রশিক্ষণ ঘটায়। এতে কোনো unit অন্য নির্দিষ্ট unit-এর ওপর অতিরিক্ত নির্ভরশীল হয়ে পড়া কমতে পারে। পরীক্ষা-পর্বে সাধারণত নেটওয়ার্কের unit বাদ দেওয়া হয় না; প্রশিক্ষণে শেখা প্রভাবকে একটি পূর্ণ নেটওয়ার্কে আনুমানিকভাবে প্রয়োগ করা হয়।</p>
-<p><strong>সীমা:</strong> dropout কোনো সর্বজনীন সমাধান নয়। উপযুক্ত হার ও প্রশিক্ষণ-পদ্ধতি কাজভেদে বদলায়; অতিরিক্ত dropout শেখাকে দুর্বলও করতে পারে. “Random dropout” বললেই model uncertainty-க்கான পূর্ণ அளাপ পাওয়া যায় না।</p>
+<p><strong>সীমা:</strong> dropout কোনো সর্বজনীন সমাধান নয়। উপযুক্ত হার ও প্রশিক্ষণ-পদ্ধতি কাজভেদে বদলায়; অতিরিক্ত dropout শেখাকে দুর্বলও করতে পারে. “Random dropout” বললেই মডেলের অনিশ্চয়তা পুরোপুরি মাপা যায় না।</p>
 <p><a href="https://jmlr.org/papers/v15/srivastava14a.html" target="_blank" rel="noopener">JMLR-এ মূল প্রবন্ধ</a>.</p>
 </section>
 
