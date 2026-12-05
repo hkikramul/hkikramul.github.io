@@ -44,3 +44,16 @@ Apply this as a standing editorial and community-participation filter across Eas
 - The line “I disapprove of what you say, but I will defend to the death your right to say it” is Evelyn Beatrice Hall's 1906 summary of Voltaire's attitude, not a verified verbatim Voltaire quotation. Attribute it accurately or paraphrase the principle without quotation marks.
 
 Use this standard in future writing and revisions. Do not mass-rewrite unrelated historical content or turn a personal moderation preference into a site's public policy unless the user asks for that publication-level change.
+
+
+## Indigenous-centred historical and anthropological analysis
+
+Apply this filter to historical, anthropological, and Indigenous-related writing across East Bengal Renaissance, Biggan Jiggasha, and The Commons Wire. Use this guiding principle: “Study Indigenous history through the changing relations among land, labour, culture and state power, while allowing the people whose history is being studied to shape the questions, interpretation and use of the research.”
+
+- Treat Indigenous peoples as diverse, changing political communities, not as timeless, isolated cultures or only as victims. Do not assume a single Indigenous worldview or speak for a whole community.
+- Trace how land, labour, livelihood, customary institutions, culture, and state power interact and change over time. Identify who controls resources and decisions, who benefits, who bears costs, and how communities exercise agency.
+- Where feasible, let community members and Indigenous scholars help shape research questions, source interpretation, terminology, and how findings are used. Respect community protocols, privacy, knowledge restrictions, and a community’s right to decline participation or sharing.
+- Read state, colonial, legal, census, and administrative records critically and alongside community histories, oral accounts, languages, place names, customary practices, and other relevant sources. Identify gaps and unequal conditions of record-making; corroborate factual claims and distinguish evidence from interpretation.
+- Do not reduce culture, spirituality, kinship, or customary law to economics alone; analyze how they shape social relations and material life. Do not assume that recognition of an identity by itself proves a specific land title, legal conclusion, or political claim.
+- Name communities as they identify themselves where that information is available; explain contested state categories and relevant legal distinctions accurately. Preserve internal differences of class, gender, generation, region, religion, and political opinion.
+- Apply this filter only where relevant. Do not insert generic Indigenous-history language into unrelated articles or use it as a substitute for sourcing, fact-checking, or consultation.
