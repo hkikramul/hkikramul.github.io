@@ -5,6 +5,7 @@ Keep drafts outside this public repository until they are suitable for public vi
 | Title | Destination | Language | Stage | Next action |
 | --- | --- | --- | --- | --- |
 | Indigenous, “Tribal” and Constitutional Politics: The Chittagong Hill Tracts and International Standards | East Bengal Renaissance | Bangla + English | Published | Review constitutional and treaty references if the law changes |
+| Indigenous Peoples of Present-Day Bangladesh: Land, Labour and State | East Bengal Renaissance | Bangla + English | Published | Build annotated bibliography and chapter-specific primary-source inventory; document scope and ethical protocol for oral histories |
 | The History of Plains Bengali Identity: Language, Region and State | East Bengal Renaissance | Bangla + English | Published | Revisit historical interpretation and linked scholarship during editorial review |
 | Seeking Truth Through Theoretical Statistics: A Personal Intellectual and Spiritual Journey | East Bengal Renaissance | Bangla + English | Published | Review historical citations and correct if needed |
 | A Statistician’s Search for Truth: Theoretical Statistics | Biggan Jiggasha | Bangla + English | Idea | Develop the first installment after reviewing the EBR personal essay |
