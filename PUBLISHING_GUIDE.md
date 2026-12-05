@@ -14,6 +14,25 @@ Choose the destination before drafting. Link from other sites with a title and s
 ## Languages
 Publish in Bangla, English, or both. Never promise a translation that does not exist. Use a visible বাংলা | English switch and alternate links for paired editions. Apply substantive corrections to both editions. Debabrata Basu remains English-only.
 
+## Professional research and editorial standard
+
+This standard applies across East Bengal Renaissance, Biggan Jiggasha, The Commons Wire and other published work. It is non-negotiable for new writing and for substantive revisions. “Academic approach” means transparent methods and evidence, not a claim that a public article has been peer reviewed.
+
+- Define the question, scope, relevant period, evidence base and limits. Separate documented facts from interpretation, inference, opinion and recommendation.
+- Support material factual claims with traceable sources. Choose primary documents, original research, peer-reviewed scholarship, academic books, official records or responsible reporting according to the question. Check sources directly, record full publication details, and ensure each citation supports the attached claim. A source’s institutional status does not make it neutral or infallible.
+- Compare evidence where possible; disclose uncertainty, contradictory evidence, selection choices, conflicts of interest and credible alternative explanations. Never omit contrary evidence merely because it weakens the author’s preferred interpretation.
+- For historical research, evaluate provenance, authorship, date, genre, purpose, audience, transmission and preservation of each source. Situate sources in their material, institutional and political contexts; compare primary evidence with relevant scholarship; acknowledge historiographical disagreement; consider archival silences and unequal preservation; avoid anachronism, essentialism and teleological claims.
+- For empirical or policy analysis, describe data provenance, population, definitions, time frame, methods and limitations. Do not imply causal conclusions beyond what the design supports.
+- Clearly label reporting, analysis, opinion and satire. Verify factual claims in every genre. “Research-based” does not mean “peer reviewed” unless that review actually occurred.
+- For historical writing, use a consistent citation style with precise page or section references and a full bibliography. Chicago notes-and-bibliography is a useful humanities convention, but not a mandatory universal style. Pair substantive Bangla and English revisions and preserve citations, dates and qualifications.
+- Record substantive revision dates, publish corrections transparently, and do not change original publication dates. Existing work will be audited in manageable topic-based batches; a page is marked revised only after its claims, citations and limitations have been checked.
+
+Reference standards: [American Historical Association, Statement on Standards of Professional Conduct](https://www.historians.org/resource/statement-on-standards-of-professional-conduct/) and [Chicago Manual of Style, Citation Quick Guide](https://www.chicagomanualofstyle.org/tools_citationguide.htmlBook).
+
+## Sharing and article layout
+
+Publications should show one share panel only, after the complete article and references. Do not place share links above the article or repeat them at both the beginning and end. Keep accessible labels and provide a direct canonical link.
+
 ## Editing
 HTML controls page layouts and editorial text. `making-sense/app.js` still loads lesson and resource data from `content/learning/lessons.json` and `resources.json`. Old academic/CMS text fields do not control revised static pages. Update the actual HTML, and use JSON only where explicitly loaded. Probash Watch remains a compiled React app: edit source/ and rebuild when changing app functionality; public data updates need no rebuild.
 
