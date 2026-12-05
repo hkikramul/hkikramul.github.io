@@ -1,10 +1,12 @@
 (()=>{'use strict';
 function init(){
-if(document.querySelector('.publication-share'))return;
+
 const root=document.querySelector('main')||document.querySelector('article');
 if(!root)return;
 const article=root.matches('article')?root:root.querySelector('article:not(.story-card)')||root;
 const heading=article.querySelector('h1,h2')||root.querySelector('h1,h2');
+const existing=[...document.querySelectorAll('.publication-share')];
+if(existing.length){const keep=existing.shift();existing.forEach(x=>x.remove());article.append(keep);return;}
 const bn=(document.documentElement.lang||'').toLowerCase().startsWith('bn'),t=(b,e)=>bn?b:e;
 let url=new URL(location.href);url.hash='';const lang=url.searchParams.get('lang');url.search='';if(lang&&/^(en|bn)$/.test(lang))url.searchParams.set('lang',lang);
 const canonical=document.querySelector('link[rel="canonical"]')?.href;
@@ -44,8 +46,7 @@ extra.append(button(t('উদ্ধৃতির লিংক কপি','Copy ci
 more.append(extra,el('p','publication-share-note',t('Instagram, Messenger, Signal, Mastodon ও অন্যান্য মাধ্যমে পাঠাতে ফোনের Share মেনু ব্যবহার করুন, অথবা লিংক/সারাংশ কপি করে পেস্ট করুন।','For Instagram, Messenger, Signal, Mastodon and other apps, use your device’s share menu or paste the copied link/summary.')));box.append(more,status);return box;
 }
 for(const old of root.querySelectorAll('.share-tools')){old.hidden=true;old.setAttribute('aria-hidden','true');}
-const top=panel('top'),bottom=panel('bottom');
-if(heading){let anchor=heading;const next=heading.nextElementSibling;if(next?.matches('.dek,.byline,.credit,.micro,.meta'))anchor=next;anchor.after(top);}else article.prepend(top);
+const bottom=panel('bottom');
 article.append(bottom);
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
