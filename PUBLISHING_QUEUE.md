@@ -36,6 +36,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 | এআই ও গণিত: দ্বান্দ্বিক বস্তুবাদী দৃষ্টিতে | East Bengal Renaissance | Bangla + English | Published | Review both editions and cited research if significant evidence changes |
 | An Apology That Was Not the State’s: The 1996 Letter, 1971 Memory, and Accountability | East Bengal Renaissance | Bangla + English | Published | Review source links and update if historical or diplomatic records change |
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
+
+Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
 | How AI Models Work: A Statistical Perspective | Making Sense / Biggan Jiggasha | English | Published | Check source links and update if model-training practices materially change |
 
 | A Simple Way to Work with Claude | Making Sense / Biggan Jiggasha | Bangla + English | Published | Recheck the product rollout if the unified experience changes |
