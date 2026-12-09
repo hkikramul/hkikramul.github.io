@@ -14,21 +14,21 @@ Keep drafts outside this public repository until they are suitable for public vi
 | Bangladesh’s International Crimes Tribunal: History and Controversy | East Bengal Renaissance | Bangla + English | Published | Verify paired article links and homepage feature |
 | Bangladesh’s 11 Sector Reform Commission Reports | East Bengal Renaissance | Bangla + English | Published | Verify official report and PDF links periodically |
 | Bangladesh’s Labour Policy, Labour Law and Reform Commission | East Bengal Renaissance | Bangla + English | Published | Review legal updates and implementation status |
-| Early-life sugar restriction and adult cancer | Making Sense / Biggan Jiggasha | Bangla + English | Published | Review the evidence and limitations as follow-up research appears |
+| Early-life sugar restriction and adult cancer | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | Bangla + English | Published | Review the evidence and limitations as follow-up research appears |
 
 | Hinton’s AI writings: foundations, mathematics and limits | Biggan Jiggasha | Bangla + English | Published | Expand the reading map and verify claims against the original papers if new evidence warrants it |
-| AI and the future of mathematics | Making Sense / Biggan Jiggasha | Bangla + English | Published | Revisit AI-claimed proofs as independent verification develops |
-| When the Internet Becomes Its Own Echo: AI-generated content, scientific evidence, and human creativity | Making Sense / Biggan Jiggasha | Bangla + English | Published | Review evidence on synthetic-data training and update both editions if findings change |
-| Four Color Theorem: Faster Algorithms for Map Coloring | Making Sense / Biggan Jiggasha | Bangla + English | Published | Keep paired article and complexity distinctions accurate |
+| AI and the future of mathematics | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | Bangla + English | Published | Revisit AI-claimed proofs as independent verification develops |
+| When the Internet Becomes Its Own Echo: AI-generated content, scientific evidence, and human creativity | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | Bangla + English | Published | Review evidence on synthetic-data training and update both editions if findings change |
+| Four Color Theorem: Faster Algorithms for Map Coloring | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | Bangla + English | Published | Keep paired article and complexity distinctions accurate |
 | Anker-based divisional garment wage proposal | East Bengal Renaissance | Bangla + English | Published | Replace provisional rates when local Anker benchmark data are verified |
 
-| Dependent Data: Why Models and Uncertainty Change | Making Sense / Biggan Jiggasha | Bangla + English | Published | Review examples and references as the topic develops |
+| Dependent Data: Why Models and Uncertainty Change | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | Bangla + English | Published | Review examples and references as the topic develops |
 
-| A History of Number Theory: From Prime Numbers to Digital Signatures | Making Sense / Biggan Jiggasha | Bangla + English | Published | Check references and image credits during editorial review |
+| A History of Number Theory: From Prime Numbers to Digital Signatures | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | Bangla + English | Published | Check references and image credits during editorial review |
 
-| The Evolution of Western Mathematics | Making Sense / Biggan Jiggasha | Bangla + English | Published | Review references and image credits during editorial review |
-| The Evolution of East Asian Mathematics | Making Sense / Biggan Jiggasha | Bangla + English | Published | Review references and image credits during editorial review |
-| The Evolution of Mathematics in the Indian Subcontinent | Making Sense / Biggan Jiggasha | Bangla + English | Published | Review references and image credits during editorial review |
+| The Evolution of Western Mathematics | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | Bangla + English | Published | Review references and image credits during editorial review |
+| The Evolution of East Asian Mathematics | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | Bangla + English | Published | Review references and image credits during editorial review |
+| The Evolution of Mathematics in the Indian Subcontinent | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | Bangla + English | Published | Review references and image credits during editorial review |
 
 | Marxist Vocabulary: Alienation and Alliance Politics in Bangladesh | East Bengal Renaissance | Bangla + English | Published | Review the Bangladesh examples if new evidence or movement cases are added |
 | Marxist Vocabulary: Selected Terms Beginning with P | East Bengal Renaissance | Bangla + English | Published | Review the Bangladesh illustrations if new evidence or interpretations are added |
@@ -39,6 +39,6 @@ Keep drafts outside this public repository until they are suitable for public vi
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
-| How AI Models Work: A Statistical Perspective | Making Sense / Biggan Jiggasha | English | Published | Check source links and update if model-training practices materially change |
+| How AI Models Work: A Statistical Perspective | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | English | Published | Check source links and update if model-training practices materially change |
 
-| A Simple Way to Work with Claude | Making Sense / Biggan Jiggasha | Bangla + English | Published | Recheck the product rollout if the unified experience changes |
+| A Simple Way to Work with Claude | পূর্ববঙ্গ বিজ্ঞান পরিষদ / Biggan Jiggasha | Bangla + English | Published | Recheck the product rollout if the unified experience changes |
