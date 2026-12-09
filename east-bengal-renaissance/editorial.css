@@ -78,3 +78,82 @@ body{font-family:"Noto Sans Bengali","Hind Siliguri","Nirmala UI",Vrinda,system-
 
 .article-body{font-size:19px;line-height:1.95}
 .article-body h1,.article-body h2,.article-body h3{letter-spacing:normal}
+
+/* পূর্ববঙ্গ নবজাগরণ article layer: deep green #0f3a30 + gold #c7913e. Light theme only; dark mode keeps reading-shade colours. Homepage uses home.css. */
+@font-face{font-family:"EBR Serif";src:url("/making-sense/fonts/bengali-serif.woff") format("woff");font-weight:100 900;font-display:swap}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])){--green:#0f3a30;--green-2:#174d40;--gold:#c7913e;--gold-soft:#f6ecd9;--gold-ink:#8a5a16;--paper:#f7f4ec;--ink:#1c2622;--muted:#55625c;--line:#e2dccd;background:#f7f4ec;color:#1c2622}
+/* Article top bar */
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header{background:#0f3a30;color:#e3ece7;border:0;border-bottom:4px solid #c7913e}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header strong,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header a{color:#fff}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header nav a{padding:5px 12px;border-radius:999px;text-decoration:none}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header nav a:hover{background:#ffffff1a;color:#fff}
+/* Reading column */
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body{color:#1f2a26}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .tag{display:inline-block;padding:4px 12px;border-radius:999px;background:#f6ecd9;color:#8a5a16;font-weight:700;letter-spacing:.02em}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h1{color:#0f3a30;font-family:"EBR Serif","Noto Serif Bengali",Georgia,serif;font-weight:700;letter-spacing:-.01em}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .intro{padding:16px 20px;border-left:4px solid #c7913e;border-radius:0 12px 12px 0;background:#fff;color:#2d3a35}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .byline{color:#55625c;border-color:#e2dccd}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h2{color:#0f3a30;font-family:"EBR Serif","Noto Serif Bengali",Georgia,serif;font-weight:700}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h2::before{content:"";display:block;width:34px;height:4px;margin-bottom:10px;border-radius:2px;background:#c7913e}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h3{color:#174d40}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body a{color:#174d40;text-decoration-color:#c7913e;text-decoration-thickness:2px;text-underline-offset:.22em}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body a:hover{color:#0f3a30;background:#f6ecd9}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body blockquote{margin:1.6em 0;padding:14px 20px;border-left:4px solid #c7913e;border-radius:0 12px 12px 0;background:#fff;color:#2d3a35}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body figure.editorial-visual,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body figure{border:1px solid #e2dccd;border-radius:14px;background:#fff;box-shadow:0 1px 2px #0f3a300d,0 8px 24px #0f3a3010}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body figcaption{color:#55625c}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body table th{background:#0f3a30;color:#fff}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .share-tools{display:flex;flex-wrap:wrap;gap:8px}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .share-tools .share-action{display:inline-block;padding:6px 14px;border:1px solid #e2dccd;border-radius:999px;background:#fff;color:#0f3a30;text-decoration:none;font-size:.85rem}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .share-tools .share-action:hover{border-color:#c7913e;background:#f6ecd9}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body ol.references,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .references{font-size:.9em}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .pub-app-toolbar{border:0;gap:8px}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .pub-app-toolbar .pub-app-button{border:1px solid #e2dccd;border-radius:999px;background:#fff;color:#0f3a30}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .pub-app-toolbar .pub-app-button:hover{border-color:#c7913e;background:#f6ecd9;text-decoration:none}
+/* Older pages that still use the shared science layout */
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])):not(:has(.article-body)) main h1,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])):not(:has(.article-body)) main h2{color:#0f3a30}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])):not(:has(.article-body)) main a:not([class]){text-decoration-color:#c7913e;text-decoration-thickness:2px;text-underline-offset:.22em}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"]))>footer{border-top:4px solid #c7913e}
+
+
+/* ---- Science articles that use this stylesheet (top bar links to /making-sense/): navy #0f1b2d + amber #f6b73c. Light theme only; dark mode keeps reading-shade colours. Homepage uses home.css. ---- */
+@font-face{font-family:"PBP Serif";src:url("/making-sense/fonts/bengali-serif.woff") format("woff");font-weight:100 900;font-display:swap}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]){--navy:#0f1b2d;--navy-2:#172a45;--amber:#f6b73c;--amber-soft:#fdf1d8;--amber-ink:#8a5a00;--paper:#faf8f3;--ink:#14202f;--muted:#566173;--line:#e4dfd4;background:#faf8f3;color:#1d2735}
+/* Masthead on article pages (.wrap layout) */
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap>header{padding:0;background:var(--navy);color:#e8edf5;box-shadow:0 0 0 100vmax var(--navy);clip-path:inset(0 -100vmax)}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap>header .strip{border:0;border-bottom:1px solid #ffffff1f;color:#aeb9c9}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap>header .mast{border:0;padding:18px 0 12px}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap>header .mast h1{color:#fff;font:700 clamp(1.7rem,3.4vw,2.5rem)/1.3 "PBP Serif","Noto Serif Bengali",Georgia,serif}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap>header .latin{color:var(--amber);font:600 .74rem/1.5 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap>header nav{gap:4px;padding:8px 0 12px;border:0;border-top:1px solid #ffffff1f;color:#dfe6f0}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap>header nav a{padding:5px 12px;border:0;border-radius:999px}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap>header nav a:hover{background:#ffffff14;color:#fff}
+/* Simple top bar used by some articles */
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .transfer-nav{background:var(--navy);color:#e8edf5;border-bottom:3px solid var(--amber)}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .transfer-nav a:hover{color:var(--amber)}
+/* Reading column */
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body{color:#1d2735}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper>.rubric,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body>.tag,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .article-page>.eyebrow{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--amber-soft);color:var(--amber-ink);font:700 .78rem/1.5 "Noto Sans Bengali",system-ui,sans-serif;letter-spacing:.02em;text-transform:none}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper>h2,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body>h1,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .article-page h1{color:var(--navy);font-family:"PBP Serif","Noto Serif Bengali",Georgia,serif;font-weight:700}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper .credit{color:var(--muted);border-color:var(--line)}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper .lead-text{color:#2b3647;border-left:4px solid var(--amber);background:#fff;padding:14px 18px;border-radius:0 10px 10px 0}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper h3,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body h2,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .article-page h2{color:var(--navy);font-family:"PBP Serif","Noto Serif Bengali",Georgia,serif;font-weight:700}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper h3::before,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body h2::before{content:"";display:block;width:34px;height:4px;margin-bottom:10px;border-radius:2px;background:var(--amber)}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body h3,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .article-page h3{color:var(--navy-2)}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper a,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body a,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .article-page a{color:#1d3f6e;text-decoration-color:#f6b73c;text-decoration-thickness:2px;text-underline-offset:.22em}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper a:hover,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body a:hover,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .article-page a:hover{color:var(--navy);background:var(--amber-soft)}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper figure,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body figure,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .article-page figure.editorial-visual{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 1px 2px #0f1b2d0d,0 8px 24px #0f1b2d10}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper figure figcaption,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body figcaption{color:var(--muted)}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper blockquote,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body blockquote{margin:1.6em 0;padding:14px 20px;border-left:4px solid var(--amber);background:#fff;border-radius:0 10px 10px 0;color:#2b3647}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper table th,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body table th{background:var(--navy);color:#fff}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper .article-end,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body .article-end{margin-top:2.6em;padding:22px 24px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:14px;font-size:.92em}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper .article-end h3::before{display:none}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body ol.references,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper ol.references{padding:20px 20px 20px 2.4em;background:#fff;border:1px solid var(--line);border-radius:14px;font-size:.88em;line-height:1.75}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) main.article-body ol.references li,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .wrap .paper .article-end li{margin:.5em 0;overflow-wrap:anywhere}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) #edition-switch a,html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .article-end a[lang="en"]{font-weight:600}
+/* Article toolbar (read later / offline / reading list) */
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .pub-app-toolbar{border:0;gap:8px;color:var(--navy)}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .pub-app-toolbar .pub-app-button{border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--navy);min-height:36px;padding:.3rem .9rem}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"]) .pub-app-toolbar .pub-app-button:hover{background:var(--amber-soft);border-color:var(--amber);text-decoration:none}
+/* Footer */
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"])>footer{background:var(--navy);border-top:4px solid var(--amber);color:#aeb9c9}
+html:not([data-theme="dark"]) body:has(.transfer-nav>a[href="/making-sense/"])>footer a{color:var(--amber)}
