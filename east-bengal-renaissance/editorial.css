@@ -79,41 +79,46 @@ body{font-family:"Noto Sans Bengali","Hind Siliguri","Nirmala UI",Vrinda,system-
 .article-body{font-size:19px;line-height:1.95}
 .article-body h1,.article-body h2,.article-body h3{letter-spacing:normal}
 
-/* পূর্ববঙ্গ নবজাগরণ article layer: deep green #0f3a30 + gold #c7913e. Light theme only; dark mode keeps reading-shade colours. Homepage uses home.css. */
+/* পূর্ববঙ্গ নবজাগরণ article layer: research-institute style (ink #141414, vermilion #b4262a, indigo #1f2a44 on archival paper). Light theme only; dark mode keeps reading-shade colours. Homepage uses home.css. */
 @font-face{font-family:"EBR Serif";src:url("/making-sense/fonts/bengali-serif.woff") format("woff");font-weight:100 900;font-display:swap}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])){--green:#0f3a30;--green-2:#174d40;--gold:#c7913e;--gold-soft:#f6ecd9;--gold-ink:#8a5a16;--paper:#f7f4ec;--ink:#1c2622;--muted:#55625c;--line:#e2dccd;background:#f7f4ec;color:#1c2622}
-/* Article top bar */
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header{background:#0f3a30;color:#e3ece7;border:0;border-bottom:4px solid #c7913e}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header strong,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header a{color:#fff}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header nav a{padding:5px 12px;border-radius:999px;text-decoration:none}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header nav a:hover{background:#ffffff1a;color:#fff}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])){--paper:#f4efe6;--card:#fbf8f2;--ink:#141414;--muted:#5d5a54;--line:#d6cdbd;--red:#b4262a;--indigo:#1f2a44;background:#f4efe6;color:#1b1b1b;counter-reset:ebh2}
+/* Top bar: ink band with vermilion rule */
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header{background:#141414;color:#ece6da;border:0;border-bottom:4px solid #b4262a}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header strong{color:#fff;font-family:"EBR Serif","Noto Serif Bengali",Georgia,serif;font-size:1.15rem;letter-spacing:.01em}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header a{color:#ece6da;text-decoration:none}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header nav a{padding:4px 0;margin-left:18px;border-bottom:2px solid transparent}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) header.article-header nav a:hover{color:#fff;border-bottom-color:#b4262a}
 /* Reading column */
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body{color:#1f2a26}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .tag{display:inline-block;padding:4px 12px;border-radius:999px;background:#f6ecd9;color:#8a5a16;font-weight:700;letter-spacing:.02em}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h1{color:#0f3a30;font-family:"EBR Serif","Noto Serif Bengali",Georgia,serif;font-weight:700;letter-spacing:-.01em}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .intro{padding:16px 20px;border-left:4px solid #c7913e;border-radius:0 12px 12px 0;background:#fff;color:#2d3a35}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .byline{color:#55625c;border-color:#e2dccd}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h2{color:#0f3a30;font-family:"EBR Serif","Noto Serif Bengali",Georgia,serif;font-weight:700}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h2::before{content:"";display:block;width:34px;height:4px;margin-bottom:10px;border-radius:2px;background:#c7913e}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h3{color:#174d40}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body a{color:#174d40;text-decoration-color:#c7913e;text-decoration-thickness:2px;text-underline-offset:.22em}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body a:hover{color:#0f3a30;background:#f6ecd9}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body blockquote{margin:1.6em 0;padding:14px 20px;border-left:4px solid #c7913e;border-radius:0 12px 12px 0;background:#fff;color:#2d3a35}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body figure.editorial-visual,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body figure{border:1px solid #e2dccd;border-radius:14px;background:#fff;box-shadow:0 1px 2px #0f3a300d,0 8px 24px #0f3a3010}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body figcaption{color:#55625c}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body table th{background:#0f3a30;color:#fff}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .share-tools{display:flex;flex-wrap:wrap;gap:8px}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .share-tools .share-action{display:inline-block;padding:6px 14px;border:1px solid #e2dccd;border-radius:999px;background:#fff;color:#0f3a30;text-decoration:none;font-size:.85rem}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .share-tools .share-action:hover{border-color:#c7913e;background:#f6ecd9}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body ol.references,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .references{font-size:.9em}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .pub-app-toolbar{border:0;gap:8px}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .pub-app-toolbar .pub-app-button{border:1px solid #e2dccd;border-radius:999px;background:#fff;color:#0f3a30}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .pub-app-toolbar .pub-app-button:hover{border-color:#c7913e;background:#f6ecd9;text-decoration:none}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body{color:#1b1b1b;font-family:"EBR Serif","Noto Serif Bengali",Georgia,serif}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .tag{display:inline-block;margin-bottom:18px;padding:0 0 0 40px;position:relative;background:none;color:#b4262a;font:700 .8rem/1.6 "Noto Sans Bengali",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .tag::before{content:"";position:absolute;left:0;top:50%;width:28px;height:2px;background:#b4262a}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h1{color:#141414;font-family:"EBR Serif","Noto Serif Bengali",Georgia,serif;font-weight:800;letter-spacing:-.015em;line-height:1.28}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .intro{margin:26px 0 22px;padding:0;border:0;background:none;color:#3a3833;font-size:1.22em;line-height:1.8}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .byline{padding:12px 0;border-top:1px solid #141414;border-bottom:1px solid #d6cdbd;color:#5d5a54;font:600 .82rem/1.6 "Noto Sans Bengali",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h2{counter-increment:ebh2;margin-top:2.6em;padding-top:18px;border-top:1px solid #141414;color:#141414;font-family:"EBR Serif","Noto Serif Bengali",Georgia,serif;font-weight:800}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h2::before{content:counter(ebh2,bengali);display:block;margin-bottom:8px;color:#b4262a;font:700 .85rem/1 Georgia,serif;letter-spacing:.14em}
+html[lang="en"]:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h2::before{content:counter(ebh2,decimal-leading-zero)}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body h3{color:#1f2a44;font-family:"EBR Serif","Noto Serif Bengali",Georgia,serif}
+html[lang="en"]:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body p{hyphens:auto}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body a{color:#141414;text-decoration-color:#b4262a;text-decoration-thickness:1.5px;text-underline-offset:.24em}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body a:hover{color:#b4262a}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body blockquote{margin:2em 0;padding:4px 0 4px 26px;border-left:5px solid #b4262a;background:none;color:#141414;font-size:1.15em;line-height:1.75}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body figure.editorial-visual,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body figure{margin:2.4em 0;padding:24px;border:0;border-top:4px solid #141414;border-radius:0;background:#fbf8f2;box-shadow:none}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body figure .ev-title{color:#141414}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body figcaption{color:#5d5a54;font-family:"Noto Sans Bengali",system-ui,sans-serif;font-size:.86rem}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body table th{background:#141414;color:#fff}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body table td{border-color:#d6cdbd}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .share-tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .share-tools .share-action{display:inline-block;padding:6px 14px;border:1px solid #141414;border-radius:0;background:none;color:#141414;font:600 .78rem/1.5 "Noto Sans Bengali",system-ui,sans-serif;letter-spacing:.04em;text-decoration:none}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .share-tools .share-action:hover{background:#141414;color:#f4efe6}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body ol.references,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .article-body .references{padding-top:14px;border-top:1px solid #141414;font-family:"Noto Sans Bengali",system-ui,sans-serif;font-size:.86em;line-height:1.75}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .pub-app-toolbar{border:0;gap:6px}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .pub-app-toolbar .pub-app-button{border:1px solid #d6cdbd;border-radius:0;background:transparent;color:#141414}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])) .pub-app-toolbar .pub-app-button:hover{border-color:#141414;background:#fbf8f2;text-decoration:none}
 /* Older pages that still use the shared science layout */
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])):not(:has(.article-body)) main h1,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])):not(:has(.article-body)) main h2{color:#0f3a30}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])):not(:has(.article-body)) main a:not([class]){text-decoration-color:#c7913e;text-decoration-thickness:2px;text-underline-offset:.22em}
-html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"]))>footer{border-top:4px solid #c7913e}
-
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])):not(:has(.article-body)) main h1,html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])):not(:has(.article-body)) main h2{color:#141414}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"])):not(:has(.article-body)) main a:not([class]){text-decoration-color:#b4262a;text-decoration-thickness:1.5px;text-underline-offset:.22em}
+html:not([data-theme="dark"]) body:not(:has(.eb-site)):not(:has(.transfer-nav>a[href="/making-sense/"]))>footer{border-top:4px solid #b4262a}
 
 /* ---- Science articles that use this stylesheet (top bar links to /making-sense/): navy #0f1b2d + amber #f6b73c. Light theme only; dark mode keeps reading-shade colours. Homepage uses home.css. ---- */
 @font-face{font-family:"PBP Serif";src:url("/making-sense/fonts/bengali-serif.woff") format("woff");font-weight:100 900;font-display:swap}
