@@ -1,12 +1,11 @@
 # Ikramul’s publishing system
 
-- Academic profile: https://hkikramul.github.io/
-- বিজ্ঞানজিজ্ঞাসা: https://hkikramul.github.io/biggan-jiggasha/
+- Academic profile: https://hkikramul.github.io/ (statistics notes: https://hkikramul.github.io/statistics/)
+- East Bengal Renaissance, critical think tank: https://hkikramul.github.io/east-bengal-renaissance/
+- Biggan Jiggasha (বিজ্ঞানজিজ্ঞাসা), natural science through a critical lens: https://hkikramul.github.io/biggan-jiggasha/
 - Debabrata Basu founding vision (English): https://hkikramul.github.io/biggan-jiggasha/debabrata-basu/
-- East Bengal Renaissance: https://hkikramul.github.io/east-bengal-renaissance/
-- The Commons Wire — independent grassroots media for working people: https://hkikramul.github.io/lokbani/
-- Yellow Journalism is the clearly labeled satire and comedy desk within The Commons Wire.
 - Probash Watch, an EBR subsection: https://hkikramul.github.io/east-bengal-renaissance/probash-watch/
+- The Commons Wire, working-class political news, lives at https://thecommonswire.com (repository hkikramul/the-commons-wire). The old /lokbani/ and /yellow-journalism/ paths here forward there.
 
 Maintain these GitHub Pages sites in this repository. Do not create duplicate hosted websites. See PUBLISHING_GUIDE.md for ownership, languages, redirects, editing and the maintenance routine; PUBLISHING_QUEUE.md is the single editorial queue. Old public HTML URLs remain forwarding pages.
 

@@ -1,12 +1,13 @@
 # One publishing system
 
 ## Permanent homes
-- বিজ্ঞানজিজ্ঞাসা (`biggan-jiggasha/`): popular science and research explainers, with a primary focus on biology and life sciences, ecology, environment, health, sustainability, and meditation research. Statistics, mathematics, and technology support these questions. Bangla, English, or paired editions.
+Brand roles (owner decision, 9 December 2026). Route every piece to the one brand whose role it fits; anything that fits none is not published.
+- The Commons Wire (https://thecommonswire.com, separate repository `hkikramul/the-commons-wire`): working-class political news only. Reporting, news analysis, editorials, opinion on current politics, fact-checks and labelled satire (the Yellow Journalism desk). Its rules live in that repository's AGENTS.md. `/lokbani/` and `/yellow-journalism/` here only forward to it.
+- East Bengal Renaissance (`east-bengal-renaissance/`): critical think tank. Research essays, critiques and audits of published claims, history (1971, colonial Bengal, Indigenous history), policy research and proposals, and critical readings of knowledge and technology (history of mathematics, AI and society). Bangla, English, or paired editions.
+- Biggan Jiggasha / বিজ্ঞানজিজ্ঞাসা (`biggan-jiggasha/`, formerly `/making-sense/`, which now only forwards): natural science through a critical lens. Biology and life sciences, health and medicine, ecology and environment, food and nutrition, the senses and the brain, and the science behind technology, with attention to who funds, owns and benefits from the science. Bangla, English, or paired editions.
 - Debabrata Basu (`biggan-jiggasha/debabrata-basu/`): English-only long-term personal founding vision; update only when a real milestone occurs.
-- East Bengal Renaissance (`east-bengal-renaissance/`): East Bengal’s land, rivers, Sundarbans, coastal life, sustainable agriculture, folk music and culture, ancient Bengal, colonialism and anticolonial resistance, society, labour, policy, world affairs, and public health. Bangla, English, or paired editions.
-- The Commons Wire (`lokbani/`): U.S.-based independent international digital newsroom for working people. Its editorial approach is grassroots and participatory, aiming to keep decision-making from becoming concentrated and to build coverage from community questions and workers’ experiences. Its lens draws on dialectical materialism, social democracy, and democratic socialism. It endorses no party or candidate; it plans a transparent reader-donation model and will accept no corporate, PAC, or party funding. Publish reporting, explainers, fact-checks, clearly labeled satire and comedy, and multimedia in Bangla and English. Yellow Journalism is the satire/comedy desk label, not the newsroom masthead.
 - Probash Watch (`east-bengal-renaissance/probash-watch/`): EBR subsection; maintain dashboard source and public data here only. Follow its UPDATE_POLICY.md.
-- Academic profile (root): biography, CV, research records, publications, teaching, contact; link to full writing rather than reproduce it.
+- Academic profile (root): biography, CV, research records, publications, teaching, contact. Statistics teaching notes, methods protocols and reading lists live at `statistics/`.
 
 ## One home per article
 Choose the destination before drafting. Link from other sites with a title and short introduction. Preserve original publication dates and sources. Record a substantive revision date only when the content changes. Keep existing reader controls and accessible layouts.
