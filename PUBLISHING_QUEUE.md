@@ -14,31 +14,31 @@ Keep drafts outside this public repository until they are suitable for public vi
 | Bangladesh’s International Crimes Tribunal: History and Controversy | East Bengal Renaissance | Bangla + English | Published | Verify paired article links and homepage feature |
 | Bangladesh’s 11 Sector Reform Commission Reports | East Bengal Renaissance | Bangla + English | Published | Verify official report and PDF links periodically |
 | Bangladesh’s Labour Policy, Labour Law and Reform Commission | East Bengal Renaissance | Bangla + English | Published | Review legal updates and implementation status |
-| Early-life sugar restriction and adult cancer | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | Bangla + English | Published | Review the evidence and limitations as follow-up research appears |
+| Early-life sugar restriction and adult cancer | Biggan Jiggasha | Bangla + English | Published | Review the evidence and limitations as follow-up research appears |
 
-| Hinton’s AI writings: foundations, mathematics and limits | Biggan Jiggasha | Bangla + English | Published | Expand the reading map and verify claims against the original papers if new evidence warrants it |
-| AI and the future of mathematics | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | Bangla + English | Published | Revisit AI-claimed proofs as independent verification develops |
-| When the Internet Becomes Its Own Echo: AI-generated content, scientific evidence, and human creativity | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | Bangla + English | Published | Review evidence on synthetic-data training and update both editions if findings change |
-| Four Color Theorem: Faster Algorithms for Map Coloring | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | Bangla + English | Published | Keep paired article and complexity distinctions accurate |
+| Hinton’s AI writings: foundations, mathematics and limits | East Bengal Renaissance (moved from Biggan Jiggasha, 9 Dec 2026) | Bangla + English | Published | Expand the reading map and verify claims against the original papers if new evidence warrants it |
+| AI and the future of mathematics | East Bengal Renaissance (moved from Biggan Jiggasha, 9 Dec 2026) | Bangla + English | Published | Revisit AI-claimed proofs as independent verification develops |
+| When the Internet Becomes Its Own Echo: AI-generated content, scientific evidence, and human creativity | East Bengal Renaissance (moved from Biggan Jiggasha, 9 Dec 2026) | Bangla + English | Published | Review evidence on synthetic-data training and update both editions if findings change |
+| Four Color Theorem: Faster Algorithms for Map Coloring | Biggan Jiggasha | Bangla + English | Published | Keep paired article and complexity distinctions accurate |
 | Anker-based divisional garment wage proposal | East Bengal Renaissance | Bangla + English | Published | Replace provisional rates when local Anker benchmark data are verified |
 
-| Dependent Data: Why Models and Uncertainty Change | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | Bangla + English | Published | Review examples and references as the topic develops |
+| Dependent Data: Why Models and Uncertainty Change | Academic profile, /statistics/ (moved 9 Dec 2026) | Bangla + English | Published | Review examples and references as the topic develops |
 
-| A History of Number Theory: From Prime Numbers to Digital Signatures | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | Bangla + English | Published | Check references and image credits during editorial review |
+| A History of Number Theory: From Prime Numbers to Digital Signatures | East Bengal Renaissance (moved from Biggan Jiggasha, 9 Dec 2026) | Bangla + English | Published | Check references and image credits during editorial review |
 
-| The Evolution of Western Mathematics | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | Bangla + English | Published | Review references and image credits during editorial review |
-| The Evolution of East Asian Mathematics | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | Bangla + English | Published | Review references and image credits during editorial review |
-| The Evolution of Mathematics in the Indian Subcontinent | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | Bangla + English | Published | Review references and image credits during editorial review |
+| The Evolution of Western Mathematics | East Bengal Renaissance (moved from Biggan Jiggasha, 9 Dec 2026) | Bangla + English | Published | Review references and image credits during editorial review |
+| The Evolution of East Asian Mathematics | East Bengal Renaissance (moved from Biggan Jiggasha, 9 Dec 2026) | Bangla + English | Published | Review references and image credits during editorial review |
+| The Evolution of Mathematics in the Indian Subcontinent | East Bengal Renaissance (moved from Biggan Jiggasha, 9 Dec 2026) | Bangla + English | Published | Review references and image credits during editorial review |
 
 | Marxist Vocabulary: Alienation and Alliance Politics in Bangladesh | East Bengal Renaissance | Bangla + English | Published | Review the Bangladesh examples if new evidence or movement cases are added |
 | Marxist Vocabulary: Selected Terms Beginning with P | East Bengal Renaissance | Bangla + English | Published | Review the Bangladesh illustrations if new evidence or interpretations are added |
-| Balkh women’s names in health records: claim, source, and evidence boundaries | The Commons Wire | Bangla + English | Published | Recheck the primary reporting, evidence limits, and any corrections |
-| An Evidence-Free Counter-Narrative in the Name of Exposing Propaganda | The Commons Wire | Bangla + English | Published | Recheck source links and add corrections or primary documentation if available |
+| Balkh women’s names in health records: claim, source, and evidence boundaries | East Bengal Renaissance | Bangla + English | Published | Recheck the primary reporting, evidence limits, and any corrections |
+| An Evidence-Free Counter-Narrative in the Name of Exposing Propaganda | East Bengal Renaissance | Bangla + English | Published | Recheck source links and add corrections or primary documentation if available |
 | এআই ও গণিত: দ্বান্দ্বিক বস্তুবাদী দৃষ্টিতে | East Bengal Renaissance | Bangla + English | Published | Review both editions and cited research if significant evidence changes |
 | An Apology That Was Not the State’s: The 1996 Letter, 1971 Memory, and Accountability | East Bengal Renaissance | Bangla + English | Published | Review source links and update if historical or diplomatic records change |
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
-| How AI Models Work: A Statistical Perspective | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | English | Published | Check source links and update if model-training practices materially change |
+| How AI Models Work: A Statistical Perspective | East Bengal Renaissance (moved from Biggan Jiggasha, 9 Dec 2026) | English | Published | Check source links and update if model-training practices materially change |
 
-| A Simple Way to Work with Claude | বিজ্ঞানজিজ্ঞাসা / Biggan Jiggasha | Bangla + English | Published | Recheck the product rollout if the unified experience changes |
+| A Simple Way to Work with Claude | Biggan Jiggasha | Bangla + English | Retired | Removed 9 Dec 2026: fits no brand role; old URL forwards to the Biggan Jiggasha home |
