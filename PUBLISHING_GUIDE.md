@@ -1,8 +1,8 @@
 # One publishing system
 
 ## Permanent homes
-- পূর্ববঙ্গ বিজ্ঞান পরিষদ (`making-sense/`): popular science and research explainers, with a primary focus on biology and life sciences, ecology, environment, health, sustainability, and meditation research. Statistics, mathematics, and technology support these questions. Bangla, English, or paired editions.
-- Debabrata Basu (`making-sense/debabrata-basu/`): English-only long-term personal founding vision; update only when a real milestone occurs.
+- বিজ্ঞানজিজ্ঞাসা (`biggan-jiggasha/`): popular science and research explainers, with a primary focus on biology and life sciences, ecology, environment, health, sustainability, and meditation research. Statistics, mathematics, and technology support these questions. Bangla, English, or paired editions.
+- Debabrata Basu (`biggan-jiggasha/debabrata-basu/`): English-only long-term personal founding vision; update only when a real milestone occurs.
 - East Bengal Renaissance (`east-bengal-renaissance/`): East Bengal’s land, rivers, Sundarbans, coastal life, sustainable agriculture, folk music and culture, ancient Bengal, colonialism and anticolonial resistance, society, labour, policy, world affairs, and public health. Bangla, English, or paired editions.
 - The Commons Wire (`lokbani/`): U.S.-based independent international digital newsroom for working people. Its editorial approach is grassroots and participatory, aiming to keep decision-making from becoming concentrated and to build coverage from community questions and workers’ experiences. Its lens draws on dialectical materialism, social democracy, and democratic socialism. It endorses no party or candidate; it plans a transparent reader-donation model and will accept no corporate, PAC, or party funding. Publish reporting, explainers, fact-checks, clearly labeled satire and comedy, and multimedia in Bangla and English. Yellow Journalism is the satire/comedy desk label, not the newsroom masthead.
 - Probash Watch (`east-bengal-renaissance/probash-watch/`): EBR subsection; maintain dashboard source and public data here only. Follow its UPDATE_POLICY.md.
@@ -34,13 +34,13 @@ Reference standards: [American Historical Association, Statement on Standards of
 Publications should show one share panel only, after the complete article and references. Do not place share links above the article or repeat them at both the beginning and end. Keep accessible labels and provide a direct canonical link.
 
 ## Editing
-HTML controls page layouts and editorial text. `making-sense/app.js` still loads lesson and resource data from `content/learning/lessons.json` and `resources.json`. Old academic/CMS text fields do not control revised static pages. Update the actual HTML, and use JSON only where explicitly loaded. Probash Watch remains a compiled React app: edit source/ and rebuild when changing app functionality; public data updates need no rebuild.
+HTML controls page layouts and editorial text. `biggan-jiggasha/app.js` still loads lesson and resource data from `content/learning/lessons.json` and `resources.json`. Old academic/CMS text fields do not control revised static pages. Update the actual HTML, and use JSON only where explicitly loaded. Probash Watch remains a compiled React app: edit source/ and rebuild when changing app functionality; public data updates need no rebuild.
 
 ## Publishing and review
 Use PUBLISHING_QUEUE.md for all ideas: Idea → Draft → Review → Published. One current priority across the system is enough. In a weekly 30-minute review, check corrections and broken links, inspect scheduled output, then choose the next priority. There is no per-section publication quota.
 
 ## Migration
-`publishing-migration.json` maps the moved files. Old public HTML addresses forward to their corresponding pages, preserving hash/query through `/assets/redirect.js`; ordinary links and canonical URLs use the new addresses. The general reading anthology was split: statistical history/research collections remain in পূর্ববঙ্গ বিজ্ঞান পরিষদ; other reading moved to EBR. Old reading anchors provide forwarding links. Do not republish data or full articles at legacy addresses. Scheduled news writes must use the nested Probash Watch path.
+`publishing-migration.json` maps the moved files. Old public HTML addresses forward to their corresponding pages, preserving hash/query through `/assets/redirect.js`; ordinary links and canonical URLs use the new addresses. The general reading anthology was split: statistical history/research collections remain in বিজ্ঞানজিজ্ঞাসা; other reading moved to EBR. Old reading anchors provide forwarding links. Do not republish data or full articles at legacy addresses. Scheduled news writes must use the nested Probash Watch path.
 
 ## Shared reading and accessibility
 All public pages load /assets/edition.js, reading-shade.js, site-tools.js and shared CSS. Do not add separate theme algorithms or autoplay. Automatic display uses solar elevation only after a visitor explicitly requests geolocation; otherwise a local-clock 18:00–20:00 fade-in and 06:00–08:00 fade-out. The same stored automatic/light/dark preference applies across this origin. Coordinates remain in memory.

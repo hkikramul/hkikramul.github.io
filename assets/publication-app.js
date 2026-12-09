@@ -1,6 +1,6 @@
 (()=>{'use strict';
 if(window.__publicationApp)return;window.__publicationApp=true;
-const path=location.pathname,site=path.startsWith('/east-bengal-renaissance/')?'east-bengal-renaissance':path.startsWith('/making-sense/')?'making-sense':'';
+const path=location.pathname,site=path.startsWith('/east-bengal-renaissance/')?'east-bengal-renaissance':path.startsWith('/biggan-jiggasha/')?'biggan-jiggasha':'';
 if(!site||path.includes('/admin/'))return;
 const base='/'+site+'/',bn=(document.documentElement.lang||'').startsWith('bn'),t=(b,e)=>bn?b:e,storage='publication-reading-list:'+site;
 const isHome=path===base||path===base+'index.html',isLibrary=path===base+'app-library.html',isOffline=path===base+'offline.html';

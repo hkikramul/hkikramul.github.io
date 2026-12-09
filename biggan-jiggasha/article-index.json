@@ -1,219 +1,219 @@
 [
   {
     "title": "এআই কি ওষুধ আবিষ্কার করছে, নাকি সম্ভাব্য অণু বাছছে?",
-    "url": "https://hkikramul.github.io/making-sense/ai-drug-discovery-bangladesh.html",
+    "url": "https://hkikramul.github.io/biggan-jiggasha/ai-drug-discovery-bangladesh.html",
     "description": "ড্রাগ ডিসকভারিতে কম্পিউটার ও এআইয়ের ভূমিকা, সীমা, Rentosertib এবং বাংলাদেশের গবেষণা-অবকাঠামো।"
   },
   {
     "title": "Is AI Discovering Drugs, or Shortlisting Molecules to Test?",
-    "url": "https://hkikramul.github.io/making-sense/ai-drug-discovery-bangladesh-en.html",
+    "url": "https://hkikramul.github.io/biggan-jiggasha/ai-drug-discovery-bangladesh-en.html",
     "description": "A fact-checked guide to computational drug discovery, rentosertib and research capacity in Bangladesh."
   },
   {
     "title": "হিন্টনের এআই-লেখা: ভিত্তি, গণিত ও সীমা",
-    "url": "https://hkikramul.github.io/making-sense/hinton-ai-guide.html",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/hinton-ai-guide.html",
     "description": "হিন্টন ও সহলেখকদের নয়টি গুরুত্বপূর্ণ এআই-প্রবন্ধ: ধারণা, গাণিতিক যুক্তি, প্রমাণের অবস্থা ও সীমা।"
   },
   {
     "title": "Reading Hinton’s AI Work: Foundations, Mathematics and Limits (English)",
-    "url": "https://hkikramul.github.io/making-sense/hinton-ai-guide-en.html",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/hinton-ai-guide-en.html",
     "description": "A guide to nine landmark AI papers: their ideas, mathematics, evidence status and limits."
   },
   {
     "title": "ক্লডে কাজ সহজ করার একটি কৌশল",
-    "url": "https://hkikramul.github.io/making-sense/claude-simple-task-workflow.html",
+    "url": "https://hkikramul.github.io/biggan-jiggasha/claude-simple-task-workflow.html",
     "description": "লক্ষ্য, প্রেক্ষাপট, কাঙ্ক্ষিত ফল ও যাচাই—ক্লডকে কাজ বুঝিয়ে বলার চার ধাপ।"
   },
   {
     "title": "A Simple Way to Work with Claude (English)",
-    "url": "https://hkikramul.github.io/making-sense/claude-simple-task-workflow-en.html",
+    "url": "https://hkikramul.github.io/biggan-jiggasha/claude-simple-task-workflow-en.html",
     "description": "A four-step workflow for stating the goal, context, output and verification."
   },
   {
     "title": "একটি কাট-অফ বদলালে গবেষণার সিদ্ধান্তও বদলায়",
-    "url": "https://hkikramul.github.io/making-sense/bkmr-dynamic-threshold.html",
+    "url": "https://hkikramul.github.io/statistics/bkmr-dynamic-threshold.html",
     "description": "BKMR-এ স্থির ও পরিবর্তনশীল PIP cutoff, সিমুলেশন-ফল এবং গবেষণাটির সীমা।"
   },
   {
     "title": "When a Cutoff Changes the Research Decision (English)",
-    "url": "https://hkikramul.github.io/making-sense/bkmr-dynamic-threshold-en.html",
+    "url": "https://hkikramul.github.io/statistics/bkmr-dynamic-threshold-en.html",
     "description": "A dynamic PIP cutoff for BKMR: the simulation results, environmental-health example, and limits."
   },
   {
     "title": "উচ্চতর পরিসংখ্যান",
-    "url": "https://hkikramul.github.io/making-sense/advanced.html"
+    "url": "https://hkikramul.github.io/statistics/advanced.html"
   },
   {
     "title": "ai content feedback loop (English)",
-    "url": "https://hkikramul.github.io/making-sense/ai-content-feedback-loop-en.html",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-content-feedback-loop-en.html",
     "description": "এআই কনটেন্টের প্রতিধ্বনি-চক্রমানুষের লেখা, এআই মডেল এবং অনলাইন কনটেন্টের মধ্যে ফিরে আসা চক্রের বিমূর্ত চিত্র।"
   },
   {
     "title": "এআই কনটেন্টের প্রতিধ্বনি-চক্রমানুষের লেখা, এআই মডেল এবং অনলাইন কনটেন্টের মধ্যে ফিরে আসা চক্রের বিমূর্ত চিত্র।",
-    "url": "https://hkikramul.github.io/making-sense/ai-content-feedback-loop.html"
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-content-feedback-loop.html"
   },
   {
     "title": "যন্ত্র কীভাবে শেখে?",
-    "url": "https://hkikramul.github.io/making-sense/ai-machine-learning-search-statistics.html"
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-machine-learning-search-statistics.html"
   },
   {
     "title": "ai mathematics future (English)",
-    "url": "https://hkikramul.github.io/making-sense/ai-mathematics-future-en.html",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-future-en.html",
     "description": "গণিত ও কৃত্রিম বুদ্ধিমত্তাতথ্য, গাণিতিক মডেল ও মানুষের ব্যাখ্যার মধ্যে সংযোগের একটি বিমূর্ত চিত্র।তথ্যমডেলব্যাখ্যা"
   },
   {
     "title": "গণিত ও কৃত্রিম বুদ্ধিমত্তাতথ্য, গাণিতিক মডেল ও মানুষের ব্যাখ্যার মধ্যে সংযোগের একটি বিমূর্ত চিত্র।তথ্যমডেলব্যাখ্যা",
-    "url": "https://hkikramul.github.io/making-sense/ai-mathematics-future.html"
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-future.html"
   },
   {
     "title": "এআই মডেল কীভাবে কাজ করে?",
-    "url": "https://hkikramul.github.io/making-sense/ai-models-statistical-perspective-en.html"
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-models-statistical-perspective-en.html"
   },
   {
     "title": "ক্লিনিক্যাল গবেষণা ও পেশাগত উপকরণ",
-    "url": "https://hkikramul.github.io/making-sense/biopharma-clinical-research.html"
+    "url": "https://hkikramul.github.io/statistics/biopharma-clinical-research.html"
   },
   {
     "title": "নাচ ও মানসিক স্বাস্থ্য নিয়ে গবেষণা",
-    "url": "https://hkikramul.github.io/making-sense/dance-depression.html"
+    "url": "https://hkikramul.github.io/biggan-jiggasha/dance-depression.html"
   },
   {
     "title": "dependent data statistics (English)",
-    "url": "https://hkikramul.github.io/making-sense/dependent-data-statistics-en.html",
+    "url": "https://hkikramul.github.io/statistics/dependent-data-statistics-en.html",
     "description": "নির্ভরশীল ডেটা: মডেল ও অনিশ্চয়তা"
   },
   {
     "title": "নির্ভরশীল ডেটা: মডেল ও অনিশ্চয়তা",
-    "url": "https://hkikramul.github.io/making-sense/dependent-data-statistics.html"
+    "url": "https://hkikramul.github.io/statistics/dependent-data-statistics.html"
   },
   {
     "title": "শিক্ষকদের জন্য",
-    "url": "https://hkikramul.github.io/making-sense/educators.html"
+    "url": "https://hkikramul.github.io/statistics/educators.html"
   },
   {
     "title": "Less Sugar in the First 1,000 Days: What a Study Found About Cancer and Aging",
-    "url": "https://hkikramul.github.io/making-sense/first-1000-days-sugar-cancer-en.html",
+    "url": "https://hkikramul.github.io/biggan-jiggasha/first-1000-days-sugar-cancer-en.html",
     "description": "জীবনের প্রথম ১,০০০ দিনে কম চিনি: ক্যানসার ও বার্ধক্য নিয়ে কী জানাল গবেষণা?"
   },
   {
     "title": "জীবনের প্রথম ১,০০০ দিনে কম চিনি: ক্যানসার ও বার্ধক্য নিয়ে কী জানাল গবেষণা?",
-    "url": "https://hkikramul.github.io/making-sense/first-1000-days-sugar-cancer.html"
+    "url": "https://hkikramul.github.io/biggan-jiggasha/first-1000-days-sugar-cancer.html"
   },
   {
     "title": "শিশুর প্রথম গবেষণাগার হোক তার চারপাশের পৃথিবী",
-    "url": "https://hkikramul.github.io/making-sense/first-laboratory-play-based-learning.html"
+    "url": "https://hkikramul.github.io/biggan-jiggasha/first-laboratory-play-based-learning.html"
   },
   {
     "title": "four color theorem (English)",
-    "url": "https://hkikramul.github.io/making-sense/four-color-theorem-en.html",
+    "url": "https://hkikramul.github.io/biggan-jiggasha/four-color-theorem-en.html",
     "description": "চার রঙে মানচিত্র রাঙানোসীমানা ভাগ করা একটি বিমূর্ত মানচিত্রে চার রঙের অঞ্চল।পাশাপাশি অঞ্চল · ভিন্ন রং"
   },
   {
     "title": "চার রঙে মানচিত্র রাঙানোসীমানা ভাগ করা একটি বিমূর্ত মানচিত্রে চার রঙের অঞ্চল।পাশাপাশি অঞ্চল · ভিন্ন রং",
-    "url": "https://hkikramul.github.io/making-sense/four-color-theorem.html"
+    "url": "https://hkikramul.github.io/biggan-jiggasha/four-color-theorem.html"
   },
   {
     "title": "গ্যালটন বোর্ডে সম্ভাবনা",
-    "url": "https://hkikramul.github.io/making-sense/galton-board.html"
+    "url": "https://hkikramul.github.io/statistics/galton-board.html"
   },
   {
     "title": "How Do We Measure Income Inequality?",
-    "url": "https://hkikramul.github.io/making-sense/gini-coefficient-en.html",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/gini-coefficient-en.html",
     "description": "জিনি সহগ ও লরেঞ্জ বক্ররেখাসমতার রেখার নিচে থাকা লরেঞ্জ বক্ররেখা; দুই রেখার মাঝের ক্ষেত্রফল বৈষম্য বোঝাতে সাহায্য করে।সমতার রেখালরেঞ্জ বক্ররেখাAজনসংখ্যা →আয়ের অংশ ↑"
   },
   {
     "title": "আয়ের বৈষম্য কীভাবে মাপা হয়?",
-    "url": "https://hkikramul.github.io/making-sense/gini-coefficient.html"
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/gini-coefficient.html"
   },
   {
     "title": "history mathematics east asian (English)",
-    "url": "https://hkikramul.github.io/making-sense/history-mathematics-east-asian-en.html",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/history-mathematics-east-asian-en.html",
     "description": "পূর্ব এশিয়ার গণিতের বিবর্তন"
   },
   {
     "title": "পূর্ব এশিয়ার গণিতের বিবর্তন",
-    "url": "https://hkikramul.github.io/making-sense/history-mathematics-east-asian.html"
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/history-mathematics-east-asian.html"
   },
   {
     "title": "history mathematics indian subcontinent (English)",
-    "url": "https://hkikramul.github.io/making-sense/history-mathematics-indian-subcontinent-en.html",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/history-mathematics-indian-subcontinent-en.html",
     "description": "গণিতের ইতিহাস ও জ্ঞানপ্রবাহপ্রাচীন জ্যোতির্বৈজ্ঞানিক চিত্র থেকে বিভিন্ন অঞ্চলে গণিতের জ্ঞানপ্রবাহের বিমূর্ত মানচিত্র।জ্ঞান ভ্রমণ করে"
   },
   {
     "title": "গণিতের ইতিহাস ও জ্ঞানপ্রবাহপ্রাচীন জ্যোতির্বৈজ্ঞানিক চিত্র থেকে বিভিন্ন অঞ্চলে গণিতের জ্ঞানপ্রবাহের বিমূর্ত মানচিত্র।জ্ঞান ভ্রমণ করে",
-    "url": "https://hkikramul.github.io/making-sense/history-mathematics-indian-subcontinent.html"
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/history-mathematics-indian-subcontinent.html"
   },
   {
     "title": "history mathematics western (English)",
-    "url": "https://hkikramul.github.io/making-sense/history-mathematics-western-en.html",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/history-mathematics-western-en.html",
     "description": "পশ্চিমা গণিতের বিবর্তন"
   },
   {
     "title": "পশ্চিমা গণিতের বিবর্তন",
-    "url": "https://hkikramul.github.io/making-sense/history-mathematics-western.html"
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/history-mathematics-western.html"
   },
   {
     "title": "মানুষের ইন্দ্রিয় ও চেতনা",
-    "url": "https://hkikramul.github.io/making-sense/human-senses-consciousness-agency.html"
+    "url": "https://hkikramul.github.io/biggan-jiggasha/human-senses-consciousness-agency.html"
   },
   {
     "title": "Poisoning the Knowledge Ecosystem: Could AI Lose Its Way in Its Own Data?",
-    "url": "https://hkikramul.github.io/making-sense/knowledge-ecosystem-ai-en.html",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/knowledge-ecosystem-ai-en.html",
     "description": "জ্ঞানের বাস্তুতন্ত্রে বিষ: এআই কি নিজের তৈরি তথ্যেই একদিন পথ হারাবে?"
   },
   {
     "title": "জ্ঞানের বাস্তুতন্ত্রে বিষ: এআই কি নিজের তৈরি তথ্যেই একদিন পথ হারাবে?",
-    "url": "https://hkikramul.github.io/making-sense/knowledge-ecosystem-ai.html"
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/knowledge-ecosystem-ai.html"
   },
   {
     "title": "microplastics food bangladesh (English)",
-    "url": "https://hkikramul.github.io/making-sense/microplastics-food-bangladesh-en.html",
+    "url": "https://hkikramul.github.io/biggan-jiggasha/microplastics-food-bangladesh-en.html",
     "description": "খাবারে মাইক্রোপ্লাস্টিকখাদ্য ও পরিবেশের নমুনায় ক্ষুদ্র কণাকে বড় করে দেখানোর বৈজ্ঞানিক চিত্র।ক্ষুদ্র কণা · বড় প্রশ্ন"
   },
   {
     "title": "খাবারে মাইক্রোপ্লাস্টিকখাদ্য ও পরিবেশের নমুনায় ক্ষুদ্র কণাকে বড় করে দেখানোর বৈজ্ঞানিক চিত্র।ক্ষুদ্র কণা · বড় প্রশ্ন",
-    "url": "https://hkikramul.github.io/making-sense/microplastics-food-bangladesh.html"
+    "url": "https://hkikramul.github.io/biggan-jiggasha/microplastics-food-bangladesh.html"
   },
   {
     "title": "গবেষণার উপকরণ খুঁজুন",
-    "url": "https://hkikramul.github.io/making-sense/notes.html"
+    "url": "https://hkikramul.github.io/statistics/notes.html"
   },
   {
     "title": "number theory (English)",
-    "url": "https://hkikramul.github.io/making-sense/number-theory-en.html",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/number-theory-en.html",
     "description": "সংখ্যাতত্ত্বের ইতিহাস: মৌলিক সংখ্যা থেকে ডিজিটাল স্বাক্ষর"
   },
   {
     "title": "সংখ্যাতত্ত্বের ইতিহাস: মৌলিক সংখ্যা থেকে ডিজিটাল স্বাক্ষর",
-    "url": "https://hkikramul.github.io/making-sense/number-theory.html"
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/number-theory.html"
   },
   {
     "title": "প্রধান উপাদান বিশ্লেষণ",
-    "url": "https://hkikramul.github.io/making-sense/pca.html"
+    "url": "https://hkikramul.github.io/statistics/pca.html"
   },
   {
     "title": "pig kidney one year (English)",
-    "url": "https://hkikramul.github.io/making-sense/pig-kidney-one-year-en.html",
+    "url": "https://hkikramul.github.io/biggan-jiggasha/pig-kidney-one-year-en.html",
     "description": "শূকরের কিডনি নিয়ে এক বছর"
   },
   {
     "title": "শূকরের কিডনি নিয়ে এক বছর",
-    "url": "https://hkikramul.github.io/making-sense/pig-kidney-one-year.html"
+    "url": "https://hkikramul.github.io/biggan-jiggasha/pig-kidney-one-year.html"
   },
   {
     "title": "পাঠতালিকা",
-    "url": "https://hkikramul.github.io/making-sense/reading.html"
+    "url": "https://hkikramul.github.io/statistics/reading.html"
   },
   {
     "title": "রিগ্রেশন বিশ্লেষণের নির্দেশিকা",
-    "url": "https://hkikramul.github.io/making-sense/regression-protocol.html"
+    "url": "https://hkikramul.github.io/statistics/regression-protocol.html"
   },
   {
     "title": "গবেষণার ফল বুঝুন",
-    "url": "https://hkikramul.github.io/making-sense/research-explained.html"
+    "url": "https://hkikramul.github.io/statistics/research-explained.html"
   },
   {
     "title": "পরিসংখ্যানের প্রথম পাঠ",
-    "url": "https://hkikramul.github.io/making-sense/statistics.html"
+    "url": "https://hkikramul.github.io/statistics/statistics.html"
   }
 ]

@@ -1,7 +1,7 @@
 /* পূর্ববঙ্গ নবজাগরণ / East Bengal Renaissance: research-institute homepage.
    Loaded only by index.html and index-en.html. Style only: no text lives here.
    Palette: archival paper, ink black, vermilion (print and protest), indigo (Bengal's indigo revolt). */
-@font-face{font-family:"EBR Serif";src:url("/making-sense/fonts/bengali-serif.woff") format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:"EBR Serif";src:url("/biggan-jiggasha/fonts/bengali-serif.woff") format("woff");font-weight:100 900;font-display:swap}
 
 html:not([data-theme="dark"]) body:has(.eb-site){
   --paper:#f4efe6;--paper-2:#ebe4d6;--card:#fbf8f2;--ink:#141414;--ink-2:#2b2b2b;--muted:#5d5a54;--line:#d6cdbd;

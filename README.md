@@ -1,8 +1,8 @@
 # Ikramul’s publishing system
 
 - Academic profile: https://hkikramul.github.io/
-- পূর্ববঙ্গ বিজ্ঞান পরিষদ: https://hkikramul.github.io/making-sense/
-- Debabrata Basu founding vision (English): https://hkikramul.github.io/making-sense/debabrata-basu/
+- বিজ্ঞানজিজ্ঞাসা: https://hkikramul.github.io/biggan-jiggasha/
+- Debabrata Basu founding vision (English): https://hkikramul.github.io/biggan-jiggasha/debabrata-basu/
 - East Bengal Renaissance: https://hkikramul.github.io/east-bengal-renaissance/
 - The Commons Wire — independent grassroots media for working people: https://hkikramul.github.io/lokbani/
 - Yellow Journalism is the clearly labeled satire and comedy desk within The Commons Wire.
