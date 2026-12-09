@@ -1,7 +1,7 @@
 # Ikramul’s publishing system
 
 - Academic profile: https://hkikramul.github.io/
-- Making Sense: https://hkikramul.github.io/making-sense/
+- পূর্ববঙ্গ বিজ্ঞান পরিষদ: https://hkikramul.github.io/making-sense/
 - Debabrata Basu founding vision (English): https://hkikramul.github.io/making-sense/debabrata-basu/
 - East Bengal Renaissance: https://hkikramul.github.io/east-bengal-renaissance/
 - The Commons Wire — independent grassroots media for working people: https://hkikramul.github.io/lokbani/
