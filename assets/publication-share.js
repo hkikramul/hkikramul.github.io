@@ -42,7 +42,7 @@ publishing.append(button(t('প্রকাশনার জন্য শির�
 box.append(publishing);
 const more=el('details','publication-share-more');more.append(el('summary','',t('আরও মাধ্যম ও লেখালেখি','More platforms & writing')));
 const extra=el('div','publication-share-row');for(const [name,href] of services.slice(5)){const a=el('a','publication-share-button',name);a.href=href;if(/^https:/.test(href)){a.target='_blank';a.rel='noopener noreferrer';}extra.append(a);}
-extra.append(button(t('উদ্ধৃতির লিংক কপি','Copy citation link'),()=>copy(title+' — '+(location.pathname.startsWith('/biggan-jiggasha/')?'Biggan Jiggasha':'East Bengal Renaissance')+'. '+link)));
+extra.append(button(t('উদ্ধৃতির লিংক কপি','Copy citation link'),()=>copy(title+' — '+(location.pathname.startsWith('/bijnan-parishad/')?'East Bengal Bijnan Parishad':'East Bengal Renaissance')+'. '+link)));
 more.append(extra,el('p','publication-share-note',t('Instagram, Messenger, Signal, Mastodon ও অন্যান্য মাধ্যমে পাঠাতে ফোনের Share মেনু ব্যবহার করুন, অথবা লিংক/সারাংশ কপি করে পেস্ট করুন।','For Instagram, Messenger, Signal, Mastodon and other apps, use your device’s share menu or paste the copied link/summary.')));box.append(more,status);return box;
 }
 for(const old of root.querySelectorAll('.share-tools')){old.hidden=true;old.setAttribute('aria-hidden','true');}

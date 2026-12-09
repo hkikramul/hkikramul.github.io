@@ -13,7 +13,7 @@ section{scroll-margin-top:12px}.section-title{border-top:2px solid;padding-top:1
 @media(max-width:700px){.mast{display:block}.latin{font-size:19px}.lead,.grid,.notes{grid-template-columns:1fr;gap:14px}nav{gap:8px 16px}.lead{margin:24px 0}.grid article{border-bottom:1px solid #c4d0c4}.strip{font-size:.75rem}}
 .mast a{text-decoration:none}
 
-/* Biggan Jiggasha: independent science magazine system */
+/* East Bengal Bijnan Parishad: independent science magazine system */
 :root{--science-ink:#23382f;--science-muted:#586b61;--science-paper:#fbfcf8;--science-line:#dce5d8;--science-accent:#527a5b;--science-warm:#b86a49;--science-water:#6a8790}
 html{scroll-padding-top:20px}
 body:has(.wrap){background:var(--science-paper);color:var(--science-ink);font-size:18px;line-height:1.78}
@@ -155,7 +155,7 @@ body:has(.wrap)>footer .wrap{padding-inline:0}
 .article-page>h1,.article-page>.eyebrow,.article-page>.intro,.article-page>.micro,.article-page>.takeaway,.article-page>.contents{max-width:860px}
 .article-page>figure,.article-page>.graphic,.article-page>.wide-figure{width:100%;max-width:980px}
 
-/* Biggan Jiggasha magazine layout: image-led feature and compact story rail. */
+/* East Bengal Bijnan Parishad magazine layout: image-led feature and compact story rail. */
 .wrap{width:min(1560px,94vw)}
 .wrap .strip{font-size:.76rem;padding:8px 0}
 .wrap .mast{padding:14px 0 13px;gap:16px}
@@ -216,7 +216,7 @@ body:has(.wrap)>footer .wrap{padding-inline:0}
 }
 @media(prefers-reduced-motion:reduce){.story-art svg{transition:none}}
 
-/* Quanta-inspired editorial hierarchy, adapted for Biggan Jiggasha's own identity. */
+/* Quanta-inspired editorial hierarchy, adapted for East Bengal Bijnan Parishad's own identity. */
 .wrap .mast{align-items:center}
 .wrap nav{justify-content:flex-start;gap:clamp(15px,2.2vw,31px);padding-block:12px;border-bottom:1px solid #b9c5bd}
 .wrap nav a{font-size:.83rem}
@@ -266,7 +266,7 @@ h1,h2,h3,h4,.mast h1{letter-spacing:normal}
 .lead p,.story-copy p,.desk p{line-height:1.9}
 
 /* ---- 2026-12 brand layer for article pages: navy #0f1b2d + amber #f6b73c. Light theme only; dark mode keeps reading-shade colours. Homepage uses home.css. ---- */
-@font-face{font-family:"PBP Serif";src:url("/biggan-jiggasha/fonts/bengali-serif.woff") format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:"PBP Serif";src:url("/bijnan-parishad/fonts/bengali-serif.woff") format("woff");font-weight:100 900;font-display:swap}
 html:not([data-theme="dark"]) body:not(.pbp-home){--navy:#0f1b2d;--navy-2:#172a45;--amber:#f6b73c;--amber-soft:#fdf1d8;--amber-ink:#8a5a00;--paper:#faf8f3;--ink:#14202f;--muted:#566173;--line:#e4dfd4;background:#faf8f3;color:#1d2735}
 /* Masthead on article pages (.wrap layout) */
 html:not([data-theme="dark"]) body:not(.pbp-home) .wrap>header{padding:0;background:var(--navy);color:#e8edf5;box-shadow:0 0 0 100vmax var(--navy);clip-path:inset(0 -100vmax)}

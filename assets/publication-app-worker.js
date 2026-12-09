@@ -1,7 +1,7 @@
 'use strict';
 const scope=new URL(self.registration.scope),prefix='publication-'+scope.pathname.split('/')[1],core=prefix+'-core-v1',saved=prefix+'-saved-v1';
 const own=p=>new URL(p,scope).href;
-const coreUrls=['','index.html','app-library.html','offline.html','manifest.webmanifest','app-icon-192.png','app-icon-512.png','feed.xml','article-index.json','/assets/publication-app.js','/assets/publication-app.css','/assets/publication-share.js','/assets/publication-share.css','/assets/three-sites.css','/assets/legacy-layout.css',scope.pathname.startsWith('/biggan-jiggasha/')?'magazine.css':'editorial.css'].map(own);
+const coreUrls=['','index.html','app-library.html','offline.html','manifest.webmanifest','app-icon-192.png','app-icon-512.png','feed.xml','article-index.json','/assets/publication-app.js','/assets/publication-app.css','/assets/publication-share.js','/assets/publication-share.css','/assets/three-sites.css','/assets/legacy-layout.css',scope.pathname.startsWith('/bijnan-parishad/')?'magazine.css':'editorial.css'].map(own);
 const inScope=u=>u.origin===scope.origin&&u.pathname.startsWith(scope.pathname)&&!u.pathname.includes('/admin/');
 const normalize=u=>{const v=new URL(u);v.hash='';const lang=v.searchParams.get('lang');v.search='';if(lang==='en'||lang==='bn')v.searchParams.set('lang',lang);return v.href};
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(core);await c.addAll(coreUrls);await self.skipWaiting()})()));

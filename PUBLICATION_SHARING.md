@@ -1,5 +1,5 @@
 # Publication sharing
-For every new East Bengal Renaissance or Biggan Jiggasha article, include these tags in the head:
+For every new East Bengal Renaissance or East Bengal Bijnan Parishad article, include these tags in the head:
 
 ```html
 <link rel="stylesheet" href="/assets/publication-share.css">
