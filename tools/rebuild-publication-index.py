@@ -12,7 +12,7 @@ ROOT=Path(__file__).resolve().parents[1]
 ORIGIN="https://hkikramul.github.io"
 SITES={
     "east-bengal-renaissance":("পূর্ববঙ্গ নবজাগরণ | East Bengal Renaissance","ইতিহাস, সংস্কৃতি, সমাজ ও প্রকৃতি"),
-    "making-sense":("বিজ্ঞানজিজ্ঞাসা | Biggan Jiggasha","বিজ্ঞান, গবেষণা ও জীববৈচিত্র্য"),
+    "biggan-jiggasha":("বিজ্ঞানজিজ্ঞাসা | Biggan Jiggasha","বিজ্ঞান, গবেষণা ও জীববৈচিত্র্য"),
 }
 SKIP={"index.html","en.html","editor.html","our-commitment.html","1971-our-identity.html","app-library.html","offline.html"}
 class Meta(HTMLParser):
