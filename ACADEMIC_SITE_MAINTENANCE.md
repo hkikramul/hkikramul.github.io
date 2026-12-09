@@ -2,18 +2,18 @@
 
 Public pages: index.html, research.html, teaching.html, presentations.html, notes.html. Edit these files directly; these pages no longer load the legacy content-loader.js, so stale CMS JSON cannot overwrite the revised layout. The legacy editor continues to serve other existing content; its old academic fields do not control these pages.
 
-Keep homepage updates limited to meaningful research/teaching milestones. Update accepted versus delivered status after events. Keep working schedules, tentative conference targets and unpublished protocols in private planning files; Google Calendar holds scheduled commitments. Review links and dates each semester. Keep পূর্ববঙ্গ বিজ্ঞান পরিষদ independent.
+Keep homepage updates limited to meaningful research/teaching milestones. Update accepted versus delivered status after events. Keep working schedules, tentative conference targets and unpublished protocols in private planning files; Google Calendar holds scheduled commitments. Review links and dates each semester. Keep বিজ্ঞানজিজ্ঞাসা independent.
 
 Preserve manuscript version history on research.html. Do not infer completion from scheduled work.
 
 ## Audience and content ownership
 Academic site: biography, CV, research projects/manuscripts, delivered/accepted research presentations, teaching appointments/philosophy/course handouts, seminar records and project-specific scholarly references.
-পূর্ববঙ্গ বিজ্ঞান পরিষদ: introductory lessons and interactive tools, graduate tutorial notes, conceptual method explainers, general biomedical learning pathway, educator reading guide, statistics reading and research collections. Maintain full learning resources only there and link from academic pages.
-পূর্ববঙ্গ বিজ্ঞান পরিষদ static page layout/text is edited in HTML; lessons and searchable resources still load from content/learning/lessons.json and resources.json via app.js. Legacy CMS text fields do not control revised static pages.
+বিজ্ঞানজিজ্ঞাসা: introductory lessons and interactive tools, graduate tutorial notes, conceptual method explainers, general biomedical learning pathway, educator reading guide, statistics reading and research collections. Maintain full learning resources only there and link from academic pages.
+বিজ্ঞানজিজ্ঞাসা static page layout/text is edited in HTML; lessons and searchable resources still load from content/learning/lessons.json and resources.json via app.js. Legacy CMS text fields do not control revised static pages.
 
 ## Resource discovery
-Use the same six primary links plus Focus & Goals on all academic pages. Presentations remain linked under Research. notes.html is the searchable Study Resources entry point; পূর্ববঙ্গ বিজ্ঞান পরিষদ keeps the full graduate tutorial content, linked directly from the index. When adding a resource, add a matching resource-item to the index with a descriptive title, topic, data-search keywords and direct file/reference links. Keep individual expert links accessible. Preserve existing URLs and anchors. Do not label dated seminars upcoming after their date without checking their status; a seminar record does not imply attendance.
+Use the same six primary links plus Focus & Goals on all academic pages. Presentations remain linked under Research. notes.html is the searchable Study Resources entry point; বিজ্ঞানজিজ্ঞাসা keeps the full graduate tutorial content, linked directly from the index. When adding a resource, add a matching resource-item to the index with a descriptive title, topic, data-search keywords and direct file/reference links. Keep individual expert links accessible. Preserve existing URLs and anchors. Do not label dated seminars upcoming after their date without checking their status; a seminar record does not imply attendance.
 
 
 ## Consolidated publishing structure
-PUBLISHING_GUIDE.md defines current content ownership. Public affairs, social essays, general books/culture and films belong to EBR. Debabrata Basu is an English-only section of পূর্ববঙ্গ বিজ্ঞান পরিষদ. Probash Watch belongs to EBR. Preserve old HTML redirects.
+PUBLISHING_GUIDE.md defines current content ownership. Public affairs, social essays, general books/culture and films belong to EBR. Debabrata Basu is an English-only section of বিজ্ঞানজিজ্ঞাসা. Probash Watch belongs to EBR. Preserve old HTML redirects.

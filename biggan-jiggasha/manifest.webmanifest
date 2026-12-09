@@ -1,9 +1,9 @@
 {
-  "id": "/making-sense/",
-  "start_url": "/making-sense/",
-  "scope": "/making-sense/",
-  "name": "পূর্ববঙ্গ বিজ্ঞান পরিষদ | East Bengal Bijnan Parishad",
-  "short_name": "পূর্ববঙ্গ বিজ্ঞান পরিষদ",
+  "id": "/biggan-jiggasha/",
+  "start_url": "/biggan-jiggasha/",
+  "scope": "/biggan-jiggasha/",
+  "name": "বিজ্ঞানজিজ্ঞাসা | Biggan Jiggasha",
+  "short_name": "বিজ্ঞানজিজ্ঞাসা",
   "description": "বিজ্ঞান, গবেষণা ও জীববৈচিত্র্য",
   "lang": "bn",
   "dir": "ltr",
@@ -12,13 +12,13 @@
   "theme_color": "#173e55",
   "icons": [
     {
-      "src": "/making-sense/app-icon-192.png",
+      "src": "/biggan-jiggasha/app-icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/making-sense/app-icon-512.png",
+      "src": "/biggan-jiggasha/app-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
