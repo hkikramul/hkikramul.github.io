@@ -75,23 +75,39 @@ for filename in changed:
     stem = p.stem.removesuffix("-en")
     pairs.add(p.parent / stem)
 
+def existed(path):
+    if not BASE or set(BASE) == {"0"}:
+        return False
+    return subprocess.run(["git","cat-file","-e",f"{BASE}:{path.as_posix()}"], capture_output=True).returncode == 0
+
+def legacy_single(missing, present):
+    # An archive page that existed with one edition before this change may be edited
+    # (for example to correct or remove a graphic) without fabricating a translation.
+    return existed(present) and not existed(missing)
+
 errors = []
 for stem in sorted(pairs):
     bn = stem.with_name(stem.name + ".html")
     en = stem.with_name(stem.name + "-en.html")
+    single = (not bn.is_file() and legacy_single(bn, en)) or (not en.is_file() and legacy_single(en, bn))
     for path, lang, other in [(bn,"bn",en),(en,"en",bn)]:
         if not path.is_file():
-            errors.append(f"Missing {lang} edition: {path}")
+            if legacy_single(path, other):
+                print(f"Note: legacy single-edition page, {lang} edition not required: {path}")
+            else:
+                errors.append(f"Missing {lang} edition: {path}")
             continue
         page = Page(path)
-        if not page.visual:
-            errors.append(f"{path}: missing marked explanatory visual")
+        if page.visual != Page(other).visual if other.is_file() else False:
+            errors.append(f"{path}: editions differ on whether they carry an editorial visual")
         if page.visual and not page.visual_css:
             errors.append(f"{path}: missing editorial visual stylesheet")
         if page.lang != lang:
             errors.append(f"{path}: expected html lang={lang}")
         if not points_to(page.canonical, path, path):
             errors.append(f"{path}: missing or incorrect self canonical")
+        if single:
+            continue
         for code, target in [("bn",bn),("en",en)]:
             if not points_to(page.alternate.get(code,""), path, target):
                 errors.append(f"{path}: missing or incorrect hreflang={code}")
