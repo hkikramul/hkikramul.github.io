@@ -1,6 +1,6 @@
 # Mandatory bilingual editorial publishing
 
-Applies to all editorial content for The Commons Wire, East Bengal Renaissance and Biggan Jiggasha. This is an ongoing owner requirement, regardless of the language of the input or request.
+Applies to all editorial content for The Commons Wire, East Bengal Renaissance and East Bengal Bijnan Parishad. This is an ongoing owner requirement, regardless of the language of the input or request.
 
 ## Required workflow
 - Publish every new article, report, feature, editorial, review, explainer, archive entry or other substantive website content in both Bangla (bn) and English (en). Apply substantive edits and corrections to both editions. Do not publish just one language, even if the request names only that language.
@@ -33,7 +33,7 @@ For the archive, revise original articles in matched Bangla and English editions
 
 ## Standing free-expression and safety standard
 
-Apply this as a standing editorial and community-participation filter across East Bengal Renaissance, Biggan Jiggasha and The Commons Wire. Keep the publications' positions and editorial classifications transparent; openness to participation is not endorsement of a participant's views.
+Apply this as a standing editorial and community-participation filter across East Bengal Renaissance, East Bengal Bijnan Parishad and The Commons Wire. Keep the publications' positions and editorial classifications transparent; openness to participation is not endorsement of a participant's views.
 
 - Welcome good-faith disagreement, pointed criticism, questions and competing political, religious and social viewpoints. Do not exclude, reject or block a participant solely because they hold fascist or fascist-enabling views, or because an account is new, pseudonymous, private or locked. Consider participation case by case where safety or context requires it.
 - Distinguish pseudonymity from impersonation or deception. Do not treat privacy alone as evidence of bad faith.
@@ -48,7 +48,7 @@ Use this standard in future writing and revisions. Do not mass-rewrite unrelated
 
 ## Indigenous-centred historical and anthropological analysis
 
-Apply this filter to historical, anthropological, and Indigenous-related writing across East Bengal Renaissance, Biggan Jiggasha, and The Commons Wire. Use this guiding principle: “Study Indigenous history through the changing relations among land, labour, culture and state power, while allowing the people whose history is being studied to shape the questions, interpretation and use of the research.”
+Apply this filter to historical, anthropological, and Indigenous-related writing across East Bengal Renaissance, East Bengal Bijnan Parishad, and The Commons Wire. Use this guiding principle: “Study Indigenous history through the changing relations among land, labour, culture and state power, while allowing the people whose history is being studied to shape the questions, interpretation and use of the research.”
 
 - Treat Indigenous peoples as diverse, changing political communities, not as timeless, isolated cultures or only as victims. Do not assume a single Indigenous worldview or speak for a whole community.
 - Trace how land, labour, livelihood, customary institutions, culture, and state power interact and change over time. Identify who controls resources and decisions, who benefits, who bears costs, and how communities exercise agency.

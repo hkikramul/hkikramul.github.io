@@ -12,7 +12,7 @@ ROOT=Path(__file__).resolve().parents[1]
 ORIGIN="https://hkikramul.github.io"
 SITES={
     "east-bengal-renaissance":("পূর্ববঙ্গ নবজাগরণ | East Bengal Renaissance","ইতিহাস, সংস্কৃতি, সমাজ ও প্রকৃতি"),
-    "biggan-jiggasha":("বিজ্ঞানজিজ্ঞাসা | Biggan Jiggasha","বিজ্ঞান, গবেষণা ও জীববৈচিত্র্য"),
+    "bijnan-parishad":("পূর্ববঙ্গ বিজ্ঞান পরিষদ | East Bengal Bijnan Parishad","বিজ্ঞান, গবেষণা ও জীববৈচিত্র্য"),
 }
 SKIP={"index.html","en.html","editor.html","our-commitment.html","1971-our-identity.html","app-library.html","offline.html"}
 class Meta(HTMLParser):
@@ -43,7 +43,7 @@ def write_index(site, name, description):
         if p.redirect or not re.search(r"<(?:main|article)\b",source,re.I):continue
         title=p.meta.get("og:title") or "".join(p.title).strip()
         if not title:continue
-        title=re.sub(r"\s+[|·]\s+(?:East Bengal Renaissance|Biggan Jiggasha|পূর্ববঙ্গ নবজাগরণ|বিজ্ঞানজিজ্ঞাসা).*$","",title,flags=re.I)
+        title=re.sub(r"\s+[|·]\s+(?:East Bengal Renaissance|East Bengal Bijnan Parishad|পূর্ববঙ্গ নবজাগরণ|পূর্ববঙ্গ বিজ্ঞান পরিষদ).*$","",title,flags=re.I)
         row={"title":title,"url":f"{ORIGIN}/{site}/{f.name}"}
         summary=p.meta.get("og:description") or p.meta.get("description")
         if summary:row["description"]=summary

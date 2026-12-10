@@ -1,6 +1,6 @@
 # Editorial production standard / প্রকাশনা নির্দেশিকা
 
-Applies to The Commons Wire, East Bengal Renaissance and Biggan Jiggasha.
+Applies to The Commons Wire, East Bengal Renaissance and East Bengal Bijnan Parishad.
 
 1. Establish the purpose and article type; retain the author's original voice and clearly label reporting, analysis, opinion, archival material and satire.
 2. Read primary sources; distinguish facts, estimates, testimony, interpretation and uncertainty. Check dates, numbers, quotation and permissions.
