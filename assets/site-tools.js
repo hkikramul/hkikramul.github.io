@@ -1,6 +1,6 @@
 (() => {
 'use strict';
-if(location.pathname.startsWith('/east-bengal-renaissance/')||location.pathname.startsWith('/biggan-jiggasha/'))return;
+if(location.pathname.startsWith('/east-bengal-renaissance/')||location.pathname.startsWith('/bijnan-parishad/'))return;
 const bn=document.documentElement.lang.startsWith('bn'), t=(b,e)=>bn?b:e;
 const safeGet=(k,f)=>{try{return localStorage.getItem(k)||f}catch{return f}},safeSet=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
 const panel=document.createElement('details');panel.className='site-tools';panel.id='reading-tools';
@@ -14,8 +14,8 @@ const motion=q('#site-motion');motion.checked=safeGet('site-reduce-motion','fals
 // Language links never translate a private input or send page text automatically.
 const langBox=q('#site-language-options'),path=location.pathname,params=new URLSearchParams(location.search);
 const languageLink=(label,code,url)=>{const a=document.createElement('a');a.textContent=label;a.lang=code;a.hreflang=code;a.href=url;langBox.append(a,document.createTextNode(' · '))};
-const englishOnly=!path.startsWith('/east-bengal-renaissance/')&&!path.startsWith('/biggan-jiggasha/')&&!document.documentElement.dataset.translationBn;
-const basu=path.startsWith('/biggan-jiggasha/debabrata-basu/');
+const englishOnly=!path.startsWith('/east-bengal-renaissance/')&&!path.startsWith('/bijnan-parishad/')&&!document.documentElement.dataset.translationBn;
+const basu=path.startsWith('/bijnan-parishad/debabrata-basu/');
 const probash=path.startsWith('/east-bengal-renaissance/probash-watch/');
 if(englishOnly||basu){langBox.textContent='English';}
 else if(probash){

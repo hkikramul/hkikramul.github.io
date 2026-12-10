@@ -18,10 +18,10 @@ jobs:
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
           HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
-        run: python3 scripts/check_bilingual.py 'biggan-jiggasha,east-bengal-renaissance' "$BASE" "$HEAD"
+        run: python3 scripts/check_bilingual.py 'bijnan-parishad,east-bengal-renaissance' "$BASE" "$HEAD"
       - name: Inventory archive editorial gaps
         if: always()
-        run: python3 scripts/audit_editorial.py 'biggan-jiggasha,east-bengal-renaissance' > editorial-audit.csv
+        run: python3 scripts/audit_editorial.py 'bijnan-parishad,east-bengal-renaissance' > editorial-audit.csv
       - name: Save archive inventory
         if: always()
         uses: actions/upload-artifact@v4
