@@ -31,3 +31,6 @@ Public notices and source links: /reuse-privacy.html and /east-bengal-renaissanc
 - `east-bengal-renaissance/images/qayyum-chowdhury-portrait.png` — portrait image supplied by the site owner/user for this feature. Photographer, original publication, date and license have not been verified; no open license is claimed.
 
 - `bijnan-parishad/assets/claude-task-card.svg` and `.png` — original hand-authored vector illustration and social-card rendering for the four-step Claude workflow; no third-party photo or asset used. Default original-content terms.
+
+- `east-bengal-renaissance/images/rabbani-portrait.jpg` — portrait of Dr Khondkar Siddique-e Rabbani supplied by the site owner for the Know Your Heroes feature. Photographer, original publication, date and license have not been verified; no open license is claimed. Resized only.
+- `east-bengal-renaissance/images/kyh-01-rabbani-photocard.jpg` — Facebook photocard (Know Your Heroes, part 1) using the owner-supplied portrait above. Layout and typography are original to this publication; no ownership claim is made over the underlying photograph.
