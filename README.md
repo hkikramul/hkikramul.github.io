@@ -10,3 +10,7 @@
 Maintain these GitHub Pages sites in this repository. Do not create duplicate hosted websites. See PUBLISHING_GUIDE.md for ownership, languages, redirects, editing and the maintenance routine; PUBLISHING_QUEUE.md is the single editorial queue. Old public HTML URLs remain forwarding pages.
 
 Edit static HTML for layout and editorial text. JSON lesson/resource data and Probash Watch data remain editable where used by the apps. Legacy CMS forms are not the authority for revised static text. Never commit private drafts, credentials, personal records, or private report intake.
+
+## Preservation and license
+
+Original writing and graphics are licensed under CC BY-NC-ND 4.0 (see LICENSE, /reuse-privacy.html and ASSET_RIGHTS.md). The sites are kept free and online through GitHub Pages, the Wayback Machine, Software Heritage and Zenodo; PRESERVATION.md explains where, and what a successor should do.
