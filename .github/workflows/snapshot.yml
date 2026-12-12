@@ -1,0 +1,28 @@
+name: Quarterly snapshot release (Zenodo)
+# Publishes a GitHub release when the site has changed since the last one.
+# Once the repository is switched on in Zenodo (see PRESERVATION.md), every
+# release is copied to Zenodo automatically and gets its own DOI.
+on:
+  schedule:
+    - cron: "41 4 2 1,4,7,10 *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Release if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(git describe --tags --abbrev=0 --match 'snapshot-*' 2>/dev/null || true)
+          if [ -n "$last" ] && [ -z "$(git log --oneline "$last"..HEAD)" ]; then
+            echo "No change since $last"; exit 0
+          fi
+          tag="snapshot-$(date -u +%Y-%m-%d)"
+          gh release create "$tag" --target "$GITHUB_SHA" --title "Archive snapshot $(date -u +%Y-%m-%d)" \
+            --notes "Complete copy of the site as of $(date -u +%Y-%m-%d), for long-term preservation. See PRESERVATION.md."

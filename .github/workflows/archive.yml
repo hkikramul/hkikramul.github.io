@@ -1,0 +1,63 @@
+name: Archive copies (Wayback Machine, Software Heritage)
+# Keeps free public copies of this site outside GitHub. See PRESERVATION.md.
+# Runs after each change to main (saves only the changed pages), every
+# quarter (saves every page in sitemap.xml) and on demand from the Actions tab.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 1 1,4,7,10 *"
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Save every page in sitemap.xml"
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: archive
+  cancel-in-progress: false
+jobs:
+  software-heritage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask Software Heritage to archive this repository
+        continue-on-error: true
+        run: |
+          curl -sS --max-time 60 -X POST \
+            "https://archive.softwareheritage.org/api/1/origin/save/git/url/https://github.com/${{ github.repository }}/" \
+            | head -c 600; echo
+  wayback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Choose pages
+        env:
+          FULL: ${{ github.event_name == 'schedule' || inputs.full == true }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -u
+          if [ "$FULL" = "true" ] || [ -z "${BEFORE:-}" ] || ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' > urls.txt
+          else
+            git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- '*.html' | grep -v '\(^\|/\)admin/' \
+              | sed -e 's#\(^\|/\)index\.html$#\1#' -e 's#^#https://hkikramul.github.io/#' > urls.txt
+          fi
+          printf '%s\n' "https://hkikramul.github.io/" "https://hkikramul.github.io/sitemap.xml" >> urls.txt
+          sort -u urls.txt -o urls.txt
+          wc -l < urls.txt
+      - name: Save pages to the Wayback Machine
+        continue-on-error: true
+        run: |
+          ok=0; fail=0
+          while read -r url; do
+            [ -n "$url" ] || continue
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 120 "https://web.archive.org/save/$url" || echo 000)
+            case "$code" in 2*|3*) ok=$((ok+1));; *) fail=$((fail+1)); echo "not saved ($code): $url";; esac
+            sleep 15
+          done < urls.txt
+          echo "saved $ok, not saved $fail"

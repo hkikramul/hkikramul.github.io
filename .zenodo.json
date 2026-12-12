@@ -1,0 +1,16 @@
+{
+  "title": "East Bengal Renaissance, East Bengal Bijnan Parishad and the academic website of Md. Ikramul Haq Khan: complete website archive",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "<p>Complete static website of Md. Ikramul Haq Khan: academic profile and statistics notes; East Bengal Renaissance, a working-class, pro-people research publication of essays, critiques and audits; East Bengal Bijnan Parishad (পূর্ববঙ্গ বিজ্ঞান পরিষদ), science writing in Bangla and English; and Probash Watch.</p><p>Original writing and graphics are licensed CC BY-NC-ND 4.0. Third-party material in the archive keeps its own rights; see ASSET_RIGHTS.md.</p><p>Live site: https://hkikramul.github.io/</p>",
+  "creators": [
+    { "name": "Khan, Md. Ikramul Haq" }
+  ],
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "keywords": ["statistics", "Bangladesh", "East Bengal", "working class", "science communication", "Bangla"],
+  "related_identifiers": [
+    { "identifier": "https://hkikramul.github.io/", "relation": "isIdenticalTo", "scheme": "url" },
+    { "identifier": "https://github.com/hkikramul/hkikramul.github.io", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}
