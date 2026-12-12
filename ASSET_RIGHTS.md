@@ -34,3 +34,5 @@ Public notices and source links: /reuse-privacy.html and /east-bengal-renaissanc
 
 - `east-bengal-renaissance/images/rabbani-portrait.jpg` — portrait of Dr Khondkar Siddique-e Rabbani supplied by the site owner for the Know Your Heroes feature. Photographer, original publication, date and license have not been verified; no open license is claimed. Resized only.
 - `east-bengal-renaissance/images/kyh-01-rabbani-photocard.jpg` — Facebook photocard (Know Your Heroes, part 1) using the owner-supplied portrait above. Layout and typography are original to this publication; no ownership claim is made over the underlying photograph.
+
+- `east-bengal-renaissance/images/census-series-ep1-card-bn.jpg` — original East Bengal Renaissance social card for episode 1 of the census and survey history series; drawn in code with no photographs or third-party images (JPEG export of the 1080 × 1350 PNG). Default original-content terms.
