@@ -14,6 +14,7 @@ Keep drafts outside this public repository until they are suitable for public vi
 | Bangladesh’s International Crimes Tribunal: History and Controversy | East Bengal Renaissance | Bangla + English | Published | Verify paired article links and homepage feature |
 | Bangladesh’s 11 Sector Reform Commission Reports | East Bengal Renaissance | Bangla + English | Published | Verify official report and PDF links periodically |
 | Bangladesh’s Labour Policy, Labour Law and Reform Commission | East Bengal Renaissance | Bangla + English | Published | Review legal updates and implementation status |
+| Bauls, Fakirs and Lalon: from the Charyapada to today’s crisis (with future research questions) | East Bengal Renaissance | Bangla + English | Published | Read the 1332 BS Baul Dhongsho Fatwa in full; add page-level citations from the book references; update the 2024–25 violence record |
 | Early-life sugar restriction and adult cancer | East Bengal Bijnan Parishad | Bangla + English | Published | Review the evidence and limitations as follow-up research appears |
 
 | Hinton’s AI writings: foundations, mathematics and limits | East Bengal Renaissance (moved from East Bengal Bijnan Parishad, 9 Dec 2026) | Bangla + English | Published | Expand the reading map and verify claims against the original papers if new evidence warrants it |
