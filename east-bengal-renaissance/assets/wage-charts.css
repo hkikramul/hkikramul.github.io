@@ -74,6 +74,6 @@
 .wc-anim.wc-in .wc-seg rect{transform:scaleX(1);transition:transform 1s ease-out}
 .wc-anim.wc-in .wc-seg-f rect{transition-delay:.15s}.wc-anim.wc-in .wc-seg-b rect{transition-delay:.3s}
 }
-@media(max-width:560px){.wc-axis,.wc-lab-nom,.wc-lab-real,.wc-lab-new,.wc-leg,.wc-lab-w{font-size:17px}.wc-month,.wc-gaptext{font-size:18px}.wc-scrub{grid-template-columns:1fr}}
+@media(max-width:560px){.wc-axis,.wc-lab-nom,.wc-leg,.wc-lab-w{font-size:27px}.wc-lab-real,.wc-lab-new{font-size:28px}.wc-month,.wc-gaptext{font-size:30px}.wc-scrub{grid-template-columns:1fr}.wc-real{stroke-width:5}.wc-nominal{stroke-width:4}.wc-pt-real{r:7px}}
 @media print{.wc-controls,.wc-scrub{display:none}}
 .article-body .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0}.article-body .table-wrap table{min-width:34rem}
