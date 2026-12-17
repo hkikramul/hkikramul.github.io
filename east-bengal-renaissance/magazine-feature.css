@@ -1,0 +1,37 @@
+/* EBR magazine feature standard, 2026-12-17. Scoped to migrated articles. */
+@import url('/assets/article-standards.css');
+html.ebr-magazine{--ebr-ink:#202822;--ebr-green:#174d40;--ebr-muted:#59655e;--ebr-rule:#d9dfd9;--ebr-paper:#fff;--ebr-wash:#f3f5ef;scroll-behavior:auto}
+html.ebr-magazine body{background:var(--ebr-paper);color:var(--ebr-ink);font-family:Georgia,"Noto Serif Bengali",serif;margin:0}
+.ebr-magazine :is(.article-header,.news-mast){display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;border:0;border-top:6px solid var(--ebr-green);border-bottom:1px solid var(--ebr-rule);padding:24px 18px;background:var(--ebr-paper);color:var(--ebr-green)}
+.ebr-magazine :is(.article-header strong,.news-brand){font:700 clamp(25px,4vw,42px)/1.4 Georgia,"Noto Serif Bengali",serif;color:var(--ebr-green)}
+.ebr-magazine :is(.article-header nav,.news-nav,#edition-switch){font:600 14px/1.65 system-ui,"Noto Sans Bengali",sans-serif;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 20px}
+.ebr-magazine :is(main.article-body,main.news-shell){display:block;width:min(100% - 48px,1040px);max-width:1040px;margin:auto;padding:38px 0 64px;font:400 clamp(17px,1.7vw,20px)/1.85 Georgia,"Noto Serif Bengali",serif}
+.ebr-magazine :is(.news-grid,main.article-body>article,.article-prose,article.feature){display:block;grid-template-columns:none;max-width:none;width:100%;margin:0 auto;padding:0;border:0;min-width:0;font:inherit}
+.ebr-magazine :is(.article-heading,.news-head){display:block;max-width:1000px;width:100%;margin:0 auto 26px;border-bottom:1px solid var(--ebr-rule);padding:0 0 22px}
+.ebr-magazine main h1{font:700 clamp(32px,5.3vw,64px)/1.27 Georgia,"Noto Serif Bengali",serif;letter-spacing:-.025em;color:var(--ebr-ink);max-width:1000px;margin:12px auto 20px}
+.ebr-magazine main :is(.tag,.eyebrow,.meta,.byline,.refnote){font:600 13px/1.7 system-ui,"Noto Sans Bengali",sans-serif;color:var(--ebr-muted)}
+.ebr-magazine main :is(.tag,.eyebrow){color:var(--ebr-green);letter-spacing:.04em}
+.ebr-magazine main :is(.deck,.dek,.standfirst){font:400 clamp(19px,2.3vw,24px)/1.6 Georgia,"Noto Serif Bengali",serif;color:var(--ebr-muted);max-width:850px;margin:0 auto 20px}
+.ebr-magazine :is(.article-prose,article.feature,main.article-body>article)>:is(p,section,h2,h3,h4,ul,ol,blockquote,aside,details,div:not(.hero):not(.table-wrap):not(.chart-wrap)){max-width:760px;margin-inline:auto}
+.ebr-magazine :is(.article-prose,article.feature,main.article-body>article)>:is(header,h1,.dek,.deck,.tag,.eyebrow,.byline,.meta){max-width:1000px;margin-inline:auto}
+.ebr-magazine main :is(h2,h3){font-family:Georgia,"Noto Serif Bengali",serif;line-height:1.45;color:var(--ebr-green);margin-top:1.55em;margin-bottom:.65em}
+.ebr-magazine main h2{font-size:1.45em}.ebr-magazine main h3{font-size:1.2em}
+.ebr-magazine main p{margin-top:0;margin-bottom:1.15em}
+.ebr-magazine main :is(a){color:var(--ebr-green);text-underline-offset:3px}
+.ebr-magazine main :is(figure,.hero,.archive-hero){max-width:1000px;margin:28px auto}
+.ebr-magazine main figure img{display:block;max-width:100%;height:auto;margin:auto}
+.ebr-magazine main figcaption{font:400 13px/1.65 system-ui,"Noto Sans Bengali",sans-serif;color:var(--ebr-muted);margin-top:9px}
+.ebr-magazine main :is(img,svg,video,iframe){max-width:100%}
+.ebr-magazine main :is(.table-wrap,.table-scroll){overflow-x:auto}
+.ebr-magazine main table{max-width:100%}
+.ebr-magazine .news-rail{display:block;width:100%;max-width:760px;margin:32px auto 0;border-top:1px solid var(--ebr-rule);padding-top:16px}
+.ebr-magazine main :is(.sources,.references,.bibliography){border-top:1px solid var(--ebr-rule);padding-top:18px;margin-top:36px;font-size:.86em;overflow-wrap:anywhere}
+.ebr-magazine .ebr-related{max-width:760px;margin:38px auto 0;border-top:3px solid var(--ebr-green);padding-top:16px;font:400 16px/1.7 system-ui,"Noto Sans Bengali",sans-serif}
+.ebr-magazine .ebr-related h2{margin-top:0;font-size:1.2em}
+.ebr-magazine .ebr-related ul{padding-left:20px}
+.ebr-magazine .ebr-toc{max-width:760px;margin:25px auto;background:var(--ebr-wash);padding:14px 20px;font:400 14px/1.7 system-ui,"Noto Sans Bengali",sans-serif}
+.ebr-magazine .ebr-toc summary{cursor:pointer;font-weight:700;color:var(--ebr-green)}
+.ebr-magazine .ebr-toc li{margin:4px 0}
+.ebr-magazine a:focus-visible{outline:3px solid #bc8635;outline-offset:3px}
+@media(max-width:640px){.ebr-magazine :is(main.article-body,main.news-shell){width:calc(100% - 34px);padding-top:26px}.ebr-magazine main h1{font-size:clamp(29px,8vw,42px)}.ebr-magazine main :is(.deck,.dek){font-size:19px}}
+@media print{.ebr-magazine :is(.ebr-related,.ebr-toc,.news-nav,#edition-switch){display:none}}
