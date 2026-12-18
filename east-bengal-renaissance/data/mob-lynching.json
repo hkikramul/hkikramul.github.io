@@ -1,0 +1,140 @@
+{
+  "updated": "2026-12-17",
+  "records": [
+    {
+      "year": 2009,
+      "deaths": 127,
+      "through": "2009-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2010,
+      "deaths": 174,
+      "through": "2010-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2011,
+      "deaths": 161,
+      "through": "2011-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2012,
+      "deaths": 132,
+      "through": "2012-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2013,
+      "deaths": 125,
+      "through": "2013-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2014,
+      "deaths": 116,
+      "through": "2014-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2015,
+      "deaths": 132,
+      "through": "2015-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2016,
+      "deaths": 53,
+      "through": "2016-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2017,
+      "deaths": 47,
+      "through": "2017-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2018,
+      "deaths": 48,
+      "through": "2018-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2019,
+      "deaths": 56,
+      "through": "2019-12-31",
+      "source": "Odhikar",
+      "url": "https://odhikar.org/wp-content/uploads/2020/02/Annual-HR-Report-2019_Eng.pdf#page=69"
+    },
+    {
+      "year": 2020,
+      "deaths": 35,
+      "through": "2020-12-31",
+      "source": "ASK",
+      "url": "https://www.tbsnews.net/bangladesh/how-culture-impunity-police-inaction-fuel-rise-mob-lynchings-949886"
+    },
+    {
+      "year": 2021,
+      "deaths": 28,
+      "through": "2021-12-31",
+      "source": "ASK",
+      "url": "https://www.askbd.org/ask/2022/01/13/mob-beating-jan-dec-2021/"
+    },
+    {
+      "year": 2022,
+      "deaths": 36,
+      "through": "2022-12-31",
+      "source": "ASK",
+      "url": "https://www.askbd.org/ask/2023/01/03/mob-beating-jan-dec-2022/"
+    },
+    {
+      "year": 2023,
+      "deaths": 51,
+      "through": "2023-12-31",
+      "source": "ASK",
+      "url": "https://www.askbd.org/ask/2024/01/08/mob-beating-jan-dec-2023/"
+    },
+    {
+      "year": 2024,
+      "deaths": 128,
+      "through": "2024-12-31",
+      "source": "ASK",
+      "url": "https://www.askbd.org/ask/2024/12/31/mob-beating-jan-dec-2024/"
+    },
+    {
+      "year": 2025,
+      "deaths": 197,
+      "through": "2025-12-31",
+      "source": "ASK",
+      "url": "https://www.tbsnews.net/bangladesh/197-killed-mob-violence-2025-ask-1323301"
+    },
+    {
+      "year": 2026,
+      "deaths": 215,
+      "through": "2026-11-30",
+      "source": "ASK",
+      "url": "https://www.askbd.org/ask/wp-content/uploads/2026/12/Mob-beats-to-death-Division-wise-January-November-2026.pdf"
+    }
+  ],
+  "historical": [
+    {
+      "year": 2005,
+      "deaths": 194,
+      "through": "2005-12-31",
+      "source": "BHRB (The Daily Star)",
+      "url": "https://www.thedailystar.net/2006/01/01/d60101060356.html"
+    }
+  ]
+}
