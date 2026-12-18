@@ -37,6 +37,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 | An Evidence-Free Counter-Narrative in the Name of Exposing Propaganda | East Bengal Renaissance | Bangla + English | Published | Recheck source links and add corrections or primary documentation if available |
 | এআই ও গণিত: দ্বান্দ্বিক বস্তুবাদী দৃষ্টিতে | East Bengal Renaissance | Bangla + English | Published | Review both editions and cited research if significant evidence changes |
 | An Apology That Was Not the State’s: The 1996 Letter, 1971 Memory, and Accountability | East Bengal Renaissance | Bangla + English | Published | Review source links and update if historical or diplomatic records change |
+| Beyond the Agrarian Frontier: A Mixed-Methods Reassessment of the Islamization of Eastern Bengal | East Bengal Renaissance | Bangla + English | Published (research proposal) | Reconstruct Eaton’s tables and inventory independent archival sources before pilot modelling |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
