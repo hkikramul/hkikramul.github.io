@@ -8,8 +8,8 @@
   "lang": "bn",
   "dir": "ltr",
   "display": "standalone",
-  "background_color": "#faf6ec",
-  "theme_color": "#2b4130",
+  "background_color": "#f5f3ea",
+  "theme_color": "#f5f3ea",
   "icons": [
     {
       "src": "/east-bengal-renaissance/app-icon-192.png",
