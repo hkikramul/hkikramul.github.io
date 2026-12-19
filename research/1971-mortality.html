@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estimating the Human Cost of the 1971 Bangladesh Liberation War | Md. Ikramul Haq Khan, GStat</title>
+<meta name="description" content="A proposed research programme on direct and indirect mortality during the 1971 Bangladesh Liberation War, using historical demography, survey inference and reproducible statistical methods.">
+<link rel="canonical" href="https://hkikramul.github.io/research/1971-mortality.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Estimating the Human Cost of the 1971 Bangladesh Liberation War"><meta property="og:description" content="Proposed research outline: questions, datasets, statistical methods, uncertainty and feasibility."><meta property="og:url" content="https://hkikramul.github.io/research/1971-mortality.html">
+<link href="/style.css" rel="stylesheet"><link rel="stylesheet" href="/assets/reading-shade.css"><link rel="stylesheet" href="/assets/site-tools.css"><script defer src="/assets/reading-shade.js"></script><script defer src="/assets/site-tools.js"></script>
+<style>
+.protocol{max-width:850px;margin:0 auto;padding:clamp(34px,7vw,76px) 24px 64px;overflow-wrap:anywhere}
+.protocol .breadcrumb{font-size:.875rem;margin:0 0 1.8rem}
+.protocol h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.13;letter-spacing:-.025em}
+.protocol .subtitle{font:normal clamp(1.25rem,2.7vw,1.65rem)/1.4 Georgia,serif;margin:.65rem 0 1.4rem}
+.protocol .status{font-weight:650;font-size:.9rem;line-height:1.5;margin:0 0 1rem}
+.protocol .lead{font-size:1.15rem;line-height:1.7}
+.protocol section{padding:1.8rem 0 0;margin:2.3rem 0 0;border-top:1px solid var(--line)}
+.protocol h2{font-size:clamp(1.65rem,3.4vw,2.15rem);letter-spacing:-.015em;margin-bottom:1rem}
+.protocol h3{font-size:1.3rem;margin:1.8rem 0 .6rem;line-height:1.35}
+.protocol p,.protocol li{font-size:1rem;line-height:1.75}
+.protocol ul,.protocol ol{padding-left:1.4rem}
+.protocol li+li{margin-top:.4rem}
+.protocol .note{border-left:3px solid var(--green);padding:.15rem 1rem;margin:1.35rem 0}
+.protocol .equation{font:normal 1.06rem/1.65 Georgia,serif;padding:.75rem 0;border-block:1px solid var(--line);margin:1.2rem 0;overflow-wrap:anywhere}
+.protocol nav{line-height:1.6;gap:.4rem 1.05rem;font-size:.92rem;margin:2rem 0 0}
+.protocol nav a{text-decoration:underline}
+.protocol .tablewrap{max-width:100%;overflow-x:auto}
+.protocol table{font-size:.95rem;line-height:1.55;margin:1rem 0}
+.protocol th,.protocol td{font-size:.92rem;letter-spacing:normal;vertical-align:top;padding:.7rem .65rem}
+.protocol th:first-child,.protocol td:first-child{padding-left:0}
+.protocol th{font-weight:700}
+.protocol .references li{margin-bottom:.8rem}
+@media(max-width:540px){.protocol{padding-inline:18px}.protocol th,.protocol td{padding:.6rem .5rem}.protocol table{min-width:36rem}.protocol .tablewrap{border-bottom:1px solid var(--line)}}
+@media print{.protocol{padding:0;max-width:none}.protocol nav,.protocol .breadcrumb{display:none}.protocol table{min-width:0}}
+</style>
+</head>
+<body><a class="skip" href="#main">Skip to content</a><header><a class="wordmark" href="/">IKRAMUL <span>HAQ KHAN, GStat</span></a><nav aria-label="Main navigation" class="academic-nav"><a href="/">Home</a><a href="/research.html" aria-current="page">Research</a><a href="/presentations.html">Talks &amp; Posters</a><a href="/teaching.html">Teaching</a><a href="/statistics/">Statistics Notes</a><a href="/assets/CV_Khan_MIH_Updated.pdf">CV</a><a href="/focus.html">Focus Tools</a></nav></header>
+<main id="main" class="protocol">
+<p class="breadcrumb"><a href="/research.html#research-projects">Research Projects</a> / Historical epidemiology</p>
+<p class="status">Proposed research direction · 19 December 2026 · Concept outline, not a completed study</p>
+<h1>Estimating the Human Cost of the 1971 Bangladesh Liberation War</h1>
+<p class="subtitle">A Multi-Source Statistical and Demographic Reconstruction</p>
+<p lang="bn">বাংলাদেশের মুক্তিযুদ্ধের মানবিক মূল্য: বহুমাত্রিক তথ্যের ভিত্তিতে প্রাণহানির পরিসংখ্যানগত ও জনমিতিক পুনর্গঠন</p>
+<p class="lead">This proposed independent research direction explores the human cost of the 1971 war through statistical demography, historical epidemiology, complex-survey inference and archival evidence. It seeks defensible estimates and transparent uncertainty, not a predetermined death toll.</p>
+<p><strong>Status:</strong> Literature and dataset discovery. No original mortality estimates, fitted models, national registry, ethics approvals or research collaborations are claimed. This is separate from my M.S. thesis.</p>
+<nav aria-label="On this page"><a href="#questions">Questions</a><a href="#estimands">Study design</a><a href="#datasets">Datasets</a><a href="#methods">Methods</a><a href="#quality">Uncertainty &amp; quality</a><a href="#roadmap">Research roadmap</a><a href="#references">References</a></nav>
+<section id="questions"><h2>Research questions</h2>
+<p><strong>Primary question:</strong> What can the available evidence establish about all-cause excess mortality, direct violent mortality and indirect war-related mortality among residents of prewar Bangladesh, including displaced populations?</p>
+<ol><li>Estimate direct violent mortality, with explicit attention to time period and population coverage.</li><li>Estimate additional mortality associated with displacement, disease, malnutrition and disruption of healthcare.</li><li>Characterize possible differences by age, sex, geography, religion and socioeconomic group only where valid data support comparison.</li><li>Assess the effects of record incompleteness, survey recall, migration, undercount and alternative assumptions on estimates.</li></ol>
+</section>
+<section id="estimands"><h2>Study design and estimands</h2>
+<p>A retrospective multi-source reconstruction combining demographic and survey analysis with historical source criticism.</p>
+<dl><dt><strong>Target population</strong></dt><dd>People resident in the territory of present-day Bangladesh before the war, regardless of ethnicity, religion or political affiliation. Document treatment of nonresidents and people moving across borders.</dd><dt><strong>Time</strong></dt><dd>Calendar year 1971 where only annual data are available; a narrower wartime period if source resolution supports it. Analyze immediate postwar refugee return and mortality through February 1972 separately.</dd><dt><strong>Units</strong></dt><dd>Sibling histories, households, camp-period records, historic district-age-sex cohorts and person-time as appropriate to each source.</dd></dl>
+<p>Excess mortality contrasts deaths observed in a defined population and time with expected deaths under a specified no-war baseline.</p>
+<p class="equation"><var>D</var><sub>excess</sub> = <var>D</var><sub>observed</sub> − <var>D</var><sub>expected without war</sub>.</p>
+<p>All-cause excess already includes excess violent deaths. Do not add a violent-mortality estimate to an overlapping all-cause excess estimate. A combined national estimate needs compatible populations, periods and definitions, plus an explicit account of overlap, background mortality and uncertainty. War-attributable causal interpretation depends on the defensibility of the counterfactual baseline.</p>
+</section>
+<section id="datasets"><h2>Data inventory and access</h2>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Data inventory table, scroll for more columns"><table><thead><tr><th scope="col">Source</th><th scope="col">Use</th><th scope="col">Access status</th></tr></thead><tbody>
+<tr><td><a href="https://microdata.worldbank.org/catalog/1696">WHO World Health Survey, Bangladesh 2003</a> (BGD_2003_WHS_v01_M)</td><td>Retrospective sibling-survival and cause-of-death histories</td><td>Microdata catalog verified; acquisition and suitability pending.</td></tr>
+<tr><td><a href="https://doi.org/10.1371/journal.pone.0320760">Adhikari, Islam &amp; Jalal (2025)</a></td><td>Refugee population and mortality records for 17 camps; published supplementary material</td><td>Open-access tables and supporting files documented; extraction and reproduction pending.</td></tr>
+<tr><td><a href="https://censusindia.gov.in/nada/index.php/catalog/31528/download/34709/8284_1961_POP.pdf">East Pakistan census, 1961</a> and <a href="https://eservice.bbs.gov.bd/free-publication-data">Bangladesh population census, 1974</a></td><td>Historical population counts, age-sex composition, demographic constraints</td><td>Published aggregate tables identified; historical microdata availability not verified.</td></tr>
+<tr><td><a href="https://www.icddrb.org/dmdocuments/icddrb%20Data%20Access%20Policy.pdf">Matlab demographic surveillance, icddr,b</a></td><td>Local age-specific mortality, fertility and migration</td><td>Historical individual records require access approval; not obtained.</td></tr>
+<tr><td><a href="https://population.un.org/wpp/">UN World Population Prospects</a></td><td>Historical demographic estimates and sensitivity scenarios</td><td>Open data; modeled estimates are not necessarily independent of sources used in published estimates.</td></tr>
+<tr><td><a href="https://genocidemuseumbd.org/">Genocide-Torture Archive and Museum</a>; <a href="https://liberationwarbangladesh.org/">Liberation War e-Archive</a></td><td>Historical documents, local studies and corroboration</td><td>Document collection and digitization required; nationwide machine-readable coverage unverified.</td></tr></tbody></table></div>
+<h3>WHS data dictionary</h3>
+<p>The <a href="https://apps.who.int/healthinfo/systems/surveydata/index.php/catalog/73/data-dictionary/F13">WHS-Bangladesh_F7 file</a> lists 36,035 sibling histories and 29 variables, including <code>id</code>, <code>sibno</code>, <code>q5105</code> (sex), <code>q5106</code> (birth month/year), <code>q5108</code> (survival), <code>q5111</code> (age at death), <code>q5112</code> (years since death), and <code>q5203–q5205</code> (injury and cause information). These are not 36,035 wartime deaths. Link to the <a href="https://apps.who.int/healthinfo/systems/surveydata/index.php/catalog/73/data-dictionary/F7?file_name=Bangladesh-ID">Bangladesh-ID survey design file</a> via respondent ID; verify weights, strata, PSUs, eligibility, actual coding and effective event sample before estimation.</p>
+<h3>Refugee study reproduction materials</h3>
+<ul><li><a href="https://doi.org/10.1371/journal.pone.0320760.t001">Table 1: refugee population</a>; <a href="https://doi.org/10.1371/journal.pone.0320760.t002">Table 2: camp mortality observations</a>.</li><li><a href="https://doi.org/10.1371/journal.pone.0320760.s001">S1: refugee influx over time</a>; <a href="https://doi.org/10.1371/journal.pone.0320760.s005">S5: age composition and baseline mortality</a>; <a href="https://doi.org/10.1371/journal.pone.0320760.s006">S6: variance adjustment</a>.</li><li><a href="https://doi.org/10.1371/journal.pone.0320760.s007">S7: camp descriptions</a>; <a href="https://doi.org/10.1371/journal.pone.0320760.s008">S8: underreporting</a>; <a href="https://doi.org/10.1371/journal.pone.0320760.s010">S10: mortality during refugee journeys</a>.</li></ul>
+</section>
+<section id="methods"><h2>Statistical methodology</h2>
+<h3>Study I — Direct violent mortality</h3>
+<p>Replicate the 2008 BMJ proportional mortality analysis of WHS sibling-survival histories. Account for survey design, sibling visibility and censoring, missing death years, cause misclassification and recall bias. Use design-aware variance estimation and scenario analysis. Estimate age/sex/time-specific fractions of deaths associated with war injuries and apply them to appropriately matched all-cause death totals.</p>
+<p class="equation">Estimated violent deaths = Σ<sub>age, sex, time</sub> (estimated violent-death fraction × estimated all-cause deaths).</p>
+<p>Test year heaping, sparse event counts, sensitivity to external demographic totals and the possibility that whole families are absent from the survey. Report annual estimates if finer time resolution is unsupported.</p>
+<h3>Study II — Refugee excess mortality (initial empirical study)</h3>
+<p>First reproduce the original published binomial person-time calculation and seasonal assumptions. Evaluate the outcome definitions, data overlaps, representativeness of the 17 camps, exposure denominators and source provenance. A candidate statistical extension for comparable all-cause counts is an exposure-offset negative-binomial hierarchical model:</p>
+<p class="equation"><var>Y</var><sub>ct</sub> ~ NegBin(<var>μ</var><sub>ct</sub>, <var>φ</var>);<br>log(<var>μ</var><sub>ct</sub>) = log(<var>E</var><sub>ct</sub>) + <var>β</var><sub>0</sub> + <var>β</var><sub>1</sub><var>M</var><sub>ct</sub> + <var>u</var><sub>c</sub>,<br><var>u</var><sub>c</sub> ~ N(0, <var>σ</var><sub>c</sub><sup>2</sup>).</p>
+<p><var>Y</var><sub>ct</sub> is a comparable count of deaths at camp <var>c</var> over interval <var>t</var>; <var>E</var><sub>ct</sub> is person-time at risk; <var>M</var><sub>ct</sub> indicates seasonal conditions; <var>u</var><sub>c</sub> captures camp heterogeneity. The log-exposure offset yields a mortality rate model. Compare Poisson and negative-binomial specifications, assess prior sensitivity and predictive checks, and evaluate whether additional complexity is supported by sparse data.</p>
+<p class="equation">Estimated excess = Σ<sub>c,t</sub> <var>E</var><sub>ct</sub>(estimated crisis rate − expected peacetime rate).</p>
+<p>For national refugee extrapolation, require separate exposure totals and explicit assumptions for unobserved camps and people living outside camps. Do not mix disease-specific records with complete all-cause death counts without a suitable observation model. Partial pooling alone cannot correct nonrandom camp selection. Model underreporting only where identifiable or via transparent sensitivity scenarios.</p>
+<h3>Study III — Demographic reconstruction</h3>
+<p>Use cohort-component methods and census harmonization to constrain population trajectories by district, age and sex. The population balance is:</p>
+<p class="equation"><var>P</var><sub>1</sub> = <var>P</var><sub>0</sub> + births − deaths + immigration − emigration.</p>
+<p>Use the 1961 and 1974 census tables, migration evidence and local surveillance records where available. Account for changing geographic boundaries, census completeness, prewar fertility and survival, persistent migration and other historical shocks. A census population shortfall alone is not a death count; the decade-spanning interval cannot isolate 1971 mortality without additional information.</p>
+<h3>Study IV — Archival documentation and incomplete records</h3>
+<p>Digitize eligible historical sources according to a documented extraction schema, assess duplicates using validated probabilistic record linkage and audit coverage by region and demographic group. Consider multiple-systems estimation only where overlapping lists provide sufficient information and dependence and heterogeneity can be assessed. Groups absent from every list are not identified without additional assumptions. Historical consultation and qualitative source criticism will inform limitations rather than supply unsupported values.</p>
+</section>
+<section id="quality"><h2>Uncertainty, validation and ethical safeguards</h2>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Sensitivity analysis table"><table><thead><tr><th scope="col">Threat to validity</th><th scope="col">Proposed response</th></tr></thead><tbody>
+<tr><td>Missing death years and misclassification</td><td>Document item nonresponse; imputation under explicit assumptions, bounds and alternative classifications.</td></tr>
+<tr><td>Survivor and survey-reporting bias</td><td>Compare original and alternative adjustments; retain uncertainty that cannot be learned from observed siblings.</td></tr>
+<tr><td>Nonrepresentative camp data and denominator errors</td><td>Camp/source-level diagnostics, exposure scenarios, leave-one-camp-out checks and sensitivity to outside-camp rates.</td></tr>
+<tr><td>Counterfactual mortality</td><td>Prewar age-specific baseline scenarios, seasonality and competing historical explanations; avoid using conflict-contaminated estimates as independent validation.</td></tr>
+<tr><td>Census undercount and migration</td><td>Alternative cohort reconstructions and explicit uncertainty in births, migration and boundary crosswalks.</td></tr>
+<tr><td>Overlap between data sources</td><td>Document time, geography, population and outcome coverage before combining estimates; do not sum overlapping estimates.</td></tr></tbody></table></div>
+<p>Report uncertainty arising from sampling separately from model and identification assumptions. When a total is not identified, report a defensible range or separate components instead of false precision. Avoid treating the numerical uncertainty as a judgment on the documented historical reality of mass violence. Protect sensitive personal information and seek appropriate ethics/data-access determinations before restricted-data or interview work; do not publish identifying records or imply institutional approval.</p>
+<h3>Reproducible data structure</h3>
+<ul><li><code>sibling_mortality.csv</code>: pseudonymous sibling-level records, death-year estimate, eligibility, cause category and survey linkage (restricted if required).</li><li><code>refugee_mortality.csv</code>: camp-period counts, exposure, cause coverage, record source and reporting quality.</li><li><code>demographic_population.csv</code>: period, historical district, age, sex, population, births, deaths and migration with provenance.</li><li><code>historical_records.csv</code>: restricted pseudonymous deduplicated documentation and validation status.</li><li><code>source_registry.csv</code>: source version, definitions, extraction date, licensing, inclusion criteria and coverage limitations.</li></ul>
+<p>These are proposed analytical tables, not downloadable completed datasets. Use R (survey/srvyr, mice, brms or rstan where appropriate), version-controlled analysis scripts, Quarto, a decision log and data dictionaries. Publish reproducible code and permitted aggregate data only.</p>
+</section>
+<section id="roadmap"><h2>Initial study and long-term roadmap</h2>
+<p><strong>Initial paper concept:</strong> Reassessing Excess Mortality Among Bangladeshi Refugees During the 1971 Liberation War: A Hierarchical Modeling and Sensitivity Analysis Approach.</p>
+<p>The first study will prioritize replication of the open 2025 data, assess whether alternative models improve inference, and investigate model identification and uncertainty. It is a methodological extension candidate, not a claim of novelty or guaranteed publication.</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Indicative research phases"><table><thead><tr><th scope="col">Phase</th><th scope="col">Deliverable</th></tr></thead><tbody>
+<tr><td>Weeks 1–2</td><td>Critical literature review and protocol; define estimands, data inclusion and ethics/access needs.</td></tr>
+<tr><td>Weeks 2–4</td><td>Extract open tables, audit denominators and source comparability.</td></tr>
+<tr><td>Weeks 5–6</td><td>Reproduce original results before fitting alternative models.</td></tr>
+<tr><td>Weeks 7–10</td><td>Model comparisons, diagnostics, validation and sensitivity analyses.</td></tr>
+<tr><td>Weeks 11–12</td><td>Interpretation, reproducibility review and draft manuscript.</td></tr></tbody></table></div>
+<p>This is an indicative schedule for a bounded initial study, not a deadline or evidence of completed work. Longer-term components may include a methodological literature review, WHS reassessment, demographic reconstruction and exploratory synthesis. Potential venues depend on contribution and scope; no submission is claimed.</p>
+</section>
+<section id="references"><h2>Selected foundational studies</h2>
+<ol class="references"><li>Curlin, G. T., Chen, L. C., &amp; Hussain, S. B. (1976). Demographic crisis: The impact of the Bangladesh civil war (1971) on births and deaths in a rural area of Bangladesh. <em>Population Studies, 30</em>(1), 87–105. <a href="https://doi.org/10.1080/00324728.1976.10412722">DOI</a>. Local longitudinal demographic evidence, not a national estimate.</li>
+<li>Obermeyer, Z., Murray, C. J. L., &amp; Gakidou, E. (2008). Fifty years of violent war deaths from Vietnam to Bosnia: analysis of data from the world health survey programme. <em>BMJ, 336</em>, 1482. <a href="https://doi.org/10.1136/bmj.a137">DOI</a> · <a href="https://www.bmj.com/content/336/7659/1482/T3">Table 3</a>. Survey-based violent mortality with uncertainty and retrospective reporting limitations.</li>
+<li>Gerlach, C. (2018). East Pakistan/Bangladesh 1971–1972: How Many Victims, Who, and Why? In <em>The Civilianization of War</em>, pp. 116–140. Cambridge University Press. <a href="https://doi.org/10.1017/9781108643542.007">DOI</a>. Historical evidence synthesis and social disaggregation rather than a national probability-sample estimate.</li>
+<li>Adhikari, K., Islam, N., &amp; Jalal, M. M. R. (2025). Death toll among the Bangladeshi refugees of the 1971 war. <em>PLOS ONE, 20</em>(4), e0320760. <a href="https://doi.org/10.1371/journal.pone.0320760">Open-access DOI</a>. Reproducible starting point for a refugee-specific excess mortality study with incomplete camp data.</li></ol>
+<p>These studies estimate different quantities and populations; their figures cannot be added or treated as alternative estimates of exactly the same parameter.</p>
+<p><a href="/research.html#research-projects">Return to Research Projects</a></p>
+</section>
+</main>
+<footer><span>Md. Ikramul Haq Khan, GStat</span><p>Statistics · Research · Teaching</p><small>© 2026 · Independent academic website; not an official UNLV website.<br>Research concept dated December 19, 2026.</small></footer>
+</body>
+</html>
