@@ -56,3 +56,7 @@ The English cover uses the same HTML/CSS and images as Bangla with `?lang=en`. T
 
 ## Audio, rights and privacy
 Speech uses local browser voices by default; visitors may opt into online voices with disclosure. No form inputs are narrated. Optional procedural ambient sound is CC0, off by default, and stops for narration/media or hidden pages. The national anthem has its own user-controlled player and separate rights notice; never reuse it as ambient sound. Respect reduced-motion preferences. Read ASSET_RIGHTS.md and the public reuse/privacy policy before adding third-party material. No blanket promise of legal compliance. Owner decision (9 December 2026): original writing and graphics by the owner and the publications' editorial desks are licensed CC BY-NC-ND 4.0 unless an item says otherwise (see /reuse-privacy.html#free-to-read); third-party material, personal photographs, guest work and names/logos are excluded. Do not relicense anything else. Do not restore analytics or third-party media auto-loading without revising the actual privacy behavior and notice.
+
+## Visual tone
+
+The shared delta-inspired design direction is warm paper, muted river and meadow colors, spacious reading, clear accessibility and no unnecessary stimulation. Apply the standing rule in AGENTS.md to new design work, while preserving editorial content, archival images, functional data visuals and distinct publication identities.

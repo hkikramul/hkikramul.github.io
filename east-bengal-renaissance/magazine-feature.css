@@ -1,6 +1,6 @@
 /* EBR magazine feature standard, 2026-12-17. Scoped to migrated articles. */
 @import url('/assets/article-standards.css');
-html.ebr-magazine{--ebr-ink:#202822;--ebr-green:#174d40;--ebr-muted:#59655e;--ebr-rule:#d9dfd9;--ebr-paper:#fff;--ebr-wash:#f3f5ef;scroll-behavior:auto}
+html.ebr-magazine{--ebr-ink:#263d35;--ebr-green:#28574e;--ebr-muted:#52645b;--ebr-rule:#d1d9cc;--ebr-paper:#f5f3ea;--ebr-wash:#e7ede3;scroll-behavior:auto}
 html.ebr-magazine body{background:var(--ebr-paper);color:var(--ebr-ink);font-family:Georgia,"Noto Serif Bengali",serif;margin:0}
 .ebr-magazine :is(.article-header,.news-mast){display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;border:0;border-top:6px solid var(--ebr-green);border-bottom:1px solid var(--ebr-rule);padding:24px 18px;background:var(--ebr-paper);color:var(--ebr-green)}
 .ebr-magazine :is(.article-header strong,.news-brand){font:700 clamp(25px,4vw,42px)/1.4 Georgia,"Noto Serif Bengali",serif;color:var(--ebr-green)}
@@ -35,3 +35,9 @@ html.ebr-magazine body{background:var(--ebr-paper);color:var(--ebr-ink);font-fam
 .ebr-magazine a:focus-visible{outline:3px solid #bc8635;outline-offset:3px}
 @media(max-width:640px){.ebr-magazine :is(main.article-body,main.news-shell){width:calc(100% - 34px);padding-top:26px}.ebr-magazine main h1{font-size:clamp(29px,8vw,42px)}.ebr-magazine main :is(.deck,.dek){font-size:19px}}
 @media print{.ebr-magazine :is(.ebr-related,.ebr-toc,.news-nav,#edition-switch){display:none}}
+
+/* Spacious features; keep the night reader's chosen colors intact. */
+html.ebr-magazine[data-theme="dark"]{--ebr-paper:#101c1c;--ebr-ink:#edf2e8;--ebr-green:#b6dfcf;--ebr-muted:#c0cfca;--ebr-rule:#506461;--ebr-wash:#1b2c2b}
+html.ebr-magazine main :is(.article-heading,.news-head){margin-bottom:32px}
+.ebr-magazine main p{margin-bottom:1.3em}
+.ebr-magazine main :is(h2,h3){text-wrap:balance}
