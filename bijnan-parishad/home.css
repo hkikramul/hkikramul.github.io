@@ -180,3 +180,11 @@ body.pbp-home>footer a{color:var(--amber);font-weight:600}
 }
 @media(prefers-reduced-motion:reduce){.pbp-home *{transition:none!important}.pbp-home .story-card:hover{transform:none}}
 @media print{.pbp-home .wrap>header,.pbp-home .wrap .lead,.pbp-home .wrap .notes #about,body.pbp-home>footer{background:none;color:#000;box-shadow:none}}
+
+/* Grassroots science: a plain editorial introduction, before the archive. */
+.pbp-home .community-mission{max-width:860px;margin:clamp(2rem,6vw,4rem) 0 2rem;padding-block:0 1.5rem;border-bottom:1px solid var(--line);line-height:1.8}
+.pbp-home .community-mission h2{font:700 clamp(1.65rem,4vw,2.6rem)/1.35 var(--serif);margin:0 0 .8rem;color:inherit}
+.pbp-home .community-mission h3{font:700 1.25rem/1.45 var(--serif)}
+.pbp-home .community-mission p{margin:0 0 .8rem;max-width:75ch}
+.pbp-home .community-mission details{margin-top:.8rem}
+.pbp-home .community-mission summary{cursor:pointer;font-weight:600;color:inherit}
