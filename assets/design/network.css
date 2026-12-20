@@ -23,26 +23,26 @@
  color-scheme:light;
 }
 :root[data-site="ebr"]{
- --n-paper:#f7f5ef;--n-surface:#fffdf8;--n-sunk:#efece3;--n-ink:#1d2622;--n-ink-2:#4a5650;--n-rule:#dcd7cb;--n-rule-strong:#b9b3a4;
- --n-brand:#1f4a3d;--n-brand-2:#2c6352;--n-accent:#9b4a2c;--n-link:#1d5646;--n-focus:#b8742a;--n-tint:#e7eee7;
+ --n-paper:#ffffff;--n-surface:#ffffff;--n-sunk:#f5f5f3;--n-ink:#1a1a1a;--n-ink-2:#555b58;--n-rule:#e4e4e1;--n-rule-strong:#c9cac6;
+ --n-brand:#1f4a3d;--n-brand-2:#2c6352;--n-accent:#9b4a2c;--n-link:#1d5646;--n-focus:#b8742a;--n-tint:#eef3f0;
  --n-display:var(--n-serif);--n-body:var(--n-serif);
 }
 :root[data-site="bp"]{
- --n-paper:#f5f7f4;--n-surface:#ffffff;--n-sunk:#eaefeb;--n-ink:#152326;--n-ink-2:#46555a;--n-rule:#d5ddd9;--n-rule-strong:#aebbb6;
- --n-brand:#11505a;--n-brand-2:#1a6a74;--n-accent:#4c7629;--n-link:#0f5a66;--n-focus:#c48a1c;--n-tint:#e1eeec;
+ --n-paper:#ffffff;--n-surface:#ffffff;--n-sunk:#f4f6f6;--n-ink:#1a1a1a;--n-ink-2:#53595b;--n-rule:#e2e5e5;--n-rule-strong:#c6cccc;
+ --n-brand:#11505a;--n-brand-2:#1a6a74;--n-accent:#4c7629;--n-link:#0f5a66;--n-focus:#c48a1c;--n-tint:#ebf3f3;
  --n-display:var(--n-sans);--n-body:var(--n-sans);
 }
 @media (prefers-color-scheme:dark){
  :root[data-site]:not([data-theme="light"]){color-scheme:dark}
- :root[data-site="ebr"]:not([data-theme="light"]){--n-paper:#121815;--n-surface:#18201c;--n-sunk:#1e2823;--n-ink:#e7ebe5;--n-ink-2:#b3bdb6;--n-rule:#2f3a35;--n-rule-strong:#4a5751;--n-brand:#a8d5c2;--n-brand-2:#8cc3ad;--n-accent:#e6a586;--n-link:#9fd4bf;--n-focus:#e7b36c;--n-tint:#1d2b25}
- :root[data-site="bp"]:not([data-theme="light"]){--n-paper:#111819;--n-surface:#172021;--n-sunk:#1c2729;--n-ink:#e5eeee;--n-ink-2:#afbec0;--n-rule:#2c393b;--n-rule-strong:#475759;--n-brand:#9ed6dc;--n-brand-2:#7cc4cb;--n-accent:#b6d98f;--n-link:#95d3da;--n-focus:#e8bd62;--n-tint:#18292b}
+ :root[data-site="ebr"]:not([data-theme="light"]){--n-paper:#141414;--n-surface:#1b1b1b;--n-sunk:#202020;--n-ink:#e8e8e6;--n-ink-2:#b4b4b0;--n-rule:#2f2f2f;--n-rule-strong:#4a4a4a;--n-brand:#a8d5c2;--n-brand-2:#8cc3ad;--n-accent:#e6a586;--n-link:#9fd4bf;--n-focus:#e7b36c;--n-tint:#22302a}
+ :root[data-site="bp"]:not([data-theme="light"]){--n-paper:#141414;--n-surface:#1b1b1b;--n-sunk:#202020;--n-ink:#e8e8e8;--n-ink-2:#b2b6b6;--n-rule:#2f2f2f;--n-rule-strong:#4a4a4a;--n-brand:#9ed6dc;--n-brand-2:#7cc4cb;--n-accent:#b6d98f;--n-link:#95d3da;--n-focus:#e8bd62;--n-tint:#1f2d2f}
 }
-:root[data-site="ebr"][data-theme="dark"]{color-scheme:dark;--n-paper:#121815;--n-surface:#18201c;--n-sunk:#1e2823;--n-ink:#e7ebe5;--n-ink-2:#b3bdb6;--n-rule:#2f3a35;--n-rule-strong:#4a5751;--n-brand:#a8d5c2;--n-brand-2:#8cc3ad;--n-accent:#e6a586;--n-link:#9fd4bf;--n-focus:#e7b36c;--n-tint:#1d2b25}
-:root[data-site="bp"][data-theme="dark"]{color-scheme:dark;--n-paper:#111819;--n-surface:#172021;--n-sunk:#1c2729;--n-ink:#e5eeee;--n-ink-2:#afbec0;--n-rule:#2c393b;--n-rule-strong:#475759;--n-brand:#9ed6dc;--n-brand-2:#7cc4cb;--n-accent:#b6d98f;--n-link:#95d3da;--n-focus:#e8bd62;--n-tint:#18292b}
+:root[data-site="ebr"][data-theme="dark"]{color-scheme:dark;--n-paper:#141414;--n-surface:#1b1b1b;--n-sunk:#202020;--n-ink:#e8e8e6;--n-ink-2:#b4b4b0;--n-rule:#2f2f2f;--n-rule-strong:#4a4a4a;--n-brand:#a8d5c2;--n-brand-2:#8cc3ad;--n-accent:#e6a586;--n-link:#9fd4bf;--n-focus:#e7b36c;--n-tint:#22302a}
+:root[data-site="bp"][data-theme="dark"]{color-scheme:dark;--n-paper:#141414;--n-surface:#1b1b1b;--n-sunk:#202020;--n-ink:#e8e8e8;--n-ink-2:#b2b6b6;--n-rule:#2f2f2f;--n-rule-strong:#4a4a4a;--n-brand:#9ed6dc;--n-brand-2:#7cc4cb;--n-accent:#b6d98f;--n-link:#95d3da;--n-focus:#e8bd62;--n-tint:#1f2d2f}
 
 /* ---------- 2. Base ---------- */
 :root[data-site]{background:var(--n-paper);-webkit-text-size-adjust:100%;text-size-adjust:100%}
-:root[data-site] body{background:var(--n-paper)!important;color:var(--n-ink)!important;font-family:var(--n-body)!important;font-size:1.0625rem;line-height:1.7;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;border-top:3px solid var(--n-brand)}
+:root[data-site] body{background:var(--n-paper)!important;color:var(--n-ink)!important;font-family:var(--n-body)!important;font-size:1.0625rem;line-height:1.7;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;border-top:0}
 :root[data-site] :is(p,li,dd,td,th,figcaption,blockquote){color:inherit}
 :root[data-site][lang="bn"] body{line-height:1.85}
 :root[data-site] :is(h1,h2,h3,h4){font-family:var(--n-display);color:var(--n-ink);letter-spacing:-.01em;text-wrap:balance}
@@ -261,3 +261,49 @@
 :root[data-site] :is(.tag,.kicker,.rubric,.eyebrow)::before{display:none!important;content:none!important}
 :root[data-site] :is(.article-body,.article-page,main>article)>:is(.tag,.kicker,.rubric,.eyebrow){display:block!important;padding-left:0!important}
 :root[data-site] #edition-switch{display:flex!important;width:max-content}
+
+/* ---------- Calm reading layer (Dec 2026 revision) ----------
+   White pages, neutral near-black text, colour only for links and small labels,
+   Bangla body text in sans for easier screen reading, quieter tool rows. */
+:root[data-site]{--n-bn-body:"Noto Sans Bengali",var(--n-sans)}
+:root[data-site] body :is(p,li,dd,td,th,figcaption,blockquote,.standfirst):lang(bn){font-family:var(--n-bn-body)!important}
+:root[data-site="ebr"] :is(h1,h2,h3):lang(bn){font-family:"Noto Serif Bengali",var(--n-display)!important;font-weight:700}
+:root[data-site][lang="bn"] body{font-size:1.09rem;line-height:1.9}
+:root[data-site] :is(main,article) :is(p,li){max-width:var(--n-measure)}
+/* Tool rows (install, search, reading list, RSS, save, offline) become small text links. */
+:root[data-site] .pub-app-toolbar{border:0!important;padding:.25rem 0!important;margin:.5rem 0 1rem!important;gap:.2rem 1rem!important;color:var(--n-ink-2)!important}
+:root[data-site] .pub-app-toolbar .pub-app-button,:root[data-site] .pub-app-button{border:0!important;padding:.2rem 0!important;min-height:32px;font:500 .86rem/1.4 var(--n-sans)!important;color:var(--n-ink-2)!important;background:none!important;text-decoration:underline;text-decoration-color:var(--n-rule-strong);text-underline-offset:.25em}
+:root[data-site] .pub-app-button:hover{color:var(--n-link)!important;background:none!important}
+:root[data-site] :is(.share-button,.publication-share button,.publication-share a){border-color:var(--n-rule)!important;font-size:.86rem!important}
+/* Legacy filled blocks (dark green cards, banners) turn into plain light cards. */
+:root[data-site] :is(.topic.featured,.topic){background:var(--n-surface)!important;color:var(--n-ink)!important;border:1px solid var(--n-rule)!important;box-shadow:none!important}
+:root[data-site] :is(.topic.featured,.topic):hover{background:var(--n-sunk)!important}
+:root[data-site] :is(.topic.featured,.topic) :is(a,.eyebrow){color:var(--n-link)!important}
+:root[data-site] :is(.topic .button,.topic.featured .button){background:none!important;color:var(--n-link)!important;border:0!important;padding:0!important;font-weight:600}
+/* Notes and callouts: light grey panel, no coloured fill. */
+:root[data-site] :is(.notice,.note,.callout,.editor-note,aside.note,.box){background:var(--n-sunk)!important;color:var(--n-ink)!important;border:0!important;border-left:3px solid var(--n-rule-strong)!important}
+/* Filled buttons keep white text; result badges keep their light text. */
+:root[data-site] a.button{background:#1f4a3d!important;color:#fff!important;border:0!important;border-radius:4px!important}
+:root[data-site][data-site="bp"] a.button{background:#11505a!important}
+:root[data-site] a.button:hover{background:#2c6352!important;color:#fff!important}
+:root[data-site] .ebr-result{color:#fff!important}
+/* Dark hero banners inside articles become light, like the rest of the page. */
+:root[data-site] main>header{background:var(--n-sunk)!important;color:var(--n-ink)!important}
+:root[data-site] main>header :is(h1,p,.tag){color:var(--n-ink)!important}
+
+/* Dark mode, stronger pass: legacy pages hard-code light boxes and dark text.
+   Outside the chart panels (.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart), boxes go dark and text goes light. */
+@media (prefers-color-scheme:dark){
+ :root[data-site]:not([data-theme="light"]) :is(figure,header.article-heading,table,thead,tbody,tr,th,td,details,aside,blockquote,ol,ul,li,p,div,section,.portrait,.photo-card,.sample-box,.tier,.stat,.stats,.hero,.phase):not(.ebr-result):not(:is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart)):not(:is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart) *):not(svg *){background-color:transparent!important;border-color:var(--n-rule)!important}
+ :root[data-site]:not([data-theme="light"]) :is(th,thead td,details>summary,.tier,.stat,.sample-box,.note,aside):not(:is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart) *){background-color:var(--n-sunk)!important}
+ :root[data-site]:not([data-theme="light"]) :is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart){background-color:#f7f7f5!important}
+ :root[data-site]:not([data-theme="light"]) :is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart) :is(th,thead td){background-color:#e9ecea!important}
+ :root[data-site]:not([data-theme="light"]) :is(p,li,td,th,figcaption,caption,cite,blockquote,i,em,small,span,b,strong,h1,h2,h3,h4,dt,dd,summary):not(:is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart) *):not(svg *):not(.tag):not(.kicker):not(.eyebrow):not(.rubric){color:var(--n-ink)!important}
+ :root[data-site]:not([data-theme="light"]) :is(figcaption,caption,small,.context){color:var(--n-ink-2)!important}
+ :root[data-site]:not([data-theme="light"]) a:not(.button):not(:is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart) *):not(:hover){color:var(--n-link)!important}
+ :root[data-site]:not([data-theme="light"]) :is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart) :is(p,li,td,th,figcaption,caption,span,strong,b,em,i,h2,h3,h4,small,cite,div):not(#_):not(.ebr-result){color:#1a1a1a!important}
+ :root[data-site]:not([data-theme="light"]) :is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart) a:not(#_){color:#1d5646!important}
+}
+:root[data-site] .ebr-result:not(#_){background:#235c4c!important;color:#fff!important}
+@media (prefers-color-scheme:dark){:root[data-site]:not([data-theme="light"]) :is(a:not(.button),figcaption,span,small):not(:is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart) *):not(svg *):not(.tag):not(.kicker):not(.eyebrow){background-color:transparent!important}}
+@media (prefers-color-scheme:dark){:root[data-site]:not([data-theme="light"]) .archive-hero :is(div,strong):not(#_){color:var(--n-ink)!important;background-color:transparent!important}}
