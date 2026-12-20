@@ -80,6 +80,11 @@ def existed(path):
         return False
     return subprocess.run(["git","cat-file","-e",f"{BASE}:{path.as_posix()}"], capture_output=True).returncode == 0
 
+def base_lang(path):
+    html = subprocess.run(["git","show",f"{BASE}:{path.as_posix()}"], capture_output=True, text=True).stdout
+    m = re.search(r'<html\b[^>]*\blang=["\']([^"\']+)', html, re.I)
+    return m.group(1) if m else ""
+
 def legacy_single(missing, present):
     # An archive page that existed with one edition before this change may be edited
     # (for example to correct or remove a graphic) without fabricating a translation.
@@ -102,7 +107,9 @@ for stem in sorted(pairs):
             errors.append(f"{path}: editions differ on whether they carry an editorial visual")
         if page.visual and not page.visual_css:
             errors.append(f"{path}: missing editorial visual stylesheet")
-        if page.lang != lang:
+        if page.lang != lang and not (existed(path) and base_lang(path) == page.lang):
+            # A legacy page whose language already differed from its file name before this
+            # change (for example a design-only edit) is not a new error; renaming it would break its URL.
             errors.append(f"{path}: expected html lang={lang}")
         if not points_to(page.canonical, path, path):
             errors.append(f"{path}: missing or incorrect self canonical")
