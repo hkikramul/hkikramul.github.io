@@ -257,3 +257,7 @@
  :root[data-site]:not([data-theme="light"]) :is(.editorial-visual,.data-figure,.wc-fig) :is(a,summary,button:not([aria-pressed="true"]):not(.is-active)){color:#1d5646!important}
  :root[data-site]:not([data-theme="light"]) .wc-fig{background:#f7f5ef;color:#1d2622}
 }
+/* the older templates draw a decorative rule before the kicker; it collided with the text */
+:root[data-site] :is(.tag,.kicker,.rubric,.eyebrow)::before{display:none!important;content:none!important}
+:root[data-site] :is(.article-body,.article-page,main>article)>:is(.tag,.kicker,.rubric,.eyebrow){display:block!important;padding-left:0!important}
+:root[data-site] #edition-switch{display:flex!important;width:max-content}
