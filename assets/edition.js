@@ -3,7 +3,7 @@
 'use strict';
 if(location.pathname.startsWith('/east-bengal-renaissance/')||location.pathname.startsWith('/bijnan-parishad/'))return;
 const params=new URLSearchParams(location.search);
-const lockedEnglish=location.pathname.startsWith('/bijnan-parishad/debabrata-basu/')||(!location.pathname.startsWith('/bijnan-parishad/')&&!location.pathname.startsWith('/east-bengal-renaissance/')&&!document.documentElement.dataset.translationBn);
+const lockedEnglish=location.pathname.startsWith('/debabrata-basu/')||(!location.pathname.startsWith('/bijnan-parishad/')&&!location.pathname.startsWith('/east-bengal-renaissance/')&&!document.documentElement.dataset.translationBn);
 const lang=lockedEnglish?'en':(params.get('lang')||document.documentElement.lang||'en');
 if(lang!=='en'&&lang!=='bn')return;
 const originalLanguage=document.documentElement.lang;

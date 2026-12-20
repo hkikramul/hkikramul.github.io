@@ -1,0 +1,11 @@
+/* Personal writing on the academic site: one plain header and footer over each page's own article styles. */
+.personal-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1.25rem;padding:.9rem clamp(1rem,4vw,2rem);border-bottom:1px solid #d1d9cc;background:#e7ebe1;color:#263d35;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;position:static}
+.personal-header a{color:#263d35;text-decoration:none}
+.personal-header strong{font-weight:650;letter-spacing:.01em}
+.personal-header nav{display:flex;flex-wrap:wrap;gap:.25rem 1rem;margin:0;padding:0;border:0;background:none}
+.personal-header nav a{font-size:14px;color:#28574e;padding:.2rem 0}
+.personal-header nav a:hover,.personal-header nav a:focus-visible{text-decoration:underline}
+.personal-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem;padding:1.5rem clamp(1rem,4vw,2rem);border-top:1px solid #d1d9cc;color:#52645b;font:14px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.personal-footer a{color:#28574e}
+@media (prefers-color-scheme:dark){.personal-header{background:#1d2622;border-color:#33413a;color:#e4ebe6}.personal-header a{color:#e4ebe6}.personal-header nav a,.personal-footer a{color:#9fd0c0}.personal-footer{border-color:#33413a;color:#b5c2bb}}
+.bilingual-doc .notice{color:#1f2d28}
