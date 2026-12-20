@@ -1,6 +1,6 @@
 # Maintenance and collaboration
 
-A personal initiative by Md. Ikramul Haq Khan.
+An independent initiative of East Bengal Renaissance.
 
 No institutional affiliation with any political party or organization.
 
