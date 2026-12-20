@@ -14,7 +14,7 @@ html[data-theme="dark"] .topic-shortcuts a:hover{background:#5941b7;color:#fff}
 html[data-theme="dark"] .cover,html[data-theme="dark"] .cover h1{color:#faf9f0}
 html[data-theme="dark"] .follow{background:#252230}
 
-/* Shared editorial interface: aligned with Making Sense with Ikramul */
+/* Shared editorial interface */
 :root{--paper:#faf9f3;--ink:#203e35;--green:#255c4b;--orange:#bf482c;--purple:#255c4b;--line:#d9ded3}
 body{background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.72}
 a:hover{color:var(--orange)}
