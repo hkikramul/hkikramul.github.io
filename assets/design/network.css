@@ -307,3 +307,56 @@
 :root[data-site] .ebr-result:not(#_){background:#235c4c!important;color:#fff!important}
 @media (prefers-color-scheme:dark){:root[data-site]:not([data-theme="light"]) :is(a:not(.button),figcaption,span,small):not(:is(.editorial-visual,.data-figure,.wc-fig,.visual-panel,.number-theory-figure,.ebr-method-figure,.ai-visual,.chart,.wage-chart) *):not(svg *):not(.tag):not(.kicker):not(.eyebrow){background-color:transparent!important}}
 @media (prefers-color-scheme:dark){:root[data-site]:not([data-theme="light"]) .archive-hero :is(div,strong):not(#_){color:var(--n-ink)!important;background-color:transparent!important}}
+
+/* ======================================================================
+   International publication theme (Dec 2026)
+   Layout conventions of major think tanks and science magazines:
+   a full-width coloured masthead band with white wordmark and navigation,
+   a centred wide page, a hero band and a card grid. Own colours and type.
+   ====================================================================== */
+:root[data-site="ebr"]{--n-band:#123a32;--n-band-2:#0d2c26;--n-band-ink:#ffffff;--n-band-muted:#cfe0d9;--n-hero:#f2f5f3}
+:root[data-site="bp"]{--n-band:#0c4450;--n-band-2:#08343d;--n-band-ink:#ffffff;--n-band-muted:#cde4e8;--n-hero:#f1f6f7}
+
+/* Masthead band: every site header, stretched edge to edge. */
+:root[data-site] :is(body>header,body>nav,.wrap>header,.shell>header,.tracker-shell>header,.eb-site>header,body>.eb-site>nav.eb-nav):not(#_){
+ background:var(--n-band)!important;color:var(--n-band-ink)!important;border:0!important;
+ box-shadow:0 0 0 100vmax var(--n-band)!important;clip-path:inset(0 -100vmax)!important;border-radius:0!important}
+:root[data-site] body>.eb-site>nav.eb-nav:not(#_){background:var(--n-band-2)!important;box-shadow:0 0 0 100vmax var(--n-band-2)!important;padding-top:.55rem!important;padding-bottom:.55rem!important;margin:0!important}
+:root[data-site] :is(body>header,body>nav,.wrap>header,.shell>header,.tracker-shell>header,.eb-site>header,.eb-site>nav.eb-nav) :is(a,span,strong,p,h1,h2,small,div,b,em,time):not(#_){color:var(--n-band-ink)!important;background:transparent!important;border-color:rgba(255,255,255,.25)!important}
+:root[data-site] :is(body>header,.wrap>header,.shell>header,.tracker-shell>header,.eb-site>header) :is(.latin,.strip span,small,.edition-line span,.masthead-deck,[lang="en"]:not(a)):not(#_){color:var(--n-band-muted)!important}
+:root[data-site] :is(body>header,body>nav,.wrap>header,.shell>header,.tracker-shell>header,.eb-site>header,.eb-site>nav.eb-nav) a:not(#_){text-decoration:none!important;opacity:1}
+:root[data-site] :is(body>header,body>nav,.wrap>header,.shell>header,.tracker-shell>header,.eb-site>header,.eb-site>nav.eb-nav) a:hover:not(#_){text-decoration:underline!important;text-underline-offset:.3em}
+:root[data-site] :is(body>header,.wrap>header,.shell>header,.eb-site>header) nav:not(#_){border-top:1px solid rgba(255,255,255,.18)!important;margin-top:.6rem!important;padding-top:.55rem!important}
+:root[data-site] :is(body>header,.wrap>header,.shell>header,.eb-site>header,body>nav,.eb-site>nav.eb-nav) nav a:not(#_),
+:root[data-site] :is(body>nav,.eb-site>nav.eb-nav) a:not(#_){font:600 .92rem/1.4 var(--n-sans)!important;letter-spacing:.01em}
+:root[data-site] :is(body>header,.wrap>header,.shell>header,.eb-site>header) .strip:not(#_){border-bottom:1px solid rgba(255,255,255,.18)!important;padding:.35rem 0!important;font:500 .8rem/1.4 var(--n-sans)!important}
+:root[data-site] .eb-brand:not(#_),:root[data-site] .mast h1 a:not(#_),:root[data-site] .newspaper-title:not(#_),:root[data-site] body>header.article-header>a:first-child:not(#_){color:#fff!important;font-weight:700!important}
+:root[data-site] .eb-language a:not(#_){border:1px solid rgba(255,255,255,.5)!important;border-radius:3px;padding:.2rem .6rem!important}
+:root[data-site] .eb-mast:not(#_){padding-top:1.1rem!important;padding-bottom:1.1rem!important}
+:root[data-site] .mast .mark:not(#_){background:transparent!important}
+/* Focus ring stays visible on the dark band. */
+:root[data-site] :is(body>header,body>nav,.wrap>header,.eb-site>header,.eb-site>nav.eb-nav) a:focus-visible{outline-color:#ffd27a!important}
+
+/* Wide, centred page like international sites (EBR home was left-aligned and narrow). */
+:root[data-site] .eb-site:not(#_){max-width:1200px!important;margin:0 auto!important;padding:0 var(--n-gutter)!important}
+:root[data-site] .eb-site main:not(#_){max-width:none!important}
+
+/* Hero band: light grey panel behind the opening statement. */
+:root[data-site] :is(.eb-hero,.community-mission):not(#_){background:var(--n-hero)!important;box-shadow:0 0 0 100vmax var(--n-hero)!important;clip-path:inset(0 -100vmax)!important;border:0!important}
+@media (prefers-color-scheme:dark){:root[data-site] :is(.eb-hero,.community-mission):not(#_){background:var(--n-sunk)!important;box-shadow:0 0 0 100vmax var(--n-sunk)!important}}
+
+/* Section headings: thick coloured rule above, like a newspaper section front. */
+:root[data-site] :is(.eb-block>h2,.rail-head h2,#topics>h2,.departments h3,.desk>h3):not(#_){border-top:4px solid var(--n-band)!important;padding-top:.6rem!important;font-family:var(--n-sans)!important;font-weight:800!important}
+:root[data-site] .eb-block:not(#_){border:0!important;padding-top:clamp(28px,4vw,48px)!important}
+
+/* Card grid: three columns on desktop, plain white cards with a coloured top edge. */
+:root[data-site] :is(.eb-grid,.story-grid):not(#_){display:grid!important;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))!important;gap:20px!important}
+:root[data-site] :is(.eb-card,.story-card):not(#_){background:var(--n-surface)!important;border:1px solid var(--n-rule)!important;border-top:3px solid var(--n-band)!important;padding:18px 20px 20px!important;margin:0!important;display:flex;flex-direction:column;gap:.4rem}
+:root[data-site] .story-card:not(#_){padding:0!important;overflow:hidden}
+:root[data-site] .story-card .story-copy:not(#_){padding:14px 18px 18px!important}
+:root[data-site] .story-card img:not(#_){width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+:root[data-site] :is(.eb-card,.story-card):hover:not(#_){border-color:var(--n-rule-strong)!important;box-shadow:0 6px 18px rgba(0,0,0,.06)!important}
+:root[data-site] :is(.eb-card,.story-card) :is(h3,h4):not(#_){font-family:var(--n-display)!important;font-size:1.15rem!important;line-height:1.35!important;margin:.1rem 0 .2rem!important}
+:root[data-site] :is(.eb-card,.story-card) :is(h3,h4) a:not(#_){color:var(--n-ink)!important;text-decoration:none!important}
+:root[data-site] :is(.eb-card,.story-card) :is(h3,h4) a:hover:not(#_){color:var(--n-link)!important;text-decoration:underline!important}
+:root[data-site] :is(.eb-card,.story-card) p:not(#_){font-size:.95rem!important;color:var(--n-ink-2)!important;margin:0!important}

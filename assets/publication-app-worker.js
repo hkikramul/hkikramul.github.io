@@ -1,5 +1,5 @@
 'use strict';
-const scope=new URL(self.registration.scope),prefix='publication-'+scope.pathname.split('/')[1],core=prefix+'-core-v3',saved=prefix+'-saved-v1';
+const scope=new URL(self.registration.scope),prefix='publication-'+scope.pathname.split('/')[1],core=prefix+'-core-v4',saved=prefix+'-saved-v1';
 const own=p=>new URL(p,scope).href;
 const coreUrls=['','index.html','app-library.html','offline.html','manifest.webmanifest','app-icon-192.png','app-icon-512.png','feed.xml','article-index.json','/assets/publication-app.js','/assets/publication-app.css','/assets/publication-share.js','/assets/publication-share.css','/assets/three-sites.css','/assets/legacy-layout.css','/assets/design/network.css',scope.pathname.startsWith('/bijnan-parishad/')?'magazine.css':'editorial.css'].map(own);
 const inScope=u=>u.origin===scope.origin&&u.pathname.startsWith(scope.pathname)&&!u.pathname.includes('/admin/');
