@@ -14,3 +14,7 @@
 - Tool rows (install, search, reading list, save, offline, RSS) are small grey text links, not boxed buttons.
 - Legacy filled cards and dark hero banners are shown as plain light cards.
 - Dark mode uses neutral greys; chart panels stay light with dark text. A Playwright contrast audit over every EBR/BP page found no text below 3:1 in light or dark mode after this pass.
+
+## International publication theme (December 2026)
+- Layout follows the conventions of major think tanks (EBR) and science magazines (BP): full-width coloured masthead band with white wordmark and navigation, a centred 1200px page, a light hero band, section headings with a thick coloured rule, and a three-column card grid. Own colours and type; no other publication's branding.
+- Band colours: EBR #123a32 / #0d2c26, BP #0c4450 / #08343d. Text on the band is white (contrast above 9:1).

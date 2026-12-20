@@ -10,7 +10,7 @@ Content is never touched. Run again after adding pages:  python3 scripts/apply_d
 import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION = "20261221"
+VERSION = "20261222"
 SITES = {"east-bengal-renaissance": "ebr", "bijnan-parishad": "bp"}
 SKIP_PARTS = {"admin", "probash-watch"}
 LINK_RE = re.compile(r'<link rel="stylesheet" href="/assets/design/network\.css[^"]*">')
