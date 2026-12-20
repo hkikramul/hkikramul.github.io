@@ -7,3 +7,10 @@
 - EBR reads as a research institute: serif headings and body, river green with a clay accent. Bijnan Parishad reads as public science: sans-serif headings and body, blue-green with a meadow accent.
 - Dark mode follows the reader's system setting. Charts and editorial visuals keep their light panel in dark mode so their original colours stay readable.
 - Change the look by editing the tokens at the top of network.css, then bump `VERSION` in the script and rerun it so browsers fetch the new file.
+
+## Calm reading revision (December 2026)
+- Pages are white with neutral near-black text (#1a1a1a); colour is kept for links, kickers and small labels.
+- Bangla body text uses Noto Sans Bengali for easier screen reading; EBR keeps serif headings.
+- Tool rows (install, search, reading list, save, offline, RSS) are small grey text links, not boxed buttons.
+- Legacy filled cards and dark hero banners are shown as plain light cards.
+- Dark mode uses neutral greys; chart panels stay light with dark text. A Playwright contrast audit over every EBR/BP page found no text below 3:1 in light or dark mode after this pass.
