@@ -1,0 +1,9 @@
+# Network design layer (December 2026)
+
+`/assets/design/network.css` is the last stylesheet on every East Bengal Renaissance (`data-site="ebr"`) and East Bengal Bijnan Parishad (`data-site="bp"`) page. It sets typography, colour, spacing, navigation and dark mode on top of the older page styles, without changing content, data visuals or app logic.
+
+- New page: run `python3 scripts/apply_design_system.py` after adding it. The script is idempotent and skips forwarding pages, `admin/` and the Probash Watch app.
+- Typefaces (all SIL OFL, self-hosted): Source Serif 4 and Source Sans 3 for Latin text (`assets/design/fonts`), Noto Serif Bengali and Noto Sans Bengali for Bangla (`assets/fonts`).
+- EBR reads as a research institute: serif headings and body, river green with a clay accent. Bijnan Parishad reads as public science: sans-serif headings and body, blue-green with a meadow accent.
+- Dark mode follows the reader's system setting. Charts and editorial visuals keep their light panel in dark mode so their original colours stay readable.
+- Change the look by editing the tokens at the top of network.css, then bump `VERSION` in the script and rerun it so browsers fetch the new file.
