@@ -4,6 +4,7 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | Title | Destination | Language | Stage | Next action |
 | --- | --- | --- | --- | --- |
+| Reimagining the Bangladeshi Left: From Ideological Stagnation to Grassroots Democratic Transformation | East Bengal Renaissance | Bangla + English | Published | Review contemporary party documents and ILO estimates; assess proposed roadmap with local consultation. |
 | Cultural Work and Mass Organization: Where Working-Class Politics Builds Power | East Bengal Renaissance | Bangla + English | Published | Review worker-organization evidence and update if new research or organizing cases warrant it |
 | Indigenous, “Tribal” and Constitutional Politics: The Chittagong Hill Tracts and International Standards | East Bengal Renaissance | Bangla + English | Published | Review constitutional and treaty references if the law changes |
 | The History of Plains Bengali Identity: Language, Region and State | East Bengal Renaissance | Bangla + English | Published | Revisit historical interpretation and linked scholarship during editorial review |
