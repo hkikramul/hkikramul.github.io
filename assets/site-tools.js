@@ -15,7 +15,7 @@ const motion=q('#site-motion');motion.checked=safeGet('site-reduce-motion','fals
 const langBox=q('#site-language-options'),path=location.pathname,params=new URLSearchParams(location.search);
 const languageLink=(label,code,url)=>{const a=document.createElement('a');a.textContent=label;a.lang=code;a.hreflang=code;a.href=url;langBox.append(a,document.createTextNode(' · '))};
 const englishOnly=!path.startsWith('/east-bengal-renaissance/')&&!path.startsWith('/bijnan-parishad/')&&!document.documentElement.dataset.translationBn;
-const basu=path.startsWith('/bijnan-parishad/debabrata-basu/');
+const basu=path.startsWith('/debabrata-basu/');
 const probash=path.startsWith('/east-bengal-renaissance/probash-watch/');
 if(englishOnly||basu){langBox.textContent='English';}
 else if(probash){

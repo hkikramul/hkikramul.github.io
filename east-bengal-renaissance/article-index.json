@@ -707,11 +707,6 @@
     "description": "এআই-তৈরি কনটেন্টের ভিড়, ভবিষ্যৎ মডেলের প্রশিক্ষণ, বিজ্ঞানের নির্ভরযোগ্যতা এবং মানবিক সৃজনশীলতা রক্ষায় কী করা যায়—সহজ ভাষায় ব্যাখ্যা।"
   },
   {
-    "title": "AI, Machine Learning, and Search Engines Through a Statistical Lens",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-machine-learning-search-statistics.html",
-    "description": "A mathematical and statistical guide to AI, machine learning, and search engines, with intuitive examples and a practical learning path."
-  },
-  {
     "title": "AI and Mathematics: Knowledge, Labour and Human Freedom",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-dialectical-materialism-en.html",
     "description": "A broad discussion of mathematical proof, AI, labour, ownership and the future of knowledge infrastructure in Bangladesh."
@@ -908,17 +903,17 @@
   {
     "title": "The Return of Dhakai Muslin",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/dhakai-muslin-en.html",
-    "description": "Heritage, genome research and the skills of artisans. Writing, research and editing: Md. Ikramul Haq Khan."
+    "description": "Heritage, genome research and the skills of artisans. Writing, research and editing: Editorial desk."
   },
   {
     "title": "ঢাকাই মসলিনের প্রত্যাবর্তন",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/dhakai-muslin.html",
-    "description": "ঐতিহ্য, জিনোম গবেষণা ও কারিগরের দক্ষতা। লেখা, তথ্য অনুসন্ধান ও সম্পাদনা: Md. Ikramul Haq Khan।"
+    "description": "ঐতিহ্য, জিনোম গবেষণা ও কারিগরের দক্ষতা। লেখা, তথ্য অনুসন্ধান ও সম্পাদনা: সম্পাদকীয় ডেস্ক।"
   },
   {
-    "title": "Md Ikramul Haq Khan, GStat | Editor profile",
+    "title": "Editorial desk | East Bengal Renaissance",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/editor-en.html",
-    "description": "Research, teaching, history and public learning at East Bengal Renaissance."
+    "description": "The editorial desk of an independent, volunteer-run publication."
   },
   {
     "title": "Editorial Policy",
@@ -1131,11 +1126,6 @@
     "description": "গোলাম আযম ও ১৯৭১ নিয়ে তিনটি বাংলা ফটোকার্ডের আর্কাইভ।"
   },
   {
-    "title": "জন ন্যাশ: ভাবনার সাহস ও সহায়তার শক্তি",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/john-nash-inspiration.html",
-    "description": "জন ফোর্বস ন্যাশ জুনিয়রের গবেষণা, জীবনের নানা বাঁক এবং তাঁর গল্প থেকে শেখার কিছু কথা।"
-  },
-  {
     "title": "Poisoning the Knowledge Ecosystem: Could AI Lose Its Way in Its Own Data?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/knowledge-ecosystem-ai-en.html"
   },
@@ -1227,11 +1217,6 @@
     "title": "ভারতীয় উপমহাদেশের সামরিক ইতিহাস",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/military-history-subcontinent.html",
     "description": "সামরিক প্রতিষ্ঠান, যুদ্ধ, রাষ্ট্র, অর্থনীতি, শ্রম, প্রতিরোধ ও সাধারণ মানুষের অভিজ্ঞতা নিয়ে পূর্ববঙ্গ নবজাগরণের বিকাশমান গবেষণা-আর্কাইভ।"
-  },
-  {
-    "title": "তৃণমূলের ইতিহাস ও জনচাহিদা | Grassroots Histories and Public Needs",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/npa-public-needs-proposal.html",
-    "description": "বাংলা–ইংরেজি ব্যক্তিগত প্রস্তাব: বাংলাদেশ, ভারতীয় উপমহাদেশ ও বিশ্বের তৃণমূল আন্দোলনের ইতিহাস; জনচাহিদা ও সামাজিক অধিকার।"
   },
   {
     "title": "A History of Number Theory: From Prime Numbers to Digital Signatures",
@@ -1367,16 +1352,6 @@
     "title": "ধর্মীয় অবমাননা ও মতপ্রকাশের অধিকার",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/religion-law-free-speech.html",
     "description": "সহজ বাংলায় পরিসংখ্যান, গবেষণা, ইতিহাস, সমাজ ও বই নিয়ে শিখুন। সঙ্গে থাকছে গ্রাফ, উদাহরণ ও বিনামূল্যের গবেষণার টুল।"
-  },
-  {
-    "title": "Seeking Truth Through Theoretical Statistics: A Personal Journey",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/seeking-truth-theoretical-statistics-en.html",
-    "description": "What theoretical statistics can prove, what its assumptions leave open, and why the search for truth calls for humility and patience."
-  },
-  {
-    "title": "তাত্ত্বিক পরিসংখ্যানের চোখে সত্যের সন্ধান: আমার এক যাত্রা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/seeking-truth-theoretical-statistics.html",
-    "description": "তাত্ত্বিক পরিসংখ্যান কী প্রমাণ করতে পারে, তার অনুমানগুলো কী অনিশ্চিত রাখে, আর সত্যের সন্ধানে কেন বিনয় ও ধৈর্য জরুরি।"
   },
   {
     "title": "An Open Letter to Fellow Teachers in Bangladesh: Leadership, Responsibility and Bangladesh",

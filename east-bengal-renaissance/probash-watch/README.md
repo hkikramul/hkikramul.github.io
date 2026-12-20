@@ -2,7 +2,7 @@
 
 Public dashboard: https://hkikramul.github.io/east-bengal-renaissance/probash-watch/
 
-A personal initiative by Md. Ikramul Haq Khan.
+An independent initiative of East Bengal Renaissance.
 
 Covers Bangladeshi citizens abroad in all countries: workers, students, seafarers and other diaspora members. Citizenship is not inferred from birthplace or ancestry. Worker-only statistics remain explicitly labelled.
 
