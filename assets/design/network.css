@@ -1,0 +1,259 @@
+/* Network design layer, December 2026.
+   Loaded last on every East Bengal Renaissance and East Bengal Bijnan Parishad page
+   (<html data-site="ebr|bp">). It changes presentation only: typography, colour,
+   spacing, navigation and dark mode. Content, data visuals and app logic are untouched.
+   Fonts: Source Serif 4, Source Sans 3 (SIL OFL, assets/design/fonts) and
+   Noto Serif/Sans Bengali (SIL OFL, assets/fonts). */
+
+@font-face{font-family:"Source Serif 4";src:url("/assets/design/fonts/source-serif-4-latin-wght-normal.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Source Serif 4";src:url("/assets/design/fonts/source-serif-4-latin-wght-italic.woff2") format("woff2");font-weight:200 900;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Source Sans 3";src:url("/assets/design/fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Noto Sans Bengali";src:local("Noto Sans Bengali"),url("/assets/fonts/noto-sans-bengali-400.woff2") format("woff2");font-weight:100 500;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+25CC,U+A8F1}
+@font-face{font-family:"Noto Sans Bengali";src:local("Noto Sans Bengali"),url("/assets/fonts/noto-sans-bengali-700.woff2") format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+25CC,U+A8F1}
+@font-face{font-family:"Noto Serif Bengali";src:local("Noto Serif Bengali"),url("/assets/fonts/noto-serif-bengali-400.woff2") format("woff2");font-weight:100 500;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+25CC,U+A8F1}
+@font-face{font-family:"Noto Serif Bengali";src:local("Noto Serif Bengali"),url("/assets/fonts/noto-serif-bengali-700.woff2") format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+25CC,U+A8F1}
+
+/* ---------- 1. Tokens ---------- */
+:root[data-site]{
+ --n-serif:"Source Serif 4","Noto Serif Bengali",Georgia,"Times New Roman",serif;
+ --n-sans:"Source Sans 3","Noto Sans Bengali",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+ --n-measure:42rem;--n-page:1180px;--n-gutter:clamp(18px,4.5vw,48px);
+ --n-step--1:clamp(.84rem,.82rem + .1vw,.9rem);--n-step-0:1rem;--n-step-1:clamp(1.13rem,1.08rem + .25vw,1.25rem);
+ --n-step-2:clamp(1.35rem,1.22rem + .6vw,1.7rem);--n-step-3:clamp(1.65rem,1.4rem + 1.2vw,2.35rem);--n-step-4:clamp(2rem,1.55rem + 2.2vw,3.3rem);
+ color-scheme:light;
+}
+:root[data-site="ebr"]{
+ --n-paper:#f7f5ef;--n-surface:#fffdf8;--n-sunk:#efece3;--n-ink:#1d2622;--n-ink-2:#4a5650;--n-rule:#dcd7cb;--n-rule-strong:#b9b3a4;
+ --n-brand:#1f4a3d;--n-brand-2:#2c6352;--n-accent:#9b4a2c;--n-link:#1d5646;--n-focus:#b8742a;--n-tint:#e7eee7;
+ --n-display:var(--n-serif);--n-body:var(--n-serif);
+}
+:root[data-site="bp"]{
+ --n-paper:#f5f7f4;--n-surface:#ffffff;--n-sunk:#eaefeb;--n-ink:#152326;--n-ink-2:#46555a;--n-rule:#d5ddd9;--n-rule-strong:#aebbb6;
+ --n-brand:#11505a;--n-brand-2:#1a6a74;--n-accent:#4c7629;--n-link:#0f5a66;--n-focus:#c48a1c;--n-tint:#e1eeec;
+ --n-display:var(--n-sans);--n-body:var(--n-sans);
+}
+@media (prefers-color-scheme:dark){
+ :root[data-site]:not([data-theme="light"]){color-scheme:dark}
+ :root[data-site="ebr"]:not([data-theme="light"]){--n-paper:#121815;--n-surface:#18201c;--n-sunk:#1e2823;--n-ink:#e7ebe5;--n-ink-2:#b3bdb6;--n-rule:#2f3a35;--n-rule-strong:#4a5751;--n-brand:#a8d5c2;--n-brand-2:#8cc3ad;--n-accent:#e6a586;--n-link:#9fd4bf;--n-focus:#e7b36c;--n-tint:#1d2b25}
+ :root[data-site="bp"]:not([data-theme="light"]){--n-paper:#111819;--n-surface:#172021;--n-sunk:#1c2729;--n-ink:#e5eeee;--n-ink-2:#afbec0;--n-rule:#2c393b;--n-rule-strong:#475759;--n-brand:#9ed6dc;--n-brand-2:#7cc4cb;--n-accent:#b6d98f;--n-link:#95d3da;--n-focus:#e8bd62;--n-tint:#18292b}
+}
+:root[data-site="ebr"][data-theme="dark"]{color-scheme:dark;--n-paper:#121815;--n-surface:#18201c;--n-sunk:#1e2823;--n-ink:#e7ebe5;--n-ink-2:#b3bdb6;--n-rule:#2f3a35;--n-rule-strong:#4a5751;--n-brand:#a8d5c2;--n-brand-2:#8cc3ad;--n-accent:#e6a586;--n-link:#9fd4bf;--n-focus:#e7b36c;--n-tint:#1d2b25}
+:root[data-site="bp"][data-theme="dark"]{color-scheme:dark;--n-paper:#111819;--n-surface:#172021;--n-sunk:#1c2729;--n-ink:#e5eeee;--n-ink-2:#afbec0;--n-rule:#2c393b;--n-rule-strong:#475759;--n-brand:#9ed6dc;--n-brand-2:#7cc4cb;--n-accent:#b6d98f;--n-link:#95d3da;--n-focus:#e8bd62;--n-tint:#18292b}
+
+/* ---------- 2. Base ---------- */
+:root[data-site]{background:var(--n-paper);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root[data-site] body{background:var(--n-paper)!important;color:var(--n-ink)!important;font-family:var(--n-body)!important;font-size:1.0625rem;line-height:1.7;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;border-top:3px solid var(--n-brand)}
+:root[data-site] :is(p,li,dd,td,th,figcaption,blockquote){color:inherit}
+:root[data-site][lang="bn"] body{line-height:1.85}
+:root[data-site] :is(h1,h2,h3,h4){font-family:var(--n-display);color:var(--n-ink);letter-spacing:-.01em;text-wrap:balance}
+:root[data-site] :is(h1,h2,h3,h4):lang(bn){letter-spacing:0}
+:root[data-site] a{color:var(--n-link);text-decoration-thickness:1px;text-underline-offset:.22em}
+:root[data-site] a:hover{color:var(--n-accent)}
+:root[data-site] :is(a,button,summary,input,select,textarea,[tabindex]):focus-visible{outline:3px solid var(--n-focus)!important;outline-offset:3px;border-radius:2px}
+:root[data-site] ::selection{background:var(--n-tint)}
+:root[data-site] img{max-width:100%;height:auto}
+:root[data-site] :is(.skip,.skip-link){position:absolute;left:-9999px;top:8px;z-index:100;background:var(--n-surface);color:var(--n-ink);padding:.6rem 1rem;font:600 1rem/1.4 var(--n-sans)}
+:root[data-site] :is(.skip,.skip-link):focus{left:8px}
+
+/* ---------- 3. Site bar (article and section pages) ---------- */
+:root[data-site] body>header:not(.eb-mast):not(.heritage-head),
+:root[data-site] body>.wrap>header,
+:root[data-site] body>.eb-site>header{
+ background:var(--n-paper)!important;color:var(--n-ink)!important;border:0!important;border-bottom:1px solid var(--n-rule)!important;box-shadow:none!important;
+ font-family:var(--n-sans)}
+:root[data-site] body>header.article-header{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:none;margin:0;padding:14px max(var(--n-gutter),calc((100vw - var(--n-page))/2))!important;position:static}
+:root[data-site] body>header.article-header a{color:var(--n-ink-2);text-decoration:none;font:500 .95rem/1.4 var(--n-sans)}
+:root[data-site] body>header.article-header a:first-child{color:var(--n-brand);font-family:var(--n-display);font-size:1.12rem;font-weight:700}
+:root[data-site] body>header.article-header a:first-child strong{font-weight:700}
+:root[data-site] body>header.article-header a:hover{color:var(--n-accent)}
+:root[data-site] body>header nav{gap:6px 20px}
+:root[data-site] body>header nav a{color:var(--n-ink-2)!important;text-decoration:none;font-family:var(--n-sans);font-weight:550}
+:root[data-site] body>header nav a:hover{color:var(--n-brand)!important;text-decoration:underline}
+
+/* Section navigation scrolls sideways on phones instead of wrapping into a block. */
+@media (max-width:760px){
+ :root[data-site] :is(.eb-nav,body>.wrap>header>nav,body>header>nav,.heritage-head nav){flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  mask-image:linear-gradient(90deg,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:28px!important}
+ :root[data-site] :is(.eb-nav,body>.wrap>header>nav,body>header>nav,.heritage-head nav)::-webkit-scrollbar{display:none}
+ :root[data-site] :is(.eb-nav,body>.wrap>header>nav,body>header>nav,.heritage-head nav) a{flex:0 0 auto}
+}
+
+/* ---------- 4. Article reading template ---------- */
+:root[data-site] main:is(.article-body,.article-page,.reading,.review-reading),
+:root[data-site] main#main:not(.news-shell):not(.heritage):not(.pub-library)>article,
+:root[data-site] main#article>article,
+:root[data-site] main>article.paper{
+ max-width:var(--n-measure)!important;margin-inline:auto!important;padding-inline:0;background:transparent!important;box-shadow:none!important;border:0!important}
+:root[data-site] main:is(.article-body,.article-page,.reading,.review-reading){padding:clamp(20px,4vw,44px) var(--n-gutter) 64px!important;max-width:calc(var(--n-measure) + 2*var(--n-gutter))!important;box-sizing:border-box}
+:root[data-site] :is(main.article-body,main.article-page,main.reading,main.review-reading,main>article){font-family:var(--n-body)!important;color:var(--n-ink)!important;font-size:1rem!important;line-height:1.7!important}
+:root[data-site] main#main:not(.news-shell):not(.heritage):not(.pub-library)>article{padding:clamp(20px,4vw,44px) var(--n-gutter) 64px;box-sizing:content-box}
+
+:root[data-site] :is(.article-body,.article-page,.reading,.review-reading,main>article) h1{
+ font:700 var(--n-step-4)/1.12 var(--n-display)!important;letter-spacing:-.015em!important;margin:.35em 0 .3em;color:var(--n-ink);max-width:22ch}
+:root[data-site] :is(.article-body,.article-page,.reading,.review-reading,main>article) h1:lang(bn){line-height:1.35!important;letter-spacing:0!important;max-width:none}
+:root[data-site] :is(.article-body,.article-page,.reading,.review-reading,main>article) h2{
+ font:700 var(--n-step-3)/1.22 var(--n-display)!important;letter-spacing:-.01em!important;margin:2.2em 0 .6em;color:var(--n-ink)}
+:root[data-site] :is(.article-body,.article-page,.reading,.review-reading,main>article) h2:lang(bn){line-height:1.5!important;letter-spacing:0!important}
+:root[data-site] :is(.article-body,.article-page,.reading,.review-reading,main>article) h3{
+ font:700 var(--n-step-2)/1.3 var(--n-display)!important;margin:1.8em 0 .5em;color:var(--n-ink)}
+:root[data-site] :is(.article-body,.article-page,.reading,.review-reading,main>article) h3:lang(bn){line-height:1.6!important}
+:root[data-site] :is(.article-body,.article-page,.reading,.review-reading,main>article) :is(p,li){font-size:var(--n-step-1);line-height:1.7;max-width:none;font-family:var(--n-body)}
+:root[data-site] :is(.article-body,.article-page,.reading,.review-reading,main>article) :is(p,li):lang(bn){line-height:1.9}
+:root[data-site] :is(.article-body,.article-page,.reading,.review-reading,main>article) p{margin:0 0 1.1em}
+/* kicker, standfirst, meta */
+:root[data-site] :is(.tag,.kicker,.rubric,.story-label,.eyebrow,.section-label){font:700 .8rem/1.4 var(--n-sans)!important;letter-spacing:.06em;text-transform:uppercase;color:var(--n-accent)!important;margin:0 0 .6em}
+:root[data-site] :is(.tag,.kicker,.rubric,.story-label,.eyebrow,.section-label):lang(bn){letter-spacing:0;text-transform:none;font-size:.9rem!important}
+:root[data-site] :is(.article-body,.article-page,main>article) :is(.dek,.lead-text,.standfirst,.subtitle){font:400 var(--n-step-2)/1.45 var(--n-body)!important;color:var(--n-ink-2)!important;border:0!important;padding:0!important;margin:0 0 1em!important;background:none!important}
+:root[data-site] :is(.article-body,.article-page,main>article) :is(.dek,.lead-text,.standfirst,.subtitle):lang(bn){line-height:1.7!important}
+:root[data-site] :is(.micro,.meta,.byline,.article-meta,.dateline){font:500 .92rem/1.55 var(--n-sans)!important;color:var(--n-ink-2)!important}
+:root[data-site] :is(.article-body,.article-page,main>article) :is(.micro,.meta,.byline){padding-bottom:1.1em;margin-bottom:1.6em!important;border-bottom:1px solid var(--n-rule)}
+/* language switch */
+:root[data-site] #edition-switch{display:inline-flex;gap:.2em;align-items:center;font:600 .9rem/1.4 var(--n-sans);color:var(--n-ink-2);margin:0 0 1.2em;padding:0}
+:root[data-site] #edition-switch a{color:var(--n-link);text-decoration:none;padding:.2em .1em}
+:root[data-site] #edition-switch a[aria-current]{color:var(--n-ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
+/* notes, callouts, asides */
+:root[data-site] :is(.article-body,.article-page,main>article) :is(.note,.callout,aside,.data-intro,.box,.content-note){
+ background:var(--n-sunk)!important;color:var(--n-ink)!important;border:0!important;border-left:3px solid var(--n-brand)!important;border-radius:0!important;padding:1em 1.2em!important;margin:1.6em 0!important;font-size:1rem;line-height:1.7;box-shadow:none!important}
+/* quotes */
+:root[data-site] :is(.article-body,.article-page,main>article) blockquote{margin:1.6em 0;padding:.2em 0 .2em 1.1em;border-left:3px solid var(--n-accent);font-style:normal;color:var(--n-ink);background:none}
+/* figures and visuals */
+:root[data-site] :is(.article-body,.article-page,main>article) figure{margin:2em 0}
+:root[data-site] :is(.article-body,.article-page,main>article) figure img{display:block;width:100%;height:auto;background:var(--n-sunk)}
+:root[data-site] figcaption{font:400 .9rem/1.55 var(--n-sans)!important;color:var(--n-ink-2)!important;margin-top:.6em}
+:root[data-site] figcaption:lang(bn){line-height:1.75!important}
+/* tables: scroll inside their own box on phones */
+:root[data-site] :is(.article-body,.article-page,main>article) table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;font:400 .95rem/1.55 var(--n-sans);margin:1.6em 0;border-top:2px solid var(--n-ink);-webkit-overflow-scrolling:touch}
+:root[data-site] :is(.article-body,.article-page,main>article) :is(th,td){padding:.6em .8em;border-bottom:1px solid var(--n-rule);text-align:left;vertical-align:top;background:transparent!important;color:var(--n-ink)!important}
+:root[data-site] :is(.article-body,.article-page,main>article) th{font-weight:700;border-bottom-color:var(--n-rule-strong)}
+:root[data-site] :is(.article-body,.article-page,main>article) :is(td,th):lang(bn){line-height:1.75}
+/* references */
+:root[data-site] :is(.sources,.references,#references,.refs,.standards-note){font-family:var(--n-sans);font-size:.95rem;color:var(--n-ink-2)}
+:root[data-site] :is(.sources,.references,#references,.refs) :is(li,p){font-size:.95rem!important;line-height:1.6!important}
+:root[data-site] :is(.sources,.references,#references,.refs) a{overflow-wrap:anywhere}
+:root[data-site] :is(.sources,.references,#references,.refs){border-top:1px solid var(--n-rule);margin-top:3em;padding-top:1em}
+:root[data-site] sup a{text-decoration:none;font-family:var(--n-sans);font-weight:600}
+:root[data-site] hr{border:0;border-top:1px solid var(--n-rule);margin:2.5em 0}
+:root[data-site] :is(code,kbd,pre){font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em}
+:root[data-site] pre{background:var(--n-sunk);padding:1em;overflow-x:auto}
+
+/* reading tools and share bar: quiet, consistent */
+:root[data-site] :is(.pub-app-toolbar,.pub-article-tools,.share-bar,.publication-share){font-family:var(--n-sans)}
+:root[data-site] :is(.pub-app-button,.share-button,.publication-share button,.publication-share a){background:transparent!important;color:var(--n-ink)!important;border:1px solid var(--n-rule-strong)!important;border-radius:4px!important;font:600 .85rem/1.3 var(--n-sans)!important;box-shadow:none!important}
+:root[data-site] :is(.pub-app-button,.share-button,.publication-share button,.publication-share a):hover{background:var(--n-tint)!important}
+
+/* ---------- 5. Footer ---------- */
+:root[data-site] body>footer,:root[data-site] .wrap>footer,:root[data-site] .eb-footer{background:var(--n-sunk)!important;color:var(--n-ink-2)!important;border-top:1px solid var(--n-rule);font:400 .92rem/1.6 var(--n-sans)}
+:root[data-site] body>footer a,:root[data-site] .wrap>footer a,:root[data-site] .eb-footer a{color:var(--n-ink)!important}
+:root[data-site] body>footer{padding:28px max(var(--n-gutter),calc((100vw - var(--n-page))/2))!important;margin-top:48px}
+
+/* ---------- 6. Dark mode: neutralise light backgrounds from older page styles ---------- */
+@media (prefers-color-scheme:dark){
+ :root[data-site]:not([data-theme="light"]) :is(main,article,section,aside,header,footer,.card,.eb-card,.story-card,.desk,.lead,.panel,.note,.callout,.wrap,.shell,.paper,.box):not(figure *):not(.editorial-visual):not(.data-figure){background-color:transparent;color:var(--n-ink);border-color:var(--n-rule)}
+ :root[data-site]:not([data-theme="light"]) :is(h1,h2,h3,h4,h5,strong,b,dt){color:var(--n-ink)!important}
+ :root[data-site]:not([data-theme="light"]) :is(p,li,dd,td,th,span,small,label,em):not(svg *):not(.tag):not(.kicker):not(.rubric):not(.story-label):not(.eyebrow){color:inherit}
+ :root[data-site]:not([data-theme="light"]) main{color:var(--n-ink)!important}
+ :root[data-site]:not([data-theme="light"]) a:not(:hover){color:var(--n-link)}
+ :root[data-site]:not([data-theme="light"]) :is(.editorial-visual,.data-figure,figure svg,.chart,.wage-chart){background:#f7f5ef;color:#1d2622;border-radius:4px}
+ :root[data-site]:not([data-theme="light"]) :is(.editorial-visual,.data-figure) :is(p,li,figcaption,span,strong,h3,h4){color:#1d2622!important}
+ :root[data-site]:not([data-theme="light"]) :is(input,select,textarea){background:var(--n-surface);color:var(--n-ink);border-color:var(--n-rule-strong)}
+}
+
+/* ---------- 7. Motion and print ---------- */
+@media (prefers-reduced-motion:reduce){:root[data-site] *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{
+ :root[data-site] body{border:0;background:#fff!important;color:#000!important;font-size:11pt}
+ :root[data-site] :is(nav,.pub-app-toolbar,.publication-share,.share-bar,#edition-switch,.site-tools,body>footer){display:none!important}
+ :root[data-site] a{color:#000;text-decoration:underline}
+}
+
+/* ---------- 8. Front pages ---------- */
+/* Shared: no gradient hero boxes; open layout on paper, rules instead of boxes. */
+:root[data-site] :is(.eb-hero,.community-mission,.lead,.story-card,.eb-card,.desk,.heritage-lead){background:transparent!important;box-shadow:none!important;border-radius:0!important}
+:root[data-site] :is(.eb-hero,.community-mission){border:0!important;border-bottom:1px solid var(--n-rule)!important;padding:clamp(28px,5vw,64px) 0 clamp(28px,4vw,48px)!important;margin:0!important}
+:root[data-site] :is(.eb-hero h1,.community-mission h2){font:700 var(--n-step-4)/1.25 var(--n-display)!important;letter-spacing:0!important;color:var(--n-ink)!important;max-width:20ch;margin:.2em 0 .45em!important}
+:root[data-site] :is(.eb-hero,.community-mission) p{font-size:var(--n-step-1)!important;line-height:1.85!important;color:var(--n-ink-2)!important;max-width:44rem}
+:root[data-site] .eb-hero .eb-small{font-size:1rem!important}
+/* calls to action: text links with an arrow, not filled buttons */
+:root[data-site] :is(.eb-hero .eb-link,.eb-block .eb-link,.lead .read,.lead a.button,.story-card .read){display:inline!important;background:none!important;border:0!important;padding:0!important;color:var(--n-link)!important;font:700 1rem/1.6 var(--n-sans)!important;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em;box-shadow:none!important}
+/* section heads: Guardian/Reuters style label with a full rule */
+:root[data-site] :is(.eb-block>h2,.section-title,.rail-head h2,#topics>h2,#about>h2,#feedback>h2,.heritage>section>h2){
+ font:700 var(--n-step-3)/1.35 var(--n-display)!important;color:var(--n-ink)!important;border:0!important;border-top:2px solid var(--n-ink)!important;padding:.5em 0 0!important;margin:0 0 .7em!important;letter-spacing:0!important}
+:root[data-site] .eb-block{padding:clamp(28px,4vw,48px) 0!important;border-bottom:0!important}
+:root[data-site] .eb-block>.eb-intro,:root[data-site] .eb-block>p{font-size:var(--n-step-1)!important;line-height:1.85!important;color:var(--n-ink-2)!important;max-width:44rem}
+:root[data-site] .eb-block>h3{font:700 var(--n-step-2)/1.45 var(--n-display)!important;color:var(--n-ink)!important;margin:1.6em 0 .4em!important}
+:root[data-site] .eb-block>:is(.eb-intro,p,h2,h3){margin-inline:0!important}
+:root[data-site] .eb-block{max-width:none!important;margin:0!important}
+/* card grids become ruled columns */
+:root[data-site] :is(.eb-grid,.story-grid,.departments){gap:0 clamp(20px,3vw,36px)!important}
+:root[data-site] :is(.eb-card,.story-card,.desk){border:0!important;border-top:1px solid var(--n-rule-strong)!important;padding:1em 0 1.4em!important}
+:root[data-site] :is(.eb-card,.story-card,.desk) h3{font:700 var(--n-step-1)/1.5 var(--n-display)!important;color:var(--n-ink)!important;margin:0 0 .4em!important}
+:root[data-site] :is(.eb-card,.story-card,.desk) h3 a{color:var(--n-ink)!important;text-decoration:none}
+:root[data-site] :is(.eb-card,.story-card,.desk) h3 a:hover{color:var(--n-accent)!important;text-decoration:underline}
+:root[data-site] :is(.eb-card,.story-card,.desk) p{color:var(--n-ink-2)!important;font-size:1rem!important;line-height:1.75!important}
+:root[data-site] .eb-card .eb-link{display:inline!important;background:none!important;border:0!important;padding:0!important;color:var(--n-link)!important;font:600 .95rem/1.6 var(--n-sans)!important}
+/* headline lists */
+:root[data-site] .eb-list li{border-bottom:1px solid var(--n-rule)!important;padding:.85em 0!important;color:var(--n-ink-2);font-size:.95rem}
+:root[data-site] .eb-list li>a:first-child{font:600 1.06rem/1.55 var(--n-display);color:var(--n-ink)!important;text-decoration:none}
+:root[data-site] .eb-list li>a:first-child:hover{color:var(--n-accent)!important;text-decoration:underline}
+:root[data-site] .eb-list li>a[lang="en"]{font-family:var(--n-sans);font-size:.9rem;color:var(--n-link)!important}
+
+/* ---- East Bengal Renaissance masthead ---- */
+:root[data-site="ebr"] .eb-mast{padding:clamp(18px,3vw,30px) 0 14px!important;border-bottom:1px solid var(--n-rule)!important;align-items:flex-end!important}
+:root[data-site="ebr"] .eb-brand{font:700 clamp(1.9rem,1.2rem + 3vw,3.2rem)/1.15 var(--n-serif)!important;color:var(--n-brand)!important;letter-spacing:0!important}
+:root[data-site="ebr"] .eb-brand span{font:600 .78rem/1.4 var(--n-sans)!important;letter-spacing:.16em!important;color:var(--n-ink-2)!important;margin-top:.5em!important}
+:root[data-site] .eb-language a{border:1px solid var(--n-rule-strong)!important;background:transparent!important;color:var(--n-ink)!important;border-radius:4px!important;padding:.35em .9em!important;font:600 .9rem/1.4 var(--n-sans)!important}
+:root[data-site] .eb-nav{border:0!important;border-bottom:1px solid var(--n-rule)!important;padding:10px 0!important;gap:4px 22px!important}
+:root[data-site] .eb-nav a{color:var(--n-ink)!important;font:600 .93rem/1.8 var(--n-sans)!important;text-decoration:none!important}
+:root[data-site] .eb-nav a:hover{color:var(--n-accent)!important;text-decoration:underline!important}
+:root[data-site] .eb-site{max-width:var(--n-page)!important;padding:0 var(--n-gutter) 48px!important}
+:root[data-site] .eb-footer{padding:24px var(--n-gutter)!important;margin:32px calc(-1*var(--n-gutter)) 0!important;gap:8px 20px!important}
+
+/* ---- Bijnan Parishad masthead ---- */
+:root[data-site] .wrap{width:auto!important;max-width:var(--n-page)!important;padding:0 var(--n-gutter)!important;margin:0 auto!important}
+:root[data-site] .wrap>header{border:0!important;background:transparent!important}
+:root[data-site] .strip{border-bottom:1px solid var(--n-rule)!important;color:var(--n-ink-2)!important;font:500 .82rem/1.5 var(--n-sans)!important;padding:8px 0!important}
+:root[data-site] .strip *{color:var(--n-ink-2)!important}
+:root[data-site] .mast{display:flex!important;flex-wrap:wrap;align-items:center!important;gap:6px 14px!important;padding:clamp(14px,2.5vw,26px) 0 10px!important}
+:root[data-site] .mast h1{font:700 clamp(1.7rem,1.1rem + 2.6vw,2.9rem)/1.25 var(--n-sans)!important;letter-spacing:0!important;margin:0!important}
+:root[data-site] .mast h1 a{color:var(--n-brand)!important;text-decoration:none}
+:root[data-site] .mast .latin{flex-basis:100%;font:600 .78rem/1.4 var(--n-sans)!important;letter-spacing:.16em;text-transform:uppercase;color:var(--n-ink-2)!important;margin:0!important;padding:0!important}
+:root[data-site] .mast .mark{width:44px;height:44px;flex:0 0 44px}
+:root[data-site] .wrap>header>nav{border:0!important;border-top:2px solid var(--n-brand)!important;border-bottom:1px solid var(--n-rule)!important;padding:8px 0!important;gap:4px 22px!important;background:transparent!important}
+:root[data-site] .wrap>header>nav a{color:var(--n-ink)!important;font:600 .95rem/1.8 var(--n-sans)!important}
+/* lead stories */
+:root[data-site="bp"] .lead{border:0!important;border-bottom:1px solid var(--n-rule)!important;padding:clamp(24px,4vw,40px) 0!important;margin:0!important;gap:clamp(20px,4vw,48px)!important}
+:root[data-site="bp"] .lead h2{font:700 clamp(1.7rem,1.3rem + 1.8vw,2.6rem)/1.4 var(--n-sans)!important;letter-spacing:0!important;color:var(--n-ink)!important}
+:root[data-site="bp"] .lead h2 a{color:inherit!important;text-decoration:none}
+:root[data-site="bp"] .lead p{color:var(--n-ink-2)!important;opacity:1!important;font-size:var(--n-step-1)!important;line-height:1.8!important}
+:root[data-site="bp"] .lead figure{background:transparent!important}
+:root[data-site="bp"] .lead :is(a.read,a.button,.read-link,.cta){background:none!important}
+:root[data-site="bp"] main :is(p,li){opacity:1!important}
+:root[data-site] .paper>.rubric,:root[data-site] main.article-body>.tag,:root[data-site] .article-page>.eyebrow{background:none!important;padding:0!important;border-radius:0!important}
+:root[data-site] .paper :is(h2,h3)::before{display:none!important}
+:root[data-site] .paper{padding-inline:var(--n-gutter)!important;box-sizing:content-box}
+
+@media (max-width:760px){
+ :root[data-site] .eb-mast{flex-wrap:wrap}
+ :root[data-site] :is(.eb-grid,.story-grid,.departments){grid-template-columns:1fr!important}
+ :root[data-site="bp"] .lead{grid-template-columns:1fr!important}
+ :root[data-site] .strip span:last-child{display:none}
+}
+/* dark mode for front-page pieces */
+@media (prefers-color-scheme:dark){
+ :root[data-site]:not([data-theme="light"]) :is(.eb-hero,.community-mission,.lead,.story-card,.eb-card,.desk,.notes,#about,#feedback,.story-rail,.departments,.rail-head){background:transparent!important;color:var(--n-ink)!important}
+ :root[data-site]:not([data-theme="light"]) :is(main,header,footer) :is(p,li,figcaption) a:not(:hover),
+ :root[data-site]:not([data-theme="light"]) body>header.article-header a,
+ :root[data-site]:not([data-theme="light"]) .eb-list a{color:var(--n-link)!important}
+ :root[data-site]:not([data-theme="light"]) .pub-app-button{color:var(--n-ink)!important}
+}
+
+:root[data-site] .eb-hero .eb-eyebrow{font:700 .9rem/1.5 var(--n-sans)!important;color:var(--n-accent)!important;letter-spacing:0!important;text-transform:none!important;margin:0 0 .4em!important}
+:root[data-site] :is(details>summary){color:var(--n-link)!important;font-family:var(--n-sans)}
+@media (max-width:760px){:root[data-site] .eb-mast{flex-direction:column;align-items:flex-start!important;gap:10px!important}}
+
+@media (max-width:760px){:root[data-site] :is(.eb-nav,body>.wrap>header>nav,body>header>nav,.heritage-head nav,body>header nav){justify-content:flex-start!important}}
+:root[data-site] :is(.article-body,.article-page,main>article) caption{text-align:left;caption-side:top;font:600 .85rem/1.5 var(--n-sans);color:var(--n-ink-2);padding:.5em 0}
+@media (prefers-color-scheme:dark){
+ :root[data-site]:not([data-theme="light"]) :is(.editorial-visual,.data-figure,.wc-fig) :is(a,summary,button:not([aria-pressed="true"]):not(.is-active)){color:#1d5646!important}
+ :root[data-site]:not([data-theme="light"]) .wc-fig{background:#f7f5ef;color:#1d2622}
+}
