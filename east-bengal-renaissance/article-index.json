@@ -1,5 +1,17 @@
 [
   {
+    "title": "বাংলাদেশ মানবাধিকার ডেটা ট্র্যাকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/human-rights-tracker.html",
+    "description": "গণপিটুনিতে মৃত্যু ও রাষ্ট্রীয় বাহিনীর বিরুদ্ধে বিচারবহির্ভূত হত্যার অভিযোগের পৃথক বছরভিত্তিক তথ্য, গ্রাফ ও উৎস।",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Bangladesh Human Rights Data Tracker",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/human-rights-tracker-en.html",
+    "description": "One dashboard for documented mob lynching deaths and allegations of extrajudicial killings involving state security forces, with separate series and sources.",
+    "date": "2026-12-21"
+  },
+  {
     "title": "বাংলাদেশ গণতান্ত্রিক রাষ্ট্র পুনর্গঠন: ডেটা ট্র্যাকার",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/democratic-state-reconstruction-tracker.html",
     "description": "ছয়টি পৃথক ক্ষেত্রের উৎস-সংবলিত তথ্য ও অনুসন্ধানযোগ্য নথি।",
