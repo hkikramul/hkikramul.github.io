@@ -119,7 +119,7 @@ def process(path):
     pub_key = rel.split("/", 1)[0]
     pub = PUBS[pub_key]
     s = orig = path.read_text(encoding="utf-8")
-    if not is_article(s, path.name):
+    if not is_article(s, path.name) or 'data-build="ebr"' in s:  # built pages already have all of this
         return None
     lang = (re.search(r'<html[^>]*\blang="([a-z]{2})', s) or [None, "bn"])[1]
     if lang != ("en" if path.stem.endswith("-en") else "bn"):

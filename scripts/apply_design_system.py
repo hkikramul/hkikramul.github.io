@@ -22,7 +22,8 @@ def is_forwarding(html: str) -> bool:
 
 def apply(path: pathlib.Path, site: str) -> bool:
     html = path.read_text(encoding="utf-8")
-    if is_forwarding(html) or "</head>" not in html:
+    # Pages built by tools/build-ebr.py carry their own complete stylesheet.
+    if is_forwarding(html) or "</head>" not in html or 'data-build="ebr"' in html:
         return False
     original = html
     link = f'<link rel="stylesheet" href="/assets/design/network.css?v={VERSION}">'

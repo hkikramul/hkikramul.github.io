@@ -1,50 +1,8 @@
 [
   {
-    "title": "দর্শন ও মননচর্চা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/mindful-living.html",
-    "description": "পরিবার, সুস্থতা, অর্থপূর্ণ কাজ ও মানবিক সমাজের মধ্যে ভারসাম্য নিয়ে দর্শন ও সচেতন জীবনচর্চা।",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Philosophy & Mindful Living",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/mindful-living-en.html",
-    "description": "Philosophy and reflective living for a balance between family, wellbeing, meaningful work and a humane society.",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "বাংলাদেশ মানবাধিকার ডেটা ট্র্যাকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/human-rights-tracker.html",
-    "description": "গণপিটুনিতে মৃত্যু ও রাষ্ট্রীয় বাহিনীর বিরুদ্ধে বিচারবহির্ভূত হত্যার অভিযোগের পৃথক বছরভিত্তিক তথ্য, গ্রাফ ও উৎস।",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Bangladesh Human Rights Data Tracker",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/human-rights-tracker-en.html",
-    "description": "One dashboard for documented mob lynching deaths and allegations of extrajudicial killings involving state security forces, with separate series and sources.",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "বাংলাদেশ গণতান্ত্রিক রাষ্ট্র পুনর্গঠন: ডেটা ট্র্যাকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/democratic-state-reconstruction-tracker.html",
-    "description": "ছয়টি পৃথক ক্ষেত্রের উৎস-সংবলিত তথ্য ও অনুসন্ধানযোগ্য নথি।",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "Bangladesh Democratic State Reconstruction: Data Tracker",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/democratic-state-reconstruction-tracker-en.html",
-    "description": "Source-linked indicators and a searchable record register in six institutional domains.",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "বাংলাদেশ গণতান্ত্রিক রাষ্ট্র পুনর্গঠন পর্যবেক্ষণকেন্দ্র",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/democratic-state-reconstruction-observatory.html",
-    "description": "সামরিক বাহিনী, ব্যবসায়িক অলিগার্কি, আমলাতন্ত্র, সংবিধান, গণতান্ত্রিক প্রতিষ্ঠান ও স্থানীয় সরকার নিয়ে ছয়টি স্বতন্ত্র গবেষণাধারার প্রস্তাবিত কর্মসূচি।",
-    "date": "2026-12-20"
-  },
-  {
-    "title": "Bangladesh Democratic State Reconstruction Observatory",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/democratic-state-reconstruction-observatory-en.html",
-    "description": "A proposed six-track research programme on civil–military relations, business oligarchy, bureaucracy, constitutional reform, democratic institutions and local government.",
+    "title": "An Intellectual Accountable to History: A Tribute to Badruddin Umar on His 95th Birth Anniversary",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/badruddin-umar-tribute-en.html",
+    "description": "A critical tribute to Badruddin Umar’s research on the Language Movement, communalism, culture, class relations and the legacy of a politically engaged public intellectual.",
     "date": "2026-12-20"
   },
   {
@@ -54,16 +12,28 @@
     "date": "2026-12-20"
   },
   {
-    "title": "An Intellectual Accountable to History: A Tribute to Badruddin Umar on His 95th Birth Anniversary",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/badruddin-umar-tribute-en.html",
-    "description": "A critical tribute to Badruddin Umar’s research on the Language Movement, communalism, culture, class relations and the legacy of a politically engaged public intellectual.",
+    "title": "Bangladesh Democratic State Reconstruction — Research Track",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/democratic-state-reconstruction-observatory-en.html",
+    "description": "Linz–Stepan’s theory, Dahl’s democratic institutions, International IDEA’s measurement framework, and eight proposed reform pillars for Bangladesh.",
     "date": "2026-12-20"
   },
   {
-    "title": "জনযুদ্ধের স্বীকৃতি কার জন্য? মুক্তিযুদ্ধের রাষ্ট্রীয় সম্মাননার গণতান্ত্রিক ও অন্তর্ভুক্তিমূলক পুনর্গঠন",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-inclusive-national-honours.html",
-    "description": "১৯৭৩ সালের বীরত্বসূচক খেতাবের বণ্টন, বেসামরিক শ্রম, নারী ও আদিবাসী জনগোষ্ঠীর অবদান এবং একটি বহুমাত্রিক জাতীয় সম্মাননা কাঠামোর প্রস্তাব।",
-    "date": "2026-12-19"
+    "title": "বাংলাদেশ গণতান্ত্রিক রাষ্ট্র পুনর্গঠন — গবেষণাধারা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/democratic-state-reconstruction-observatory.html",
+    "description": "লিন্‌জ–স্টেপানের তত্ত্ব, ডালের গণতান্ত্রিক প্রতিষ্ঠান, International IDEA-এর পরিমাপ এবং বাংলাদেশের জন্য আটটি প্রস্তাবিত সংস্কার স্তম্ভ।",
+    "date": "2026-12-20"
+  },
+  {
+    "title": "Bangladesh Democratic State Reconstruction: Data Tracker",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/democratic-state-reconstruction-tracker-en.html",
+    "description": "Source-linked indicators and a searchable record register across six distinct institutional domains.",
+    "date": "2026-12-20"
+  },
+  {
+    "title": "বাংলাদেশ গণতান্ত্রিক রাষ্ট্র পুনর্গঠন: ডেটা ট্র্যাকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/democratic-state-reconstruction-tracker.html",
+    "description": "ছয়টি পৃথক প্রাতিষ্ঠানিক ক্ষেত্রের উৎস-সংবলিত তথ্য ও অনুসন্ধানযোগ্য নথি।",
+    "date": "2026-12-20"
   },
   {
     "title": "Whose War, Whose Recognition? Reimagining Bangladesh’s Liberation War Honours through Diversity, Equity and Inclusion",
@@ -72,9 +42,21 @@
     "date": "2026-12-19"
   },
   {
-    "title": "বদ্বীপভিত্তিক পরিবেশবাদী গণতান্ত্রিক সমাজতন্ত্র",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/delta-ecological-democratic-socialism.html",
-    "description": "ভূমি, নদী, শ্রম, পরিবেশগত ন্যায়বিচার ও অর্থনৈতিক গণতন্ত্রের সম্পর্ক নিয়ে বাংলার বদ্বীপভিত্তিক একটি প্রস্তাবিত আন্তঃবিষয়ক গবেষণা কর্মসূচি।",
+    "title": "জনযুদ্ধের স্বীকৃতি কার জন্য? মুক্তিযুদ্ধের রাষ্ট্রীয় সম্মাননার গণতান্ত্রিক ও অন্তর্ভুক্তিমূলক পুনর্গঠন",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-inclusive-national-honours.html",
+    "description": "১৯৭৩ সালের বীরত্বসূচক খেতাবের বণ্টন, বেসামরিক শ্রম, নারী ও আদিবাসী জনগোষ্ঠীর অবদান এবং একটি বহুমাত্রিক জাতীয় সম্মাননা কাঠামোর প্রস্তাব।",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Artificial Intelligence and the Alienation of Intellectual Labor: Liberation of Thought or Liberation from Thinking?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-alienation-intellectual-labor-en.html",
+    "description": "A critical essay on writing, alienated labour, information theory and whether AI expands human creative agency or erodes control over intellectual work.",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "কৃত্রিম বুদ্ধিমত্তা ও বুদ্ধিবৃত্তিক শ্রমের বিচ্ছিন্নতা: চিন্তার মুক্তি, নাকি চিন্তা থেকে মুক্তি?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-alienation-intellectual-labor.html",
+    "description": "লেখালেখি, শ্রমের বিচ্ছিন্নতা ও তথ্যতত্ত্বের আলোকে কৃত্রিম বুদ্ধিমত্তা মানুষের সৃজনশীলতা বাড়ায়, নাকি বুদ্ধিবৃত্তিক শ্রমের ওপর মানুষের নিয়ন্ত্রণ কমায়—একটি সমালোচনামূলক বিশ্লেষণ।",
     "date": "2026-12-19"
   },
   {
@@ -84,21 +66,9 @@
     "date": "2026-12-19"
   },
   {
-    "title": "বাংলাদেশের বামপন্থী রাজনীতির পুনর্গঠন: মতবাদগত জড়তা থেকে তৃণমূলভিত্তিক গণতান্ত্রিক রূপান্তর",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/reimagining-bangladeshi-left.html",
-    "description": "ঐতিহাসিক বিভাজন, শ্রমবাজারের বাস্তবতা ও বদ্বীপের বাস্তুতন্ত্রের আলোকে বাংলাদেশের বামপন্থী রাজনীতির পুনর্গঠনের একটি প্রমাণভিত্তিক প্রস্তাব।",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "Reimagining the Bangladeshi Left: From Ideological Stagnation to Grassroots Democratic Transformation",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/reimagining-bangladeshi-left-en.html",
-    "description": "An evidence-led proposal to renew Bangladesh’s left through its history, changing labour market, delta ecology and democratic institutions.",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "বুদ্ধিজীবী নিধনের রাজনৈতিক অর্থনীতি: পাকিস্তানি রাষ্ট্র, স্থানীয় সহযোগী ও পূর্ব বাংলার বুদ্ধিবৃত্তিক প্রতিরোধ (১৯৪৭–১৯৭১)",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/intellectual-annihilation-political-economy.html",
-    "description": "বুদ্ধিজীবী নিধনের ইতিহাসকে পূর্ব বাংলার ভাষা, সংস্কৃতি, অর্থনৈতিক বৈষম্য নিয়ে গবেষণা এবং রাজনৈতিক প্রতিরোধের ধারাবাহিকতায় পড়া; স্থানীয় সহযোগিতা ও গ্রামীণ বুদ্ধিবৃত্তিক শ্রমের অনালোচিত ইতিহাস।",
+    "title": "বদ্বীপভিত্তিক পরিবেশবাদী গণতান্ত্রিক সমাজতন্ত্র",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/delta-ecological-democratic-socialism.html",
+    "description": "ভূমি, নদী, শ্রম, পরিবেশগত ন্যায়বিচার ও অর্থনৈতিক গণতন্ত্রের সম্পর্ক নিয়ে বাংলার বদ্বীপভিত্তিক একটি প্রস্তাবিত আন্তঃবিষয়ক গবেষণা কর্মসূচি।",
     "date": "2026-12-19"
   },
   {
@@ -108,15 +78,39 @@
     "date": "2026-12-19"
   },
   {
-    "title": "ইতিহাস কার হাতে? প্রত্নতত্ত্ব, মৌখিক সাক্ষ্য ও মুক্তিযুদ্ধের জ্ঞানতাত্ত্বিক সংকট",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/who-owns-history.html",
-    "description": "ইতিহাস কেবল অতীতের ঘটনাবলির বিবরণ নয়; অতীত সম্পর্কে আমরা কীভাবে জ্ঞান অর্জন করি, কাদের অভিজ্ঞতাকে প্রমাণ হিসেবে স্বীকৃতি দিই এবং কারা ইতিহাস নির্মাণের ক্ষমতা রাখে—এসব প্রশ্নও ইতিহাসচর্চার অবিচ্ছেদ্য অংশ।",
+    "title": "বুদ্ধিজীবী নিধনের রাজনৈতিক অর্থনীতি: পাকিস্তানি রাষ্ট্র, স্থানীয় সহযোগী ও পূর্ব বাংলার বুদ্ধিবৃত্তিক প্রতিরোধ (১৯৪৭–১৯৭১)",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/intellectual-annihilation-political-economy.html",
+    "description": "বুদ্ধিজীবী নিধনের ইতিহাসকে পূর্ব বাংলার ভাষা, সংস্কৃতি, অর্থনৈতিক বৈষম্য নিয়ে গবেষণা এবং রাজনৈতিক প্রতিরোধের ধারাবাহিকতায় পড়া; স্থানীয় সহযোগিতা ও গ্রামীণ বুদ্ধিবৃত্তিক শ্রমের অনালোচিত ইতিহাস।",
     "date": "2026-12-19"
   },
   {
-    "title": "Who Owns History? Archaeology, Oral Testimony and the Epistemological Challenges of Bangladesh’s Liberation War",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/who-owns-history-en.html",
-    "description": "Historical knowledge depends not only on the evidence that survives but also on whose experiences are recorded, preserved, investigated and recognized.",
+    "title": "East Bengal Integrated Research Observatory",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/observatories-en.html",
+    "description": "A single research observatory with clusters on the state and law, human rights and historical justice, and land, labour and the Bengal delta.",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "পূর্ববঙ্গ সমন্বিত গবেষণা পর্যবেক্ষণকেন্দ্র",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/observatories.html",
+    "description": "একটি কেন্দ্রীয় পর্যবেক্ষণকেন্দ্রে রাষ্ট্র ও আইন, মানবাধিকার ও ঐতিহাসিক ন্যায়বিচার এবং ভূমি, শ্রম ও বদ্বীপের গবেষণা ক্লাস্টার।",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Reimagining the Bangladeshi Left: From Ideological Stagnation to Grassroots Democratic Transformation",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/reimagining-bangladeshi-left-en.html",
+    "description": "An evidence-led proposal to renew Bangladesh’s left through its history, changing labour market, delta ecology and democratic institutions.",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "বাংলাদেশের বামপন্থী রাজনীতির পুনর্গঠন: মতবাদগত জড়তা থেকে তৃণমূলভিত্তিক গণতান্ত্রিক রূপান্তর",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/reimagining-bangladeshi-left.html",
+    "description": "ঐতিহাসিক বিভাজন, শ্রমবাজারের বাস্তবতা ও বদ্বীপের বাস্তুতন্ত্রের আলোকে বাংলাদেশের বামপন্থী রাজনীতির পুনর্গঠনের একটি প্রমাণভিত্তিক প্রস্তাব।",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "The Vanishing Aquatic Life of Bengal: Agriculture, Capital and the Ecological Crisis of the Delta",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/vanishing-aquatic-life-of-bengal-en.html",
+    "description": "Rice production has risen, and so has fish production. Yet native fish are disappearing from our rivers, canals, beels and haors. Conventional measures of development obscure a deep ecological crisis in the Bengal delta.",
     "date": "2026-12-19"
   },
   {
@@ -126,9 +120,15 @@
     "date": "2026-12-19"
   },
   {
-    "title": "The Vanishing Aquatic Life of Bengal: Agriculture, Capital and the Ecological Crisis of the Delta",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/vanishing-aquatic-life-of-bengal-en.html",
-    "description": "Rice production has risen, and so has fish production. Yet native fish are disappearing from our rivers, canals, beels and haors. Conventional measures of development obscure a deep ecological crisis in the Bengal delta.",
+    "title": "Who Owns History? Archaeology, Oral Testimony and the Epistemological Challenges of Bangladesh’s Liberation War",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/who-owns-history-en.html",
+    "description": "Historical knowledge depends not only on the evidence that survives but also on whose experiences are recorded, preserved, investigated and recognized.",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "ইতিহাস কার হাতে? প্রত্নতত্ত্ব, মৌখিক সাক্ষ্য ও মুক্তিযুদ্ধের জ্ঞানতাত্ত্বিক সংকট",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/who-owns-history.html",
+    "description": "ইতিহাস কেবল অতীতের ঘটনাবলির বিবরণ নয়; অতীত সম্পর্কে আমরা কীভাবে জ্ঞান অর্জন করি, কাদের অভিজ্ঞতাকে প্রমাণ হিসেবে স্বীকৃতি দিই এবং কারা ইতিহাস নির্মাণের ক্ষমতা রাখে—এসব প্রশ্নও ইতিহাসচর্চার অবিচ্ছেদ্য অংশ।",
     "date": "2026-12-19"
   },
   {
@@ -236,27 +236,27 @@
     "original_url": "https://thecommonswire.com/reporting/dhaka-airport-diamond-seizure-dual-identity-en.html"
   },
   {
-    "title": "কৃষি সম্প্রসারণ তত্ত্বের পুনর্মূল্যায়ন: পূর্ববঙ্গে ইসলামের বিস্তারের একটি পরিমাণগত ও গুণগত ঐতিহাসিক অনুসন্ধান",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/beyond-the-agrarian-frontier.html",
-    "description": "রিচার্ড এম. ইটনের পূর্ববঙ্গে ইসলাম বিস্তারের ব্যাখ্যাকে পুনর্নির্মাণ ও পরীক্ষা করার প্রস্তাবিত গবেষণা: ঐতিহাসিক জিআইএস, পরিমাণগত বিশ্লেষণ, আর্কাইভাল অনুসন্ধান ও গুণগত প্রক্রিয়া বিশ্লেষণ।",
-    "date": "2026-12-18"
-  },
-  {
     "title": "Beyond the Agrarian Frontier: A Mixed-Methods Reassessment of the Islamization of Eastern Bengal",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/beyond-the-agrarian-frontier-en.html",
     "description": "A proposed historical research programme extending Richard M. Eaton’s explanation through historical GIS, quantitative analysis, archival inquiry and qualitative process tracing.",
     "date": "2026-12-18"
   },
   {
-    "title": "সমাজতন্ত্রের ইতিহাস: মিথ, বাস্তবতা ও শ্রমজীবী মানুষের অভিজ্ঞতা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/socialism-beyond-the-myths.html",
-    "description": "সমাজতন্ত্র, কমিউনিজম, সোভিয়েত ইউনিয়ন, মাও আমলের চীন, কিউবা ও তুলনামূলক রাজনৈতিক অর্থনীতি নিয়ে শ্রমজীবী মানুষের অভিজ্ঞতা ও ঐতিহাসিক প্রমাণভিত্তিক প্রস্তাবিত গবেষণা-ধারা।",
+    "title": "কৃষি সম্প্রসারণ তত্ত্বের পুনর্মূল্যায়ন: পূর্ববঙ্গে ইসলামের বিস্তারের একটি পরিমাণগত ও গুণগত ঐতিহাসিক অনুসন্ধান",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/beyond-the-agrarian-frontier.html",
+    "description": "রিচার্ড এম. ইটনের পূর্ববঙ্গে ইসলাম বিস্তারের ব্যাখ্যাকে পুনর্নির্মাণ ও পরীক্ষা করার প্রস্তাবিত গবেষণা: ঐতিহাসিক জিআইএস, পরিমাণগত বিশ্লেষণ, আর্কাইভাল অনুসন্ধান ও গুণগত প্রক্রিয়া বিশ্লেষণ।",
     "date": "2026-12-18"
   },
   {
     "title": "Socialism Beyond the Myths: A People's History of Labor, Power, and Revolution",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/socialism-beyond-the-myths-en.html",
     "description": "A proposed research series on socialism, communism, the Soviet Union, Mao-era China, Cuba and comparative political economy, centred on working people's lives and historical evidence.",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "সমাজতন্ত্রের ইতিহাস: মিথ, বাস্তবতা ও শ্রমজীবী মানুষের অভিজ্ঞতা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/socialism-beyond-the-myths.html",
+    "description": "সমাজতন্ত্র, কমিউনিজম, সোভিয়েত ইউনিয়ন, মাও আমলের চীন, কিউবা ও তুলনামূলক রাজনৈতিক অর্থনীতি নিয়ে শ্রমজীবী মানুষের অভিজ্ঞতা ও ঐতিহাসিক প্রমাণভিত্তিক প্রস্তাবিত গবেষণা-ধারা।",
     "date": "2026-12-18"
   },
   {
@@ -274,66 +274,6 @@
     "date": "2026-12-18",
     "collection": "science",
     "original_url": "https://hkikramul.github.io/bijnan-parishad/grade-3-science-textbook-review.html"
-  },
-  {
-    "title": "বাংলাদেশে রাষ্ট্রীয় বাহিনীর বিরুদ্ধে বিচারবহির্ভূত হত্যার অভিযোগ: ডেটা ট্র্যাকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/extrajudicial-killings-tracker.html",
-    "description": "২০০১ থেকে বিচারবহির্ভূত হত্যার নথিভুক্ত অভিযোগ ও সাম্প্রতিক রাষ্ট্রীয় বাহিনী-সংশ্লিষ্ট মৃত্যু: পৃথক উৎসের ইন্টার‌্যাক্টিভ গ্রাফ।",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Alleged extrajudicial killings by state security forces in Bangladesh: Data tracker",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/extrajudicial-killings-tracker-en.html",
-    "description": "Annual documented allegations of extrajudicial killings since 2001 and a separate series of recent deaths involving law enforcement.",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "বাংলাদেশে গণপিটুনিতে মৃত্যু: ডেটা ট্র্যাকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/mob-lynching-tracker.html",
-    "description": "২০০৯ সাল থেকে বাংলাদেশে গণপিটুনিতে নথিভুক্ত মৃত্যুর বছরভিত্তিক তথ্য, ইন্টার‌্যাক্টিভ গ্রাফ ও উৎস।",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Mob lynching deaths in Bangladesh: Data tracker",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/mob-lynching-tracker-en.html",
-    "description": "Interactive annual tracker of documented deaths from mob lynching in Bangladesh since 2009, with sources and methods.",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "The Philosopher from the Soil: A Tribute to Aroj Ali Matubbar and Bengal’s Intellectual Awakening",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/arj-ali-matubbar-en.html",
-    "description": "A historical tribute to Aroj Ali Matubbar’s life, farming, self-education, philosophy and rural public library.",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "মাটির কাছ থেকে উঠে আসা এক দার্শনিক: আরজ আলী মাতুব্বর ও বাংলার বুদ্ধিবৃত্তিক জাগরণ",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/arj-ali-matubbar.html",
-    "description": "আরজ আলী মাতুব্বরের জীবন, কৃষিশ্রম, স্বশিক্ষা, দর্শন ও গ্রামীণ পাঠাগারের ইতিহাস নিয়ে বিস্তারিত শ্রদ্ধাঞ্জলি।",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "The Invisible Labour of Women: Social Reproduction and Survival During Bangladesh’s Liberation War",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-womens-invisible-labour-en.html",
-    "description": "Women’s work and agency in rural livelihoods, food, care, cultural resistance and postwar rehabilitation.",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "নারীর অদৃশ্য শ্রম: মুক্তিযুদ্ধের সামাজিক পুনরুৎপাদন ও জীবনরক্ষার ইতিহাস",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-womens-invisible-labour.html",
-    "description": "গ্রামীণ জীবিকা, খাদ্য, পরিচর্যা, সাংস্কৃতিক প্রতিরোধ ও পুনর্বাসনের ইতিহাসে নারীর শ্রম ও সিদ্ধান্ত গ্রহণের ক্ষমতা।",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "The Logistics of Liberation: Transport, Supplies and the Civilian Infrastructure of the 1971 War",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-logistics-transport-en.html",
-    "description": "The social foundations of the war through Mujibnagar’s administration, transport labour, refugee relief, medical care and communications.",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "মুক্তিযুদ্ধের রসদ ও পরিবহন ব্যবস্থা: একটি জনযুদ্ধের নেপথ্যের অবকাঠামো",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-logistics-transport.html",
-    "description": "মুজিবনগর সরকারের প্রশাসন, পরিবহনশ্রম, শরণার্থী ত্রাণ, চিকিৎসা ও যোগাযোগের ইতিহাসে যুদ্ধের সামাজিক ভিত্তির অনুসন্ধান।",
-    "date": "2026-12-17"
   },
   {
     "title": "Harvest and Hunger in Wartime: The Food and Agrarian Economy of Bangladesh’s Liberation War",
@@ -360,9 +300,39 @@
     "date": "2026-12-17"
   },
   {
-    "title": "জনমানুষের একাত্তর: মুক্তিযুদ্ধের অনালোচিত ইতিহাস",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/peoples-1971-research-series.html",
-    "description": "মুক্তিযুদ্ধের নেপথ্যের শ্রম, অর্থনীতি, জনস্বাস্থ্য ও দৈনন্দিন জীবন: ১৫টি অনুসন্ধানের ক্ষেত্র এবং দশ পর্বের গবেষণা-প্রস্তাব।",
+    "title": "The Logistics of Liberation: Transport, Supplies and the Civilian Infrastructure of the 1971 War",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-logistics-transport-en.html",
+    "description": "The social foundations of the war through Mujibnagar’s administration, transport labour, refugee relief, medical care and communications.",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "মুক্তিযুদ্ধের রসদ ও পরিবহন ব্যবস্থা: একটি জনযুদ্ধের নেপথ্যের অবকাঠামো",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-logistics-transport.html",
+    "description": "মুজিবনগর সরকারের প্রশাসন, পরিবহনশ্রম, শরণার্থী ত্রাণ, চিকিৎসা ও যোগাযোগের ইতিহাসে যুদ্ধের সামাজিক ভিত্তির অনুসন্ধান।",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "The Invisible Labour of Women: Social Reproduction and Survival During Bangladesh’s Liberation War",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-womens-invisible-labour-en.html",
+    "description": "Women’s work and agency in rural livelihoods, food, care, cultural resistance and postwar rehabilitation.",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "নারীর অদৃশ্য শ্রম: মুক্তিযুদ্ধের সামাজিক পুনরুৎপাদন ও জীবনরক্ষার ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-womens-invisible-labour.html",
+    "description": "গ্রামীণ জীবিকা, খাদ্য, পরিচর্যা, সাংস্কৃতিক প্রতিরোধ ও পুনর্বাসনের ইতিহাসে নারীর শ্রম ও সিদ্ধান্ত গ্রহণের ক্ষমতা।",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "The Philosopher from the Soil: A Tribute to Arj Ali Matubbar and Bengal’s Intellectual Awakening",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/arj-ali-matubbar-en.html",
+    "description": "A historical tribute to Aroj Ali Matubbar’s life, farming, self-education, philosophy and rural public library.",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "মাটির মানুষ, মুক্তচিন্তার দার্শনিক: আরজ আলী মাতুব্বর ও বাংলার বুদ্ধিবৃত্তিক জাগরণ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/arj-ali-matubbar.html",
+    "description": "আরজ আলী মাতুব্বরের জীবন, কৃষিশ্রম, স্বশিক্ষা, দর্শন ও গ্রামীণ পাঠাগারের ইতিহাস নিয়ে বিস্তারিত শ্রদ্ধাঞ্জলি।",
     "date": "2026-12-17"
   },
   {
@@ -372,27 +342,75 @@
     "date": "2026-12-17"
   },
   {
-    "title": "একাত্তরে ইসলাম, আলেমসমাজ ও রাজনৈতিক বিভাজন",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/islam-ulama-political-divisions-1971.html",
-    "description": "একই ধর্মীয় ঐতিহ্য থেকে উঠে আসা মানুষের রাজনৈতিক অবস্থান কেন ভিন্ন হয়েছিল? পাকিস্তান আন্দোলন থেকে স্বাধীন বাংলাদেশে ধর্মীয় রাজনীতির পুনর্গঠন পর্যন্ত দশ পর্বের ইতিহাস গবেষণা পরিকল্পনা (১৯৩৭–১৯৮৮)।",
+    "title": "জনমানুষের একাত্তর: মুক্তিযুদ্ধের অনালোচিত ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/peoples-1971-research-series.html",
+    "description": "মুক্তিযুদ্ধের নেপথ্যের শ্রম, অর্থনীতি, জনস্বাস্থ্য ও দৈনন্দিন জীবন: ১৫টি অনুসন্ধানের ক্ষেত্র এবং দশ পর্বের গবেষণা-প্রস্তাব।",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Beyond ethnicity: Bengali and non-Bengali military personnel in 1971",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-bengali-nonbengali-defence-en.html",
+    "description": "Subedar Syed Khan, Bir Protik, reminds us that ethnicity, institutional membership and political allegiance are distinct. A Bihari member of the East…",
     "date": "2026-12-16"
   },
   {
-    "title": "Islam, the Ulama and Political Divisions in Bangladesh’s Liberation War",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/islam-ulama-political-divisions-1971-en.html",
-    "description": "Why did people sharing religious traditions take different political positions? A ten-part historical research programme, from the Pakistan movement to the reorganisation of religious politics in independent Bangladesh (1937–1988).",
+    "title": "জাতিগত পরিচয়ের ঊর্ধ্বে একাত্তর: বাঙালি ও অবাঙালি সামরিক সদস্য",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-bengali-nonbengali-defence.html",
+    "description": "সুবেদার সৈয়দ খান বীর প্রতীকের স্মৃতিচারণ আমাদের মনে করিয়ে দেয় যে জাতিগত পরিচয়, প্রাতিষ্ঠানিক সদস্যপদ এবং রাজনৈতিক আনুগত্য এক নয়। বিহারি পরিচয়ের এই ইপিআর…",
     "date": "2026-12-16"
   },
   {
-    "title": "একাত্তরের রণাঙ্গনে দেওয়ানবাগী পীর: একজন আলেম ও প্লাটুন কমান্ডারের মুক্তিযুদ্ধ",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/dewanbagi-liberation-war.html",
-    "description": "পরবর্তী জীবনে ধর্মীয় নেতা হিসেবে পরিচিত সৈয়দ মাহবুব-এ-খোদার মুক্তিযুদ্ধে অংশগ্রহণ, সামরিক দায়িত্ব ও মুক্তিযোদ্ধাদের ধর্মীয় সহায়তার ইতিহাস—প্রাপ্ত সূত্র ও তাদের সীমাবদ্ধতার আলোকে।",
+    "title": "1971: Genocide, Ethno-Religious Cleansing of Hindus, and the Demographic Transformation of East Bengal",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-genocide-hindu-ethno-religious-cleansing-en.html",
+    "description": "Targeted persecution, forced displacement, property loss and the changing demography of East Bengal.",
     "date": "2026-12-16"
   },
   {
-    "title": "Dewanbagi Pir on the Front of 1971: A Religious Scholar and Platoon Commander in the Liberation War",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/dewanbagi-liberation-war-en.html",
-    "description": "The wartime participation, reported military service and religious support work of Syed Mahbub-e-Khoda, later known as Dewanbagi Pir, examined through the available evidence and its limitations.",
+    "title": "১৯৭১: গণহত্যা, হিন্দু জনগোষ্ঠীর জাতিগত-ধর্মীয় নির্মূল ও পূর্ববঙ্গের জনমিতিক রূপান্তর",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-genocide-hindu-ethno-religious-cleansing.html",
+    "description": "ধর্মীয় পরিচয়ভিত্তিক নিপীড়ন, বাধ্যতামূলক দেশত্যাগ, সম্পত্তি হারানো ও পূর্ববঙ্গের জনবিন্যাসের ইতিহাস।",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "From the Production of Victory to the Politics of Surrender: Military Labour, Material Power and Sovereignty, 1947–1974",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-production-of-victory-surrender-en.html",
+    "description": "Accounts of the surrender of 16 December 1971 often centre on three officers: M. A. G. Osmani, Jagjit Singh Aurora and A. A. K. Niazi. But the formal…",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "বিজয়ের উৎপাদন থেকে আত্মসমর্পণের রাজনীতি: সামরিক শ্রম, বস্তুগত ক্ষমতা ও সার্বভৌমত্ব, ১৯৪৭–১৯৭৪",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-production-of-victory-surrender.html",
+    "description": "১৬ ডিসেম্বর ১৯৭১-এর আত্মসমর্পণ অনুষ্ঠানের ইতিহাস সাধারণত তিনজন সামরিক কর্মকর্তাকে ঘিরে আলোচিত হয়: এম এ জি ওসমানী, জগজিৎ সিং অরোরা ও এ এ কে নিয়াজি। কিন্তু…",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Could Bangladesh Have Achieved Independence Without Indian Intervention?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-without-indian-intervention-en.html",
+    "description": "Bangladesh’s eventual independence and its victory on 16 December 1971 are different historical questions. This essay uses counterfactual reasoning…",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "ভারতীয় সামরিক হস্তক্ষেপ ছাড়া কি বাংলাদেশের স্বাধীনতা সম্ভব ছিল?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-without-indian-intervention.html",
+    "description": "বাংলাদেশের শেষ পর্যন্ত স্বাধীনতা অর্জন এবং ১৯৭১ সালের ১৬ ডিসেম্বর বিজয় অর্জন এক প্রশ্ন নয়। এই নিবন্ধে বিকল্প ইতিহাসের পদ্ধতিতে একটি নির্দিষ্ট শর্ত বদলে…",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "The Division of Intellectual Labor in the AI Industry: Academic Elitism, Corporate Power, and the Future of Work",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-intellectual-labour-en.html",
+    "description": "An evidence-led analysis of knowledge, labour, ownership and the distribution of technological gains in the AI industry.",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "এআই শিল্পে বুদ্ধিবৃত্তিক শ্রমের বিভাজন: একাডেমিক অভিজাততন্ত্র, কর্পোরেট ক্ষমতা ও শ্রমিকের ভবিষ্যৎ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-intellectual-labour.html",
+    "description": "এআই শিল্পে জ্ঞান, শ্রম ও মালিকানার সম্পর্ক এবং প্রযুক্তিগত অগ্রগতির সুফল কীভাবে বণ্টিত হয়—একটি গবেষণাভিত্তিক বিশ্লেষণ।",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "The Bloodstained Nineteenth of May: The History of the Bengali Language Movement in Assam",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/assam-bengali-language-movement-en.html",
+    "description": "Only nine years after 21 February 1952, the struggle for mother-tongue rights claimed lives in Assam, India. Behind the sacrifice of Silchar's eleven language martyrs lay almost a century of colonial administration, Partition and struggles over linguistic rights.",
     "date": "2026-12-16"
   },
   {
@@ -402,9 +420,87 @@
     "date": "2026-12-16"
   },
   {
-    "title": "The Bloodstained Nineteenth of May: The History of the Bengali Language Movement in Assam",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/assam-bengali-language-movement-en.html",
-    "description": "Only nine years after 21 February 1952, the struggle for mother-tongue rights claimed lives in Assam, India. Behind the sacrifice of Silchar's eleven language martyrs lay almost a century of colonial administration, Partition and struggles over linguistic rights.",
+    "title": "বিজয়ের মঞ্চ থেকে হত্যাকাণ্ড: মেজর এ টি এম হায়দারের জীবন, সংগ্রাম ও বাংলাদেশের রাজনৈতিক ট্র্যাজেডি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/atm-haider-victory-and-assassination.html",
+    "description": "একজন গেরিলা সংগঠকের জীবন, মুক্তিযুদ্ধের গণচরিত্র, স্বাধীন রাষ্ট্রের অভ্যন্তরীণ দ্বন্দ্ব এবং ইতিহাসের কাছে আমাদের দায়",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Dewanbagi Pir on the Front of 1971: A Religious Scholar and Platoon Commander in the Liberation War",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/dewanbagi-liberation-war-en.html",
+    "description": "The wartime participation, reported military service and religious support work of Syed Mahbub-e-Khoda, later known as Dewanbagi Pir, examined through the available evidence and its limitations.",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "একাত্তরের রণাঙ্গনে দেওয়ানবাগী পীর: একজন আলেম ও প্লাটুন কমান্ডারের মুক্তিযুদ্ধ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/dewanbagi-liberation-war.html",
+    "description": "পরবর্তী জীবনে ধর্মীয় নেতা হিসেবে পরিচিত সৈয়দ মাহবুব-এ-খোদার মুক্তিযুদ্ধে অংশগ্রহণ, সামরিক দায়িত্ব ও মুক্তিযোদ্ধাদের ধর্মীয় সহায়তার ইতিহাস—প্রাপ্ত সূত্র ও তাদের সীমাবদ্ধতার আলোকে।",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Dr. R. J. Garst: A Pioneer of Orthopaedic Care in Bangladesh",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/garst-war-medical-rehabilitation-en.html",
+    "description": "From treating war-injured patients to establishing Pangu Hospital, an American surgeon helped shape the history of medical rehabilitation in independent Bangladesh.",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "ডা. আর. জে. গারস্ট: বাংলাদেশের অর্থোপেডিক চিকিৎসার এক পথিকৃৎ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/garst-war-medical-rehabilitation.html",
+    "description": "যুদ্ধাহত মানুষের চিকিৎসা থেকে পঙ্গু হাসপাতাল প্রতিষ্ঠা—স্বাধীন বাংলাদেশের চিকিৎসা ও পুনর্বাসনের ইতিহাসে এক মার্কিন চিকিৎসকের অবদান।",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "The Making of Political Science: From Ancient Statecraft to the Modern Science of Power",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/history-of-political-science-en.html",
+    "description": "How changing states, labour relations, social institutions and knowledge production shaped political science.",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "রাষ্ট্রবিজ্ঞানের নির্মাণ: প্রাচীন রাষ্ট্রচিন্তা থেকে ক্ষমতার আধুনিক বিজ্ঞান",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/history-of-political-science.html",
+    "description": "রাষ্ট্র, শ্রম, সামাজিক সম্পর্ক ও জ্ঞান উৎপাদনের ইতিহাসের মধ্য দিয়ে রাষ্ট্রবিজ্ঞানের বিকাশ।",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Islam, the Ulama and Political Divisions in Bangladesh’s Liberation War",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/islam-ulama-political-divisions-1971-en.html",
+    "description": "Why did people sharing religious traditions take different political positions? A ten-part historical research programme, from the Pakistan movement to the reorganisation of religious politics in independent Bangladesh (1937–1988).",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "একাত্তরে ইসলাম, আলেমসমাজ ও রাজনৈতিক বিভাজন",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/islam-ulama-political-divisions-1971.html",
+    "description": "একই ধর্মীয় ঐতিহ্য থেকে উঠে আসা মানুষের রাজনৈতিক অবস্থান কেন ভিন্ন হয়েছিল? পাকিস্তান আন্দোলন থেকে স্বাধীন বাংলাদেশে ধর্মীয় রাজনীতির পুনর্গঠন পর্যন্ত দশ পর্বের ইতিহাস গবেষণা পরিকল্পনা (১৯৩৭–১৯৮৮)।",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "মুক্তিযুদ্ধের সামাজিক ও চিকিৎসার ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/liberation-war-medical-history-series.html",
+    "description": "রাজনৈতিক ও সামরিক ইতিহাসের পরিপূরক হিসেবে চিকিৎসা, পরিচর্যা, শ্রম, পুনর্বাসন ও সাধারণ মানুষের অভিজ্ঞতা অনুসন্ধান। প্রকাশিত নিবন্ধ ও পরিকল্পনাধীন গবেষণাকে…",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Pakistan’s central defence system, 1947–1971",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/pakistan-central-defence-1947-1971-en.html",
+    "description": "The military history of East Bengal requires examining recruitment, public finance, command authority and regional security within a single state. The…",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "পাকিস্তানের কেন্দ্রীয় প্রতিরক্ষা ব্যবস্থা: ১৯৪৭ থেকে ১৯৭১",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/pakistan-central-defence-1947-1971.html",
+    "description": "পূর্ব বাংলার সামরিক ইতিহাস বুঝতে হলে একটি কেন্দ্রীয় রাষ্ট্রের নিয়োগ, অর্থায়ন, কর্তৃত্ব ও আঞ্চলিক নিরাপত্তার ইতিহাস পড়তে হয়। ১৯৭১ সালে সেই প্রতিষ্ঠানের…",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Solidarity beyond borders: William A. S. Ouderland, Bir Protik",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/william-ouderland-bir-protik-en.html",
+    "description": "From resistance to Nazi occupation in Europe to Bangladesh’s Liberation War, William Abraham Simon Ouderland's life illustrates solidarity across national…",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "সীমান্তের ঊর্ধ্বে মানবিক সংহতি: উইলিয়াম এ এস ওডারল্যান্ড বীর প্রতীক",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/william-ouderland-bir-protik.html",
+    "description": "দ্বিতীয় বিশ্বযুদ্ধে নাৎসিবিরোধী প্রতিরোধ থেকে বাংলাদেশের মুক্তিযুদ্ধ—একজন ভিনদেশি মানুষের মুক্তির সংগ্রাম।",
     "date": "2026-12-16"
   },
   {
@@ -424,15 +520,15 @@
     "original_url": "https://hkikramul.github.io/bijnan-parishad/debabrata-basu.html"
   },
   {
-    "title": "What Does a Public Intellectual Do? Working-Class Knowledge, Power and Accountability",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/working-class-intellectuals-en.html",
-    "description": "An analysis of public intellectuals, working-class knowledge and the political accountability of intellectual work.",
+    "title": "The Killing of Intellectuals, 1971: Where the Evidence of Responsibility Lies, and Where It Stops",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-intellectual-killings-evidence-en.html",
+    "description": "A US consular telegram, Pakistan's Hamoodur Rahman Commission, the foreign press of 1971–72 and court judgments, read side by side: how far the responsibility of the Pakistan Army and Al-Badr is established, and where the evidence stops.",
     "date": "2026-12-15"
   },
   {
-    "title": "জনবুদ্ধিজীবীর কাজ কী? শ্রমজীবী মানুষের জ্ঞান, ক্ষমতা ও জবাবদিহি",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/working-class-intellectuals.html",
-    "description": "জনবুদ্ধিজীবীর ভূমিকা, শ্রমজীবী মানুষের জ্ঞান এবং বুদ্ধিবৃত্তিক কাজের রাজনৈতিক জবাবদিহি নিয়ে বিশ্লেষণ।",
+    "title": "বুদ্ধিজীবী হত্যা, ১৯৭১: দায়ের প্রমাণ কোথায় আছে, কোথায় নেই",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-intellectual-killings-evidence.html",
+    "description": "মার্কিন কূটনৈতিক টেলিগ্রাম, পাকিস্তানের হামুদুর রহমান কমিশন, ১৯৭১–৭২-এর বিদেশি সংবাদপত্র আর আদালতের রায় পাশাপাশি রেখে দেখা: পাকিস্তানি সেনাবাহিনী ও আলবদরের দায় কতটা প্রতিষ্ঠিত, আর কোথায় প্রমাণ থেমে যায়।",
     "date": "2026-12-15"
   },
   {
@@ -445,6 +541,42 @@
     "title": "একাত্তরের বধ্যভূমি: সূত্রসহ ১৫২টি স্থানের মানচিত্র",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-killing-fields-map.html",
     "description": "একাত্তরের যেসব বধ্যভূমি, গণকবর, গণহত্যাস্থল ও নির্যাতনকেন্দ্রের বিবরণ প্রকাশিত সূত্রে আছে, তার ১৫২টি এক মানচিত্রে: কোথায়, কবে, কারা দায়ী, আর সূত্রে কতজন নিহতের কথা আছে। কোনো সংখ্যা বা অবস্থান অনুমানে বসানো হয়নি।",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Whose Crisis? Owners, Workers and Bangladesh's Cost-of-Living Squeeze",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/crisis-owners-workers-bangladesh-en.html",
+    "description": "In forty years the garment minimum wage rose 27 times in taka but its buying power only about doubled. Official and research data show how costs rose step by step while income did not, and who is paying for the crisis.",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "সংকট কার? মালিক আর শ্রমিকের বাংলাদেশ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/crisis-owners-workers-bangladesh.html",
+    "description": "৪০ বছরে গার্মেন্টস শ্রমিকের মজুরি টাকার অঙ্কে ২৭ গুণ বেড়েছে, কেনার ক্ষমতা মাত্র দ্বিগুণের মতো। সরকারি ও গবেষণার তথ্য দিয়ে দেখা: খরচ কীভাবে ধাপে ধাপে বেড়েছে, আয় বাড়েনি, আর সংকটের বিল কে দিচ্ছে।",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "From Partition to 2026: Land, Labour and the State Behind Bangladesh's Ideologies",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/partition-to-2026-ideology-class-en.html",
+    "description": "The religious partition of 1947, Pakistan's Urdu and Islam, the Awami League's Six Points, Mujibnagar's promise of equality, the ideologies of Zia, Ershad, Khaleda and Hasina, and Jamaat in 1947, 1971 and 2026: who was taking hold of land, capital and the state behind each ideology.",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "দেশভাগ থেকে ২০২৬: বাংলাদেশে মতাদর্শের পেছনে জমি, শ্রম ও রাষ্ট্র",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/partition-to-2026-ideology-class.html",
+    "description": "১৯৪৭-এর ধর্মভিত্তিক দেশভাগ, পাকিস্তানের উর্দু ও ইসলাম, আওয়ামী লীগের ছয় দফা, মুজিবনগরের সাম্যের অঙ্গীকার, জিয়া-এরশাদ-খালেদা-হাসিনার মতাদর্শ, আর জামায়াতের ১৯৪৭, ১৯৭১ ও ২০২৬: প্রতিটি মতাদর্শের পেছনে কে জমি, পুঁজি ও রাষ্ট্র দখল করছিল।",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "What Does a Public Intellectual Do? Working-Class Knowledge, Power and Accountability",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/working-class-intellectuals-en.html",
+    "description": "A public intellectual is not defined by a degree or profession. This analysis considers working-class knowledge, political power and the responsibilities of intellectual work.",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "জনবুদ্ধিজীবীর কাজ কী? শ্রমজীবী মানুষের জ্ঞান, ক্ষমতা ও জবাবদিহি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/working-class-intellectuals.html",
+    "description": "জনবুদ্ধিজীবীর পরিচয় ডিগ্রি বা পেশায় সীমাবদ্ধ নয়। শ্রমজীবী মানুষের জ্ঞান, ক্ষমতা, রাজনৈতিক সংগঠন ও বুদ্ধিজীবীর জবাবদিহি নিয়ে একটি বিশ্লেষণ।",
     "date": "2026-12-15"
   },
   {
@@ -473,6 +605,18 @@
     "title": "তাঁদের কথা শুনতে হবে: একাত্তরের বীরাঙ্গনারা",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-birangona-voices.html",
     "description": "একাত্তরে যুদ্ধের একটা অংশ লড়া হয়েছিল ক্যাম্পে, ব্যারাকে, নারীর শরীরে। নূরজাহান, রাজিয়া বেগম, চার বোন আর ফেরদৌসী প্রিয়ভাষিণীর সাক্ষ্য, আর উপাধি থেকে স্বীকৃতিতে পৌঁছাতে ৪৪ বছর।",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "The Spirit of 1971: Class, Labour and the Politics of Memory",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-chetona-class-labour-memory-en.html",
+    "description": "Was the aspiration of 1971 secular, religious or linguistic? Asked through land, jute, wages and power, the question shows a class alliance and its unkept promise, along with the question of India’s interests, the politics of erasing collaboration, and why some freedom fighters now cross to the other camp.",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "মুক্তিযুদ্ধের চেতনা: শ্রেণি, শ্রম ও স্মৃতির রাজনীতি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-chetona-class-labour-memory.html",
+    "description": "১৯৭১-এর আকাঙ্ক্ষা কি সেক্যুলার, ধর্মীয় নাকি ভাষাগত ছিল? প্রশ্নটা জমি, পাট, মজুরি আর ক্ষমতা থেকে ধরলে দেখা যায় একটা শ্রেণিজোট ও তার অপূর্ণ প্রতিশ্রুতি; সঙ্গে ভারতের স্বার্থের প্রশ্ন, সহযোগিতার ইতিহাস মুছে ফেলার রাজনীতি, আর কেন আজ কোনো কোনো মুক্তিযোদ্ধা অন্য শিবিরে যান।",
     "date": "2026-12-14"
   },
   {
@@ -752,9 +896,123 @@
     "date": "2026-12-10"
   },
   {
+    "title": "Whose Polyphony? 1971, Memory Laws and Naeem Mohaiemen’s Warning",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-memory-law-polyphony-en.html",
+    "description": "A response to Naeem Mohaiemen’s 2016 essay against a 1971 ‘distortion’ law: what came true, where its evidence slips, and whose voices are still missing.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "কার বহুস্বর? ১৯৭১, স্মৃতি-আইন ও নাঈম মোহায়েমেনের সতর্কবার্তা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-memory-law-polyphony.html",
+    "description": "মুক্তিযুদ্ধের ইতিহাস ‘বিকৃতি’ রোধ আইনের বিরুদ্ধে নাঈম মোহায়েমেনের ২০১৬ সালের প্রবন্ধের জবাব: কী সত্যি হলো, প্রমাণে কোথায় ফাঁক, আর কাদের কণ্ঠ এখনো অনুপস্থিত।",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Secularism from Above: 1971, Neeti Nair and Why 1972 Could Not Hold",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-secularism-from-above-en.html",
+    "description": "A response to Neeti Nair’s essay on 1971 and secularism: what her archive gets right, where it slips, and why the 1972 settlement came apart so quickly.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "ওপর থেকে ধর্মনিরপেক্ষতা: ১৯৭১, নীতি নায়ার এবং কেন ১৯৭২ টিকল না",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-secularism-from-above.html",
+    "description": "১৯৭১ ও ধর্মনিরপেক্ষতা নিয়ে নীতি নায়ারের প্রবন্ধের জবাব: তাঁর দলিল কী ঠিক দেখায়, কোথায় ভুল আছে, আর কেন ১৯৭২-এর বন্দোবস্ত এত দ্রুত ভেঙে পড়ল।",
+    "date": "2026-12-09"
+  },
+  {
     "title": "Who Broke the State? A Critical Reading of Abdullah Abu Sayeed on Intellectuals, 1971 and “Lost Values”",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/abu-sayeed-intellectuals-colonial-nostalgia-en.html",
     "description": "Colonial “good governance”, the only Renaissance outside Europe and a “famished populace” that looted the state: an interview’s claims checked against the record.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Before Plassey: How the East India Company Began Taking Land in Bengal",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/before-plassey-company-land-bengal-en.html",
+    "description": "An English summary of John Marriott's essay on the Company's zamindari rights in Sutanuti, Calcutta and Govindapur, with East Bengal Renaissance's own reading of what they meant for the people of the delta.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Cultural History of East Bengal",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/cultural-history-east-bengal-en.html",
+    "description": "A developing East Bengal Renaissance archive on language, knowledge, art, religion, memory, everyday life and changing livelihoods.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "পূর্ববঙ্গের সাংস্কৃতিক ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/cultural-history-east-bengal.html",
+    "description": "ভাষা, জ্ঞান, শিল্প, ধর্ম, স্মৃতি, দৈনন্দিন জীবন ও জীবিকার পরিবর্তন নিয়ে পূর্ববঙ্গ নবজাগরণের বিকাশমান সাংস্কৃতিক ইতিহাস-আর্কাইভ।",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Editorial Policy",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/editorial-policy-en.html",
+    "description": "How East Bengal Renaissance and its sister publications commission, review, source, correct and label their work, based on COPE’s core practices.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "সম্পাদকীয় নীতিমালা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/editorial-policy.html",
+    "description": "পূর্ববঙ্গ নবজাগরণ ও এর সহযোগী প্রকাশনাগুলো কীভাবে লেখা নির্বাচন, পর্যালোচনা, সূত্র যাচাই, সংশোধন ও শ্রেণিচিহ্নিত করে: COPE-এর মূলনীতির ভিত্তিতে।",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "History of Indigenous Peoples in East Bengal",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-peoples-east-bengal-en.html",
+    "description": "A developing research archive on Indigenous peoples’ land, work, society, culture, political relations and historical change in East Bengal.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "পূর্ববঙ্গের আদিবাসী জনগোষ্ঠীর ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-peoples-east-bengal.html",
+    "description": "পূর্ববঙ্গের আদিবাসী জনগোষ্ঠীর ভূমি, শ্রম, সমাজ, সংস্কৃতি, রাজনৈতিক সম্পর্ক ও ঐতিহাসিক পরিবর্তন নিয়ে একটি বিকাশমান গবেষণা-আর্কাইভ।",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Ekushey in the Delta: The 1952 Language Movement and Access to the State",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/language-movement-1952-delta-en.html",
+    "description": "The state-language question was a question of access to jobs, administration and power: the language movement from 1947 to 1956, its martyrs, the 1954 election and the question it leaves today.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "একুশের বদ্বীপ: ১৯৫২ সালের ভাষা আন্দোলন ও রাষ্ট্রে প্রবেশাধিকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/language-movement-1952-delta.html",
+    "description": "রাষ্ট্রভাষার প্রশ্ন ছিল চাকরি, প্রশাসন ও ক্ষমতায় প্রবেশাধিকারের প্রশ্ন: ১৯৪৭ থেকে ১৯৫৬ পর্যন্ত ভাষা আন্দোলন, শহীদ, ১৯৫৪-র নির্বাচন ও আজকের প্রশ্ন।",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Our method: reading the history of the Bengal delta from below",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/method-en.html",
+    "description": "The intellectual traditions behind East Bengal Renaissance and how we apply them to the history of the Bengal delta: anticolonial thought, historical materialism, history from below and the study of hegemony.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "আমাদের পদ্ধতি: নিচ থেকে বাংলা ব-দ্বীপের ইতিহাস পড়া",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/method.html",
+    "description": "পূর্ববঙ্গ নবজাগরণের গবেষণার পেছনের চিন্তাধারা এবং বাংলা ব-দ্বীপের ইতিহাসে আমরা কীভাবে সেগুলো প্রয়োগ করি: উপনিবেশবিরোধী চিন্তা, ঐতিহাসিক বস্তুবাদ, নিচ থেকে ইতিহাস এবং আধিপত্যের পাঠ।",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Military History of the Indian Subcontinent",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/military-history-subcontinent-en.html",
+    "description": "A developing East Bengal Renaissance archive on military institutions, war, states, economies, labour, resistance and ordinary people’s experiences.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "ভারতীয় উপমহাদেশের সামরিক ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/military-history-subcontinent.html",
+    "description": "সামরিক প্রতিষ্ঠান, যুদ্ধ, রাষ্ট্র, অর্থনীতি, শ্রম, প্রতিরোধ ও সাধারণ মানুষের অভিজ্ঞতা নিয়ে পূর্ববঙ্গ নবজাগরণের বিকাশমান গবেষণা-আর্কাইভ।",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Partition Seen from the Delta: What Was Really Divided in 1947",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/partition-1947-delta-en.html",
+    "description": "Famine, Tebhaga, jute, the abolition of the zamindari and decades of migration: the 1947 Partition through the eyes of East Bengal’s people.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "বদ্বীপ থেকে দেশভাগ: ১৯৪৭ সালে আসলে কী ভাগ হয়েছিল",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/partition-1947-delta.html",
+    "description": "দুর্ভিক্ষ, তেভাগা, পাট, জমিদারি উচ্ছেদ ও দশকব্যাপী দেশত্যাগ: পূর্ববঙ্গের মানুষের চোখে ১৯৪৭-এর দেশভাগ।",
     "date": "2026-12-09"
   },
   {
@@ -782,6 +1040,18 @@
     "date": "2026-12-09"
   },
   {
+    "title": "An Open Letter to Fellow Teachers in Bangladesh: Leadership, Responsibility and Bangladesh",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/silicon-river-open-letter-teachers-en.html",
+    "description": "Muhammad Mustafa Hussain’s open letter to Bangladesh’s teachers on Silicon River, the accountability of academic leadership and students’ freedom.",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "বাংলাদেশের শিক্ষক সহকর্মীদের উদ্দেশে খোলা চিঠি: নেতৃত্ব, দায়িত্ব এবং বাংলাদেশ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/silicon-river-open-letter-teachers.html",
+    "description": "সিলিকন রিভার, একাডেমিক নেতৃত্বের জবাবদিহি ও শিক্ষার্থীদের স্বাধীনতা নিয়ে বাংলাদেশের শিক্ষকদের উদ্দেশে মুহাম্মদ মুস্তফা হুসাইনের খোলা চিঠি।",
+    "date": "2026-12-09"
+  },
+  {
     "title": "রোকেয়ার অসমাপ্ত কাজ আজকের রাজনীতির প্রশ্ন",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/editorial/rokeya-unfinished-work-bn.html",
     "description": "প্রতি রোকেয়া দিবসে আসে আনুষ্ঠানিক শ্রদ্ধা আর অনলাইনে তাঁকে ইসলামবিরোধী বলার প্রচার। দুটোই আসল কথা এড়িয়ে যায়: তাঁর দাবিগুলো ছিল সুনির্দিষ্ট, আর বেশির ভাগ এখনো পূরণ হয়নি।",
@@ -802,6 +1072,18 @@
     "url": "https://hkikramul.github.io/east-bengal-renaissance/constitution-inclusion-everyday-rights-en.html",
     "description": "The Constitution contains meaningful commitments to equality and social justice. Their value depends on whether people can shape decisions and claim rights in daily life.",
     "date": "2026-12-06"
+  },
+  {
+    "title": "Origins of the Chittagong Hill Tracts Crisis: A History of Land, State and Ethnic Identity",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/cht-crisis-land-state-identity-en.html",
+    "description": "A historical analysis of land, livelihoods, decision-making power and the distribution of gains and costs in development projects.",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "পার্বত্য চট্টগ্রামের সংকটের উৎস: ভূমি, রাষ্ট্র ও জাতিগত পরিচয়ের ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/cht-crisis-land-state-identity.html",
+    "description": "কাপ্তাই বাঁধ ও পরবর্তী উন্নয়ন প্রকল্পে ভূমি, জীবিকা, সিদ্ধান্তক্ষমতা এবং লাভ-ক্ষতির বণ্টনের ইতিহাসভিত্তিক বিশ্লেষণ।",
+    "date": "2026-12-05"
   },
   {
     "title": "Beyond the Security Frame: The Historical Politics of the Chittagong Hill Tracts",
@@ -828,6 +1110,18 @@
     "date": "2026-12-05"
   },
   {
+    "title": "Bangladesh’s Constitution and Indigenous Identity: Citizenship, Recognition and Rights",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/constitution-indigenous-identity-bangladesh-en.html",
+    "description": "An explainer on Articles 6, 8(2) and 23A, the 2019 government list and the relationship between constitutional language and UNDRIP.",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "বাংলাদেশের সংবিধান ও আদিবাসী পরিচয়: নাগরিকত্ব, স্বীকৃতি ও অধিকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/constitution-indigenous-identity-bangladesh.html",
+    "description": "সংবিধানের ৬, ৮(২) ও ২৩ক অনুচ্ছেদ, ২০১৯ সালের সরকারি তালিকা এবং UNDRIP-এর সঙ্গে তুলনায় পরিচয় ও স্বীকৃতির প্রশ্ন।",
+    "date": "2026-12-05"
+  },
+  {
     "title": "Cultural Work and Mass Organization: Where Working-Class Politics Builds Power",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/cultural-work-mass-organization-bangladesh-en.html",
     "description": "An evidence-based analysis of cultural work, working people’s organization, material demands and democratic power in Bangladesh.",
@@ -837,6 +1131,78 @@
     "title": "সাংস্কৃতিক কাজ ও জনসংগঠন: শ্রমজীবী রাজনীতির শক্তি কোথায় তৈরি হয়?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/cultural-work-mass-organization-bangladesh.html",
     "description": "বাংলাদেশে সাংস্কৃতিক কাজ, শ্রমজীবী মানুষের সংগঠন, বস্তুগত দাবি ও গণতান্ত্রিক ক্ষমতার সম্পর্ক নিয়ে প্রমাণভিত্তিক বিশ্লেষণ।",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "The Crisis of Indigenous Peoples in Bangladesh: Land, State and the History of Identity",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-crisis-bangladesh-en.html",
+    "description": "From colonial rule to the present: a research-based analysis of land, the state, ethnic identity and rights.",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "বাংলাদেশের আদিবাসী জনগোষ্ঠীর সংকট: ভূমি, রাষ্ট্র ও পরিচয়ের ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-crisis-bangladesh.html",
+    "description": "ঔপনিবেশিক শাসন থেকে বর্তমান: ভূমি, রাষ্ট্র, জাতিগত পরিচয় ও অধিকার নিয়ে গবেষণাভিত্তিক বিশ্লেষণ।",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Is Indigenous Identity a “Five-Thousand-Year Test”? History, Borders and Land in the Chittagong Hill Tracts",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-identity-first-arrival-test-en.html",
+    "description": "A historically grounded examination of Indigenous identity in the Chittagong Hill Tracts, moving beyond a single first-arrival test to consider self-identification, land, institutions, colonial borders and state policy.",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "আদিবাসী পরিচয় কি ‘পাঁচ হাজার বছরের পরীক্ষা’? পার্বত্য চট্টগ্রামে ইতিহাস, সীমানা ও ভূমির প্রশ্ন",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-identity-first-arrival-test.html",
+    "description": "পার্বত্য চট্টগ্রামে আদিবাসী পরিচয়কে ‘কে আগে এসেছিল’—এই একক পরীক্ষায় না ফেলে ইতিহাস, আত্মপরিচয়, ভূমি, প্রতিষ্ঠান, ঔপনিবেশিক সীমানা ও রাষ্ট্রীয় বসতির সম্পর্ক কীভাবে বিশ্লেষণ করা যায়।",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Indigenous, “Tribal” and Constitutional Politics",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-or-tribal-cht-en.html",
+    "description": "The Chittagong Hill Tracts, international standards and constitutional language in Bangladesh, India and Pakistan.",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "আদিবাসী, “উপজাতি” ও সংবিধানের রাজনীতি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-or-tribal-cht.html",
+    "description": "পার্বত্য চট্টগ্রামের ইতিহাস, আন্তর্জাতিক মানদণ্ড এবং বাংলাদেশ, ভারত ও পাকিস্তানের সাংবিধানিক ভাষার তুলনামূলক বিশ্লেষণ।",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Indigenous Rights in Bangladesh: ILO Standards, UNDRIP and the Identity Debate",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-indigenous-rights-bangladesh-en.html",
+    "description": "An evidence-based explainer on Indigenous identity and rights through ILO Conventions 107 and 169, UNDRIP and Bangladesh's official positions.",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "বাংলাদেশে আদিবাসী অধিকার: ILO, UNDRIP ও পরিচয়ের বিতর্ক",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-indigenous-rights-bangladesh.html",
+    "description": "ILO C107, C169, UNDRIP ও বাংলাদেশের সরকারি অবস্থানের আলোকে আদিবাসী পরিচয় ও অধিকার নিয়ে একটি প্রমাণভিত্তিক ব্যাখ্যা।",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "The History of Plains Bengali Identity: Language, Region and State",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/plains-bengali-identity-history-en.html",
+    "description": "From Bengal’s long regional history to modern Bengali identity and state formation: an evidence-based discussion of continuity, change and contestation.",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "সমতলের বাঙালি জাতিপরিচয়ের ইতিহাস: ভাষা, ভূখণ্ড ও রাষ্ট্র",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/plains-bengali-identity-history.html",
+    "description": "বাংলার দীর্ঘ আঞ্চলিক ইতিহাস থেকে আধুনিক বাঙালি পরিচয় ও রাষ্ট্রগঠন: প্রমাণ, পরিবর্তন ও বিতর্কের বিশ্লেষণ।",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "What Does UNDRIP Say? Identity, Land and Decision-Making",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/undrip-indigenous-rights-bangladesh-en.html",
+    "description": "An explainer on eight principles in UNDRIP and their legal context in Bangladesh.",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "UNDRIP কী বলে? পরিচয়, ভূমি ও সিদ্ধান্তের অধিকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/undrip-indigenous-rights-bangladesh.html",
+    "description": "UNDRIP-এর আটটি মূল নীতি এবং বাংলাদেশের আইনি প্রেক্ষাপট নিয়ে প্রমাণভিত্তিক ব্যাখ্যা।",
     "date": "2026-12-05"
   },
   {
@@ -942,12 +1308,96 @@
     "original_url": "https://thecommonswire.com/reporting/basad-barishal-anniversary-manish-chakraborty-mayor-candidate-en.html"
   },
   {
+    "title": "Reading Hinton’s AI Work: Foundations, Mathematics and Limits",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/hinton-ai-guide-en.html",
+    "description": "A plain-language guide to nine landmark AI papers by Geoffrey Hinton and collaborators, explaining the mathematics, evidence, limits and social implications.",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "হিন্টনের এআই-লেখা: ভিত্তি, গণিত ও সীমা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/hinton-ai-guide.html",
+    "description": "জিওফ্রি হিন্টন ও সহলেখকদের নয়টি গুরুত্বপূর্ণ এআই-প্রবন্ধের সহজ বাংলা পাঠসহায়িকা: গাণিতিক ধারণা, প্রমাণ, সীমা ও সামাজিক তাৎপর্য।",
+    "date": "2026-12-03"
+  },
+  {
     "title": "Food Risk Is Not the Same as Food Shortage: Understanding Bangladesh’s Crisis",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/bangladesh-food-security-world-bank-november-2026-en.html",
     "description": "What the World Bank’s November 2026 update and IPC analysis say about food access, purchasing power, seasonal risk, and policy in Bangladesh.",
     "date": "2026-12-03",
     "collection": "news",
     "original_url": "https://thecommonswire.com/analysis/bangladesh-food-security-world-bank-november-2026-en.html"
+  },
+  {
+    "title": "Great-Power Politics Behind 1971: Nixon and Kissinger’s Private Conversation",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-nixon-kissinger-may-26-en.html",
+    "description": "The complete published May 26, 1971 transcript and editorial analysis.",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "একাত্তরের নেপথ্যে পরাশক্তির রাজনীতি: নিক্সন–কিসিঞ্জারের গোপন কথোপকথন",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-nixon-kissinger-may-26.html",
+    "description": "২৬ মে ১৯৭১-এর মার্কিন সরকারি প্রতিলিপির সম্পূর্ণ বাংলা অনুবাদ ও সম্পাদকীয় বিশ্লেষণ।",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Understanding, resisting and reducing the social base of fascism",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/fascism-bangladesh-en.html",
+    "description": "A practical guide to recognizing fascist politics, defending democratic rights and building sustainable, people-centred resistance in Bangladesh.",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "ফ্যাসিবাদকে বোঝা, ঠেকানো ও তার সামাজিক ভিত্তি সংকুচিত করা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/fascism-bangladesh.html",
+    "description": "বাংলাদেশে ফ্যাসিবাদী প্রবণতা বোঝা, গণতান্ত্রিক অধিকার রক্ষা এবং টেকসই জনভিত্তিক প্রতিরোধের সাধারণ পাঠ।",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Fascist Tendencies in Bangladesh’s Party Politics: Ideology, Constitutions, and Practice Across Right and Left",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/fascism-party-politics-bangladesh-en.html",
+    "description": "A comparative, evidence-based assessment of fascist and authoritarian tendencies across Bangladesh’s right- and left-wing parties, examining ideology, constitutions and political practice.",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "বাংলাদেশের দলীয় রাজনীতিতে ফ্যাসিবাদী প্রবণতা: ডান-বাম দলগুলোর চিন্তা, গঠনতন্ত্র ও কার্যক্রম",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/fascism-party-politics-bangladesh.html",
+    "description": "বাংলাদেশের ডান ও বাম দলগুলোর ঘোষিত আদর্শ, গঠনতন্ত্র ও বাস্তব কার্যক্রম একই মানদণ্ডে পরীক্ষা করে ফ্যাসিবাদী ও কর্তৃত্ববাদী প্রবণতার প্রমাণভিত্তিক মূল্যায়ন।",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Shalutikar: Testimony on the walls of a military detention camp",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-shalutikar-en.html",
+    "description": "On the first day of Bangladesh’s Victory Month, our special series begins with the historical memory of Shalutikar in Sylhet. The Liberation War is…",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "শালুটিকর: বন্দিশালার দেয়ালে ইতিহাসের সাক্ষ্য",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-shalutikar.html",
+    "description": "বিজয়ের মাসের প্রথম দিনে আমাদের বিশেষ ধারাবাহিকের সূচনা করছি সিলেটের শালুটিকরের স্মৃতি দিয়ে। একাত্তর স্বাধীন বাংলাদেশের ঐতিহাসিক ভিত্তি; এই ইতিহাস সংরক্ষণ…",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "An Apology That Was Not the State’s: The 1996 Letter, 1971 Memory, and Accountability",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-waf-apology-accountability-en.html",
+    "description": "Why a women’s organisation’s historic acknowledgment matters, and why it cannot replace state accountability, justice, or survivors’ rights.",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "যে ক্ষমাপ্রার্থনা রাষ্ট্রের নয়: ১৯৯৬-এর চিঠি, ১৯৭১-এর স্মৃতি ও জবাবদিহি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-waf-apology-accountability.html",
+    "description": "একটি নারী সংগঠনের ঐতিহাসিক স্বীকারোক্তি কেন গুরুত্বপূর্ণ—এবং কেন তা রাষ্ট্রীয় দায়স্বীকার, ন্যায়বিচার ও বেঁচে থাকা মানুষের অধিকারের বিকল্প নয়।",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Is Data Reshaping Capitalism Like the Industrial Revolution?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/data-capital-ai-capitalism-en.html",
+    "description": "Understanding data and AI as productive forces means examining ownership, labour and who captures the gains.",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "ডাটা কি শিল্পবিপ্লবের মতো পুঁজিবাদকে বদলাচ্ছে?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/data-capital-ai-capitalism.html",
+    "description": "ডাটা ও AI-কে নতুন উৎপাদন-উপকরণ হিসেবে বুঝতে হলে মালিকানা, শ্রম ও লাভের বণ্টনের সম্পর্কও দেখতে হবে।",
+    "date": "2026-12-01"
   },
   {
     "title": "ফেউ: কন্টেন্টের সাম্রাজ্যে এক স্মরণীয় শিল্পনির্মাণ",
@@ -996,6 +1446,30 @@
     "date": "2026-11-30"
   },
   {
+    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/knowledge-ecosystem-ai-en.html",
+    "description": "Pollution in a river can travel through an ecosystem. A related question arises in our digital knowledge ecosystem: what happens when unreliable…",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/knowledge-ecosystem-ai.html",
+    "description": "নদীর পানি দূষিত হলে তার প্রভাব শুধু নদীতে সীমাবদ্ধ থাকে না। মাছ, কৃষি ও মানুষের জীবনেও তা পৌঁছাতে পারে। ইন্টারনেটের জ্ঞানভান্ডারেও একটি অনুরূপ প্রশ্ন…",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Qayyum Chowdhury in Colour, Line and Music",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/qayyum-chowdhury-en.html",
+    "description": "A remembrance feature on Qayyum Chowdhury’s visual language of rural Bengal, folk motifs, liberation, and music.",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "রঙ, রেখা ও সুরে কাইয়ুম চৌধুরী",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/qayyum-chowdhury.html",
+    "description": "বাংলার গ্রাম, লোকজ অনুষঙ্গ, মুক্তিযুদ্ধ ও সংগীত—কাইয়ুম চৌধুরীর শিল্পভাষা নিয়ে একটি স্মরণ-ফিচার।",
+    "date": "2026-11-30"
+  },
+  {
     "title": "Let a Child’s First Laboratory Be the World Around Them",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/first-laboratory-play-based-learning-en.html",
     "description": "Hands-on experience, guided play, and affordable, inclusive early childhood education in Bangladesh.",
@@ -1010,6 +1484,54 @@
     "date": "2026-11-30",
     "collection": "science",
     "original_url": "https://hkikramul.github.io/bijnan-parishad/first-laboratory-play-based-learning.html"
+  },
+  {
+    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-content-feedback-loop-en.html",
+    "description": "How the flood of AI-generated content could affect future training data, scientific reliability and human creativity—and what readers, publishers and AI developers can do.",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-content-feedback-loop.html",
+    "description": "এআই-তৈরি কনটেন্টের ভিড়, ভবিষ্যৎ মডেলের প্রশিক্ষণ, বিজ্ঞানের নির্ভরযোগ্যতা এবং মানবিক সৃজনশীলতা রক্ষায় কী করা যায়—সহজ ভাষায় ব্যাখ্যা।",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "AI and Mathematics: Knowledge, Labour and Human Freedom",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-dialectical-materialism-en.html",
+    "description": "A broad discussion of mathematical proof, AI, labour, ownership and the future of knowledge infrastructure in Bangladesh.",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "এআই ও গণিত: জ্ঞান, শ্রম ও মানুষের স্বাধীনতা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-dialectical-materialism.html",
+    "description": "গণিতের প্রমাণ, এআই, শ্রম, মালিকানা ও বাংলাদেশের জ্ঞান-প্রযুক্তির ভবিষ্যৎ নিয়ে একটি বিস্তৃত আলোচনা।",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/gini-coefficient-en.html",
+    "description": "A clear guide to the Lorenz curve and Gini coefficient: how they summarize the distribution of income, and what their limits are.",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/gini-coefficient.html",
+    "description": "লরেঞ্জ বক্ররেখা ও জিনি সহগ দিয়ে আয়-বণ্টনের বৈষম্য কীভাবে বোঝা যায়—সহজ ভাষায়, উদাহরণ ও সীমাবদ্ধতাসহ।",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "An Evidence-Free Counter-Narrative in the Name of Exposing Propaganda",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/propaganda-as-a-counter-narrative-en.html",
+    "description": "Funding and partnership deserve scrutiny, but they do not by themselves prove a report true or false.",
+    "date": "2026-11-28"
+  },
+  {
+    "title": "প্রোপাগান্ডা উন্মোচনের নামে প্রমাণহীন পাল্টা-বয়ান",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/propaganda-as-a-counter-narrative.html",
+    "description": "সন্দেহ জরুরি, কিন্তু অর্থায়ন বা অংশীদারত্ব একা কোনো প্রতিবেদনকে সত্য বা মিথ্যা প্রমাণ করে না।",
+    "date": "2026-11-28"
   },
   {
     "title": "শ্রমিকের ঘাম, মালিকের মুনাফা: ১৭ হাজারে জীবন চলে না",
@@ -1036,6 +1558,66 @@
     "original_url": "https://thecommonswire.com/reporting/dubai-generation-shaper-en.html"
   },
   {
+    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-future-en.html",
+    "description": "What do AI mathematics claims mean for proof checking, research culture, education and human understanding? An accessible adaptation of a Nature feature for Bangla and English readers.",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-future.html",
+    "description": "এআইয়ের গণিত-সমাধানের দাবিগুলো কীভাবে যাচাই হচ্ছে, আর এই দ্রুত পরিবর্তন গবেষণা, গণিতশিক্ষা ও মানুষের বোঝার জন্য কী প্রশ্ন তুলছে? Nature-এর প্রতিবেদন অবলম্বনে বাংলা ভাবানুবাদ।",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "Islam in Bengal: folk traditions, literature, and nineteenth-century reform",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/bengali-islam-reform-and-local-culture-en.html",
+    "description": "A sourced historical account of Islamization in Bengal, local religious and literary traditions, and nineteenth-century reform movements.",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "বাংলার ইসলাম: লোকায়ত ঐতিহ্য, সাহিত্য ও উনিশ শতকের সংস্কার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/bengali-islam-reform-and-local-culture.html",
+    "description": "বাংলায় ইসলামের বিস্তার, স্থানীয় ধর্মীয়-সাংস্কৃতিক রূপ, বাংলা মুসলিম সাহিত্য এবং উনিশ শতকের সংস্কার আন্দোলনের ইতিহাস ও বিতর্ক।",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "Burkina Faso’s Technology Academy: An Anticolonial Ambition Meets the Test of Development",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/burkina-faso-technology-academy-en.html",
+    "description": "Local expertise, technological dependence, and public accountability are at the heart of the political questions surrounding the new academy.",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "বুরকিনা ফাসোর প্রযুক্তি একাডেমি: উপনিবেশবিরোধী আকাঙ্ক্ষা থেকে উন্নয়নের বাস্তব পরীক্ষা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/burkina-faso-technology-academy.html",
+    "description": "স্থানীয় দক্ষতা, প্রযুক্তিগত নির্ভরতা এবং জনগণের কাছে উন্নয়নের জবাবদিহি—একটি নতুন একাডেমিকে ঘিরে রাজনৈতিক প্রশ্ন।",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "“Islam made us Bengali”: a historical fact-check",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/islam-bengali-identity-factcheck-en.html",
+    "description": "A historical fact-check of the claim that Islam made Bengalis Bengali, examining the long histories of Bangla, Islamization, and Bengali Muslim identity.",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "“ইসলাম আমাদেরকে বাঙালি বানাইছে”—উক্তিটির ঐতিহাসিক তথ্যযাচাই",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/islam-bengali-identity-factcheck.html",
+    "description": "“ইসলাম আমাদেরকে বাঙালি বানাইছে”—উক্তিটির ঐতিহাসিক তাৎপর্য ও সীমা যাচাই: বাংলার ভাষা, ইসলামায়ন এবং বাঙালি মুসলমান পরিচয়ের দীর্ঘ ইতিহাস।",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "A History of Number Theory: From Prime Numbers to Digital Signatures",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/number-theory-en.html",
+    "description": "From Babylonian mathematics and Euclid’s proof to Ramanujan, digital signatures and the error correction in QR codes.",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "সংখ্যাতত্ত্বের ইতিহাস: মৌলিক সংখ্যা থেকে ডিজিটাল স্বাক্ষর",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/number-theory.html",
+    "description": "ব্যাবিলনের মাটির ফলক, ইউক্লিডের প্রমাণ ও রামানুজনের গবেষণা থেকে ডিজিটাল স্বাক্ষর এবং কিউআর কোডে সংখ্যাতত্ত্বের প্রয়োগ।",
+    "date": "2026-11-24"
+  },
+  {
     "title": "Garment Wages: Limits of CPD’s Estimate and the Case for Tk 30,000",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/cpd-rmg-wage-proposal-review-en.html",
     "description": "A review of CPD’s wage range, its assumptions, and the Dhaka living-wage benchmark.",
@@ -1045,6 +1627,18 @@
     "title": "পোশাকশ্রমিকের মজুরি: CPD-র হিসাবের সীমা ও ৩০,০০০ টাকার পক্ষে যুক্তি",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/cpd-rmg-wage-proposal-review.html",
     "description": "CPD-র মজুরি-পরিসরকে তথ্য, অনুমান ও Dhaka living-wage benchmark-এর সঙ্গে মিলিয়ে দেখা।",
+    "date": "2026-11-23"
+  },
+  {
+    "title": "Does the Qur’an Command Killing Nonbelievers?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/quran-9-5-context-en.html",
+    "description": "A source-based review of Qur’an 9:5, its historical setting, and the diversity of interpretation.",
+    "date": "2026-11-23"
+  },
+  {
+    "title": "কুরআন কি অবিশ্বাসীদের হত্যা করতে বলে?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/quran-9-5-context.html",
+    "description": "সূরা তাওবা ৯:৫, যুদ্ধের ঐতিহাসিক প্রেক্ষাপট এবং ব্যাখ্যার বহুস্বর নিয়ে একটি উৎসনির্ভর পর্যালোচনা।",
     "date": "2026-11-23"
   },
   {
@@ -1088,13 +1682,19 @@
     "original_url": "https://thecommonswire.com/editorial/act-bangladesh-garment-wage-statement-en.html"
   },
   {
+    "title": "শিল্প–একাডেমিয়া সহযোগিতা: জনস্বার্থ, জবাবদিহি ও বাস্তব সমাধান",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/industry-academia-social-democratic.html",
+    "description": "সহযোগিতা হোক, কিন্তু বিশ্ববিদ্যালয়ের স্বায়ত্তশাসন, শিক্ষার্থীর অধিকার ও জনস্বার্থের শর্তে।",
+    "date": "2026-11-22"
+  },
+  {
     "title": "Bangladesh’s 11 Sector Reform Commission Reports and PDFs",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-11-reform-commission-reports-en.html",
     "description": "A source list of Bangladesh government reports and PDF downloads from the 11 sectoral reform commissions.",
     "date": "2026-11-13"
   },
   {
-    "title": "বাংলাদেশের ১১টি সংস্কার কমিশনের প্রতিবেদন ও PDF",
+    "title": "বাংলাদেশের ১১টি খাতভিত্তিক সংস্কার কমিশনের প্রতিবেদন ও PDF",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-11-reform-commission-reports.html",
     "description": "বাংলাদেশ সরকারের ১১টি খাতভিত্তিক সংস্কার কমিশনের মূল প্রতিবেদন, খণ্ড ও সরকারি PDF ডাউনলোডের উৎস-তালিকা।",
     "date": "2026-11-13"
@@ -1112,13 +1712,27 @@
     "date": "2026-11-13"
   },
   {
+    "title": "Bangladesh’s International Crimes Tribunal: History and Controversy",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-crimes-tribunal-bangladesh-en.html",
+    "description": "A balanced account of accountability for 1971 atrocities, fair-trial debates, political polarization, and the Tribunal’s evolving jurisdiction.",
+    "date": "2026-11-12"
+  },
+  {
+    "title": "বাংলাদেশের আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল: ইতিহাস ও বিতর্ক",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-crimes-tribunal-bangladesh.html",
+    "description": "১৯৭১-এর অপরাধের বিচার, ন্যায্য বিচার, রাজনৈতিক স্বাধীনতা, পশ্চাৎপ্রযোজ্য আইন ও নির্বাচিত বিচারের বিতর্ক নিয়ে ভারসাম্যপূর্ণ আলোচনা।",
+    "date": "2026-11-12"
+  },
+  {
     "title": "A Social Democratic AI Policy for Bangladesh",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/social-democratic-ai-policy-bangladesh-en.html",
+    "description": "Artificial intelligence can raise output, improve access to services, and help workers perform unfamiliar tasks. Its deployment can also change hiring…",
     "date": "2026-11-09"
   },
   {
     "title": "বাংলাদেশের জন্য সামাজিক গণতান্ত্রিক এআই নীতি",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/social-democratic-ai-policy-bangladesh.html",
+    "description": "কৃত্রিম বুদ্ধিমত্তা কাজে লাগিয়ে বাংলাদেশ কীভাবে উৎপাদনশীলতা ও সরকারি সেবার মান বাড়াতে পারে, সেই সঙ্গে চাকরি, আয় ও জরুরি সেবা নিয়ে স্বয়ংক্রিয় সিদ্ধান্তের…",
     "date": "2026-11-09"
   },
   {
@@ -1158,9 +1772,21 @@
     "date": "2026-11-03"
   },
   {
+    "title": "যে গানে জীবন ও ইতিহাস কথা বলে: সাধক হালিম বয়াতির প্রতি শ্রদ্ধা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/abdul-halim-boyati.html",
+    "description": "আবদুল হালিম বয়াতির গান, জারি ও বিচার গানের উত্তরাধিকার, সারিন্দা এবং স্মৃতি সংরক্ষণের আহ্বান।",
+    "date": "2026-11-01"
+  },
+  {
     "title": "Medical Education and Patient Safety in Bangladesh",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/medical-education-patient-safety-en.html",
     "description": "Evidence-informed analysis of medical education, patient safety and financial, psychological and health-system consequences in Bangladesh.",
+    "date": "2026-11-01"
+  },
+  {
+    "title": "চিকিৎসাশিক্ষার মান ও রোগীর নিরাপত্তা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/medical-education-patient-safety.html",
+    "description": "বাংলাদেশে চিকিৎসাশিক্ষা, রোগীর নিরাপত্তা এবং আর্থিক, মানসিক ও রাষ্ট্রীয় ক্ষতির প্রমাণভিত্তিক পর্যালোচনা।",
     "date": "2026-11-01"
   },
   {
@@ -1172,6 +1798,24 @@
     "original_url": "https://hkikramul.github.io/bijnan-parishad/dance-depression.html"
   },
   {
+    "title": "Federico Faggin-এর Irreducible : চেতনা কি গণনায় সম্পূর্ণ ধরা যায়?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/federico-faggin-irreducible.html",
+    "description": "একটি কম্পিউটার লাল রং শনাক্ত করতে পারে। কিন্তু তার কাছে লাল রং দেখার কোনো অনুভূতি আছে কি? একটি মডেল ব্যথার বর্ণনা লিখতে পারে। কিন্তু তার নিজের কি ব্যথা…",
+    "date": "2026-10-29"
+  },
+  {
+    "title": "সমাজতান্ত্রিক দলের কাঠামো: ক্ষমতা, প্রতিনিধিত্ব ও গণতান্ত্রিক জবাবদিহি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/socialist-party-structure.html",
+    "description": "পূর্ববঙ্গ বিজ্ঞান পরিষদ · কথোপকথন থেকে বিস্তৃত, AI-সহায়তায় প্রস্তুত · ২৪ অক্টোবর ২০২৬",
+    "date": "2026-10-24"
+  },
+  {
+    "title": "ট্যাটু থেকে মতপ্রকাশ: ধর্মীয় বিধান, রাষ্ট্রের আইন ও স্বাধীনতার সীমা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/religion-law-free-speech.html",
+    "description": "পূর্ববঙ্গ বিজ্ঞান পরিষদ · কথোপকথন থেকে সম্পাদিত, AI-সহায়তায় প্রস্তুত · ২৩ অক্টোবর ২০২৬",
+    "date": "2026-10-23"
+  },
+  {
     "title": "জন ন্যাশ: ভাবনার সাহস, আর পাশে থাকার শক্তি",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/personal/john-nash-inspiration.html",
     "description": "জন ফোর্বস ন্যাশ জুনিয়রের গবেষণা, জীবনের নানা বাঁক এবং তাঁর গল্প থেকে শেখার কিছু কথা।",
@@ -1180,14 +1824,10 @@
     "original_url": "https://hkikramul.github.io/writing/john-nash-inspiration.html"
   },
   {
-    "title": "The Spirit of 1971: Class, Labour and the Politics of Memory",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-chetona-class-labour-memory-en.html",
-    "description": "Was the aspiration of 1971 secular, religious or linguistic? Asked through land, jute, wages and power, the question shows a class alliance and its unkept promise, along with the question of India’s interests, the politics of erasing collaboration, and why some freedom fighters now cross to the other camp."
-  },
-  {
-    "title": "মুক্তিযুদ্ধের চেতনা: শ্রেণি, শ্রম ও স্মৃতির রাজনীতি",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-chetona-class-labour-memory.html",
-    "description": "১৯৭১-এর আকাঙ্ক্ষা কি সেক্যুলার, ধর্মীয় নাকি ভাষাগত ছিল? প্রশ্নটা জমি, পাট, মজুরি আর ক্ষমতা থেকে ধরলে দেখা যায় একটা শ্রেণিজোট ও তার অপূর্ণ প্রতিশ্রুতি; সঙ্গে ভারতের স্বার্থের প্রশ্ন, সহযোগিতার ইতিহাস মুছে ফেলার রাজনীতি, আর কেন আজ কোনো কোনো মুক্তিযোদ্ধা অন্য শিবিরে যান।"
+    "title": "মাতৃত্ব, কামনা ও বাজার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/body-autonomy.html",
+    "description": "মাতৃত্ব, পোশাক, যৌনতা ও বাজারের চাপের মধ্যে নারীর নিজের শরীর নিয়ে সিদ্ধান্তের স্বাধীনতা। বাধন অধিকারীর লেখার সম্পাদিত সংস্করণ।",
+    "date": "2026-10-13"
   },
   {
     "title": "1971: Bengali and non-Bengali civilians",
@@ -1200,107 +1840,14 @@
     "description": "যুদ্ধের আগে, যুদ্ধের সময় ও পরে হত্যা, নির্যাতন, বাস্তুচ্যুতি এবং আন্তর্জাতিক আইনের আলোকে একটি প্রমাণভিত্তিক পর্যালোচনা।"
   },
   {
-    "title": "The Killing of Intellectuals, 1971: Where the Evidence of Responsibility Lies, and Where It Stops",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-intellectual-killings-evidence-en.html",
-    "description": "A US consular telegram, Pakistan's Hamoodur Rahman Commission, the foreign press of 1971–72 and court judgments, read side by side: how far the responsibility of the Pakistan Army and Al-Badr is established, and where the evidence stops."
-  },
-  {
-    "title": "বুদ্ধিজীবী হত্যা, ১৯৭১: দায়ের প্রমাণ কোথায় আছে, কোথায় নেই",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-intellectual-killings-evidence.html",
-    "description": "মার্কিন কূটনৈতিক টেলিগ্রাম, পাকিস্তানের হামুদুর রহমান কমিশন, ১৯৭১–৭২-এর বিদেশি সংবাদপত্র আর আদালতের রায় পাশাপাশি রেখে দেখা: পাকিস্তানি সেনাবাহিনী ও আলবদরের দায় কতটা প্রতিষ্ঠিত, আর কোথায় প্রমাণ থেমে যায়।"
-  },
-  {
-    "title": "Whose Polyphony? 1971, Memory Laws and Naeem Mohaiemen’s Warning",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-memory-law-polyphony-en.html",
-    "description": "A response to Naeem Mohaiemen’s 2016 essay against a 1971 ‘distortion’ law: what came true, where its evidence slips, and whose voices are still missing."
-  },
-  {
-    "title": "কার বহুস্বর? ১৯৭১, স্মৃতি-আইন ও নাঈম মোহায়েমেনের সতর্কবার্তা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-memory-law-polyphony.html",
-    "description": "মুক্তিযুদ্ধের ইতিহাস ‘বিকৃতি’ রোধ আইনের বিরুদ্ধে নাঈম মোহায়েমেনের ২০১৬ সালের প্রবন্ধের জবাব: কী সত্যি হলো, প্রমাণে কোথায় ফাঁক, আর কাদের কণ্ঠ এখনো অনুপস্থিত।"
-  },
-  {
-    "title": "Great-Power Politics Behind 1971: Nixon and Kissinger’s Private Conversation",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-nixon-kissinger-may-26-en.html",
-    "description": "The complete published May 26, 1971 transcript and editorial analysis."
-  },
-  {
-    "title": "একাত্তরের নেপথ্যে পরাশক্তির রাজনীতি: নিক্সন–কিসিঞ্জারের গোপন কথোপকথন",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-nixon-kissinger-may-26.html",
-    "description": "২৬ মে ১৯৭১-এর মার্কিন সরকারি প্রতিলিপির সম্পূর্ণ বাংলা অনুবাদ ও সম্পাদকীয় বিশ্লেষণ।"
-  },
-  {
-    "title": "Secularism from Above: 1971, Neeti Nair and Why 1972 Could Not Hold",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-secularism-from-above-en.html",
-    "description": "A response to Neeti Nair’s essay on 1971 and secularism: what her archive gets right, where it slips, and why the 1972 settlement came apart so quickly."
-  },
-  {
-    "title": "ওপর থেকে ধর্মনিরপেক্ষতা: ১৯৭১, নীতি নায়ার এবং কেন ১৯৭২ টিকল না",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-secularism-from-above.html",
-    "description": "১৯৭১ ও ধর্মনিরপেক্ষতা নিয়ে নীতি নায়ারের প্রবন্ধের জবাব: তাঁর দলিল কী ঠিক দেখায়, কোথায় ভুল আছে, আর কেন ১৯৭২-এর বন্দোবস্ত এত দ্রুত ভেঙে পড়ল।"
-  },
-  {
-    "title": "Shalutikar | 1971: Our Identity",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-shalutikar-en.html"
-  },
-  {
-    "title": "শালুটিকর | ১৯৭১: আমাদের আত্মপরিচয়",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-shalutikar.html"
-  },
-  {
-    "title": "An Apology That Was Not the State’s: The 1996 Letter, 1971 Memory, and Accountability",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-waf-apology-accountability-en.html",
-    "description": "Why a women’s organisation’s historic acknowledgment matters, and why it cannot replace state accountability, justice, or survivors’ rights."
-  },
-  {
-    "title": "যে ক্ষমাপ্রার্থনা রাষ্ট্রের নয়: ১৯৯৬-এর চিঠি, ১৯৭১-এর স্মৃতি ও জবাবদিহি",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-waf-apology-accountability.html",
-    "description": "একটি নারী সংগঠনের ঐতিহাসিক স্বীকারোক্তি কেন গুরুত্বপূর্ণ—এবং কেন তা রাষ্ট্রীয় দায়স্বীকার, ন্যায়বিচার ও বেঁচে থাকা মানুষের অধিকারের বিকল্প নয়।"
-  },
-  {
-    "title": "যে গানে জীবন ও ইতিহাস কথা বলে: সাধক হালিম বয়াতির প্রতি শ্রদ্ধা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/abdul-halim-boyati.html",
-    "description": "আবদুল হালিম বয়াতির গান, জারি ও বিচার গানের উত্তরাধিকার, সারিন্দা এবং স্মৃতি সংরক্ষণের আহ্বান।"
-  },
-  {
     "title": "Calendars Are a Measure of State Capacity: Coordinating University and Recruitment Exams",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/academic-calendar-exam-coordination-en.html",
     "description": "Academic calendars, university admissions and public recruitment exams in Bangladesh need reliable advance notice and coordination. Lessons from Bangladesh, India, South Korea and the United States."
   },
   {
-    "title": "ক্যালেন্ডারও রাষ্ট্রীয় সক্ষমতা: বিশ্ববিদ্যালয় ও চাকরির পরীক্ষায় সমন্বয়",
+    "title": "ক্যালেন্ডারও রাষ্ট্রীয় সক্ষমতা: বিশ্ববিদ্যালয় ও চাকরির পরীক্ষায় সমন্বয়ের প্রশ্ন",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/academic-calendar-exam-coordination.html",
     "description": "বিশ্ববিদ্যালয়ের একাডেমিক ক্যালেন্ডার, ভর্তি পরীক্ষা ও সরকারি চাকরির পরীক্ষায় সমন্বয়হীনতা সময়-অর্থ নষ্ট করে। বাংলাদেশ, ভারত, দক্ষিণ কোরিয়া ও যুক্তরাষ্ট্রের উদাহরণে সংস্কারের প্রস্তাব।"
-  },
-  {
-    "title": "Is the Internet Becoming an Echo of Itself?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-content-feedback-loop-en.html",
-    "description": "How the flood of AI-generated content could affect future training data, scientific reliability and human creativity—and what readers, publishers and AI developers can do."
-  },
-  {
-    "title": "ইন্টারনেট কি নিজেরই প্রতিধ্বনি হয়ে উঠছে?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-content-feedback-loop.html",
-    "description": "এআই-তৈরি কনটেন্টের ভিড়, ভবিষ্যৎ মডেলের প্রশিক্ষণ, বিজ্ঞানের নির্ভরযোগ্যতা এবং মানবিক সৃজনশীলতা রক্ষায় কী করা যায়—সহজ ভাষায় ব্যাখ্যা।"
-  },
-  {
-    "title": "AI and Mathematics: Knowledge, Labour and Human Freedom",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-dialectical-materialism-en.html",
-    "description": "A broad discussion of mathematical proof, AI, labour, ownership and the future of knowledge infrastructure in Bangladesh."
-  },
-  {
-    "title": "এআই ও গণিত: জ্ঞান, শ্রম ও মানুষের স্বাধীনতা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-dialectical-materialism.html",
-    "description": "গণিতের প্রমাণ, এআই, শ্রম, মালিকানা ও বাংলাদেশের জ্ঞান-প্রযুক্তির ভবিষ্যৎ নিয়ে একটি বিস্তৃত আলোচনা।"
-  },
-  {
-    "title": "Is AI Taking Over Mathematics? Faster Discovery and the Human Question",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-future-en.html",
-    "description": "What do AI mathematics claims mean for proof checking, research culture, education and human understanding? An accessible adaptation of a Nature feature for Bangla and English readers."
-  },
-  {
-    "title": "গণিতের ভবিষ্যৎ কি এআইয়ের হাতে? আবিষ্কারের গতি ও মানুষের বোঝার প্রশ্ন",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-future.html",
-    "description": "এআইয়ের গণিত-সমাধানের দাবিগুলো কীভাবে যাচাই হচ্ছে, আর এই দ্রুত পরিবর্তন গবেষণা, গণিতশিক্ষা ও মানুষের বোঝার জন্য কী প্রশ্ন তুলছে? Nature-এর প্রতিবেদন অবলম্বনে বাংলা ভাবানুবাদ।"
   },
   {
     "title": "How AI Models Work: A Statistical Perspective",
@@ -1348,12 +1895,7 @@
     "description": "বাংলাদেশের নিবন্ধিত জিআই মিষ্টি ও মিষ্টান্নের সঠিক তালিকা, আঞ্চলিক পরিচয় এবং কারিগরদের জীবিকার প্রশ্ন।"
   },
   {
-    "title": "Before Plassey: How the East India Company Began Taking Land in Bengal",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/before-plassey-company-land-bengal-en.html",
-    "description": "An English summary of John Marriott's essay on the Company's zamindari rights in Sutanuti, Calcutta and Govindapur, with East Bengal Renaissance's own reading of what they meant for the people of the delta."
-  },
-  {
-    "title": "পলাশীর আগে বাংলায় ইস্ট ইন্ডিয়া কোম্পানির জমি দখলের শুরু",
+    "title": "পলাশীর আগেই: বাংলায় ইস্ট ইন্ডিয়া কোম্পানির জমি দখলের শুরু",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/before-plassey-company-land-bengal.html",
     "description": "জন ম্যারিয়টের প্রবন্ধের ভাবানুবাদ: সুতানুটি, কলকাতা ও গোবিন্দপুরে কোম্পানির জমিদারি অধিকার কীভাবে বাণিজ্যিক উপস্থিতিকে ঔপনিবেশিক ভূখণ্ড ক্ষমতার দিকে এগিয়ে দেয়।"
   },
@@ -1368,31 +1910,6 @@
     "description": "ভিক্ষার ধর্মীয় অর্থ, জীবিকার বাস্তবতা এবং ঔপনিবেশিক আইনে দারিদ্র্যকে শ্রেণিবদ্ধ করার ইতিহাস।"
   },
   {
-    "title": "Islam in Bengal: Folk Traditions, Literature, and Nineteenth-Century Reform",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/bengali-islam-reform-and-local-culture-en.html",
-    "description": "A sourced historical account of Islamization in Bengal, local religious and literary traditions, and nineteenth-century reform movements."
-  },
-  {
-    "title": "বাংলার ইসলাম: লোকায়ত ঐতিহ্য, সাহিত্য ও উনিশ শতকের সংস্কার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/bengali-islam-reform-and-local-culture.html",
-    "description": "বাংলায় ইসলামের বিস্তার, স্থানীয় ধর্মীয়-সাংস্কৃতিক রূপ, বাংলা মুসলিম সাহিত্য এবং উনিশ শতকের সংস্কার আন্দোলনের ইতিহাস ও বিতর্ক।"
-  },
-  {
-    "title": "মাতৃত্ব, কামনা ও বাজার: নিজের শরীর নিয়ে নারীর সিদ্ধান্ত",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/body-autonomy.html",
-    "description": "মাতৃত্ব, পোশাক, যৌনতা ও বাজারের চাপের মধ্যে নারীর নিজের শরীর নিয়ে সিদ্ধান্তের স্বাধীনতা। বাধন অধিকারীর লেখার সম্পাদিত সংস্করণ।"
-  },
-  {
-    "title": "Burkina Faso’s Technology Academy: An Anticolonial Ambition Meets the Test of Development",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/burkina-faso-technology-academy-en.html",
-    "description": "Local expertise, technological dependence, and public accountability are at the heart of the political questions surrounding the new academy."
-  },
-  {
-    "title": "বুরকিনা ফাসোর প্রযুক্তি একাডেমি: উপনিবেশবিরোধী আকাঙ্ক্ষা থেকে উন্নয়নের বাস্তব পরীক্ষা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/burkina-faso-technology-academy.html",
-    "description": "স্থানীয় দক্ষতা, প্রযুক্তিগত নির্ভরতা এবং জনগণের কাছে উন্নয়নের জবাবদিহি—একটি নতুন একাডেমিকে ঘিরে রাজনৈতিক প্রশ্ন।"
-  },
-  {
     "title": "Can the Subaltern Woman Speak?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/can-the-subaltern-woman-speak-en.html",
     "description": "An original philosophical essay on labour, representation and listening, engaging Spivak, Marx, Vogel, Fraser, Fricker and Mohanty."
@@ -1403,28 +1920,8 @@
     "description": "স্পিভাক, মার্কসবাদী নারীবাদ ও নারীবাদী জ্ঞানতত্ত্বের আলোকে শ্রম, প্রতিনিধিত্ব ও শোনার রাজনীতি।"
   },
   {
-    "title": "Origins of the Chittagong Hill Tracts Crisis: A History of Land, State and Ethnic Identity",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/cht-crisis-land-state-identity-en.html",
-    "description": "A historical analysis of land, livelihoods, decision-making power and the distribution of gains and costs in development projects."
-  },
-  {
-    "title": "পার্বত্য চট্টগ্রামের সংকটের উৎস: ভূমি, রাষ্ট্র ও জাতিগত পরিচয়ের ইতিহাস",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/cht-crisis-land-state-identity.html",
-    "description": "কাপ্তাই বাঁধ ও পরবর্তী উন্নয়ন প্রকল্পে ভূমি, জীবিকা, সিদ্ধান্তক্ষমতা এবং লাভ-ক্ষতির বণ্টনের ইতিহাসভিত্তিক বিশ্লেষণ।"
-  },
-  {
     "title": "জাতীয় সংগীত ও সংবিধান",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/civic-library.html"
-  },
-  {
-    "title": "Bangladesh’s Constitution and Indigenous Identity: Citizenship, Recognition and Rights",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/constitution-indigenous-identity-bangladesh-en.html",
-    "description": "An explainer on Articles 6, 8(2) and 23A, the 2019 government list and the relationship between constitutional language and UNDRIP."
-  },
-  {
-    "title": "বাংলাদেশের সংবিধান ও আদিবাসী পরিচয়: নাগরিকত্ব, স্বীকৃতি ও অধিকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/constitution-indigenous-identity-bangladesh.html",
-    "description": "সংবিধানের ৬, ৮(২) ও ২৩ক অনুচ্ছেদ, ২০১৯ সালের সরকারি তালিকা এবং UNDRIP-এর সঙ্গে তুলনায় পরিচয় ও স্বীকৃতির প্রশ্ন।"
   },
   {
     "title": "From Colonial Constitutions to Bangladesh",
@@ -1435,36 +1932,6 @@
     "title": "উপনিবেশিক সংবিধান থেকে বাংলাদেশ",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/constitutional-history-book.html",
     "description": "ক্ষমতা, প্রতিনিধিত্ব ও রাষ্ট্রগঠনের ইতিহাস নিয়ে একটি প্রস্তাবিত গবেষণাধর্মী বই।"
-  },
-  {
-    "title": "Whose Crisis? Owners, Workers and Bangladesh's Cost-of-Living Squeeze",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/crisis-owners-workers-bangladesh-en.html",
-    "description": "In forty years the garment minimum wage rose 27 times in taka but its buying power only about doubled. Official and research data show how costs rose step by step while income did not, and who is paying for the crisis."
-  },
-  {
-    "title": "সংকট কার? মালিক আর শ্রমিকের বাংলাদেশ",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/crisis-owners-workers-bangladesh.html",
-    "description": "৪০ বছরে গার্মেন্টস শ্রমিকের মজুরি টাকার অঙ্কে ২৭ গুণ বেড়েছে, কেনার ক্ষমতা মাত্র দ্বিগুণের মতো। সরকারি ও গবেষণার তথ্য দিয়ে দেখা: খরচ কীভাবে ধাপে ধাপে বেড়েছে, আয় বাড়েনি, আর সংকটের বিল কে দিচ্ছে।"
-  },
-  {
-    "title": "Cultural History of East Bengal",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/cultural-history-east-bengal-en.html",
-    "description": "A developing East Bengal Renaissance archive on language, knowledge, art, religion, memory, everyday life and changing livelihoods."
-  },
-  {
-    "title": "পূর্ববঙ্গের সাংস্কৃতিক ইতিহাস",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/cultural-history-east-bengal.html",
-    "description": "ভাষা, জ্ঞান, শিল্প, ধর্ম, স্মৃতি, দৈনন্দিন জীবন ও জীবিকার পরিবর্তন নিয়ে পূর্ববঙ্গ নবজাগরণের বিকাশমান সাংস্কৃতিক ইতিহাস-আর্কাইভ।"
-  },
-  {
-    "title": "Is Data Reshaping Capitalism Like the Industrial Revolution?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/data-capital-ai-capitalism-en.html",
-    "description": "Understanding data and AI as productive forces means examining ownership, labour and who captures the gains."
-  },
-  {
-    "title": "ডাটা কি শিল্পবিপ্লবের মতো পুঁজিবাদকে বদলাচ্ছে?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/data-capital-ai-capitalism.html",
-    "description": "ডাটা ও AI-কে নতুন উৎপাদন-উপকরণ হিসেবে বুঝতে হলে মালিকানা, শ্রম ও লাভের বণ্টনের সম্পর্কও দেখতে হবে।"
   },
   {
     "title": "Development Loans, Policy Space and Bangladesh’s AI Proposal",
@@ -1487,59 +1954,24 @@
     "description": "ঐতিহ্য, জিনোম গবেষণা ও কারিগরের দক্ষতা। লেখা, তথ্য অনুসন্ধান ও সম্পাদনা: সম্পাদকীয় ডেস্ক।"
   },
   {
-    "title": "Editorial desk | East Bengal Renaissance",
+    "title": "Editorial desk",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/editor-en.html",
     "description": "The editorial desk of an independent, volunteer-run publication."
   },
   {
-    "title": "Editorial Policy",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/editorial-policy-en.html",
-    "description": "How East Bengal Renaissance and its sister publications commission, review, source, correct and label their work, based on COPE’s core practices."
+    "title": "Alleged extrajudicial killings by state security forces in Bangladesh: Data tracker",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/extrajudicial-killings-tracker-en.html",
+    "description": "Annual documented allegations of extrajudicial killings since 2001 and a separate series of recent deaths involving law enforcement."
   },
   {
-    "title": "সম্পাদকীয় নীতিমালা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/editorial-policy.html",
-    "description": "পূর্ববঙ্গ নবজাগরণ ও এর সহযোগী প্রকাশনাগুলো কীভাবে লেখা নির্বাচন, পর্যালোচনা, সূত্র যাচাই, সংশোধন ও শ্রেণিচিহ্নিত করে: COPE-এর মূলনীতির ভিত্তিতে।"
-  },
-  {
-    "title": "Understanding, resisting and reducing the social base of fascism",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/fascism-bangladesh-en.html",
-    "description": "A practical guide to recognizing fascist politics, defending democratic rights and building sustainable, people-centred resistance in Bangladesh."
-  },
-  {
-    "title": "ফ্যাসিবাদকে বোঝা, ঠেকানো ও তার সামাজিক ভিত্তি সংকুচিত করা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/fascism-bangladesh.html",
-    "description": "বাংলাদেশে ফ্যাসিবাদী প্রবণতা বোঝা, গণতান্ত্রিক অধিকার রক্ষা এবং টেকসই জনভিত্তিক প্রতিরোধের সাধারণ পাঠ।"
-  },
-  {
-    "title": "Fascist Tendencies in Bangladesh’s Party Politics: Ideology, Constitutions, and Practice Across Right and Left",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/fascism-party-politics-bangladesh-en.html",
-    "description": "A comparative, evidence-based assessment of fascist and authoritarian tendencies across Bangladesh’s right- and left-wing parties, examining ideology, constitutions and political practice."
-  },
-  {
-    "title": "বাংলাদেশের দলীয় রাজনীতিতে ফ্যাসিবাদী প্রবণতা: ডান-বাম দলগুলোর চিন্তা, গঠনতন্ত্র ও কার্যক্রম",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/fascism-party-politics-bangladesh.html",
-    "description": "বাংলাদেশের ডান ও বাম দলগুলোর ঘোষিত আদর্শ, গঠনতন্ত্র ও বাস্তব কার্যক্রম একই মানদণ্ডে পরীক্ষা করে ফ্যাসিবাদী ও কর্তৃত্ববাদী প্রবণতার প্রমাণভিত্তিক মূল্যায়ন।"
-  },
-  {
-    "title": "Federico Faggin — Irreducible: বিস্তারিত পাঠসহায়িকা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/federico-faggin-irreducible.html",
-    "description": "Federico Faggin-এর Irreducible: চেতনা, কোয়ান্টাম তথ্য, AI ও স্বাধীন ইচ্ছা নিয়ে বিস্তারিত বাংলা পাঠসহায়িকা ও সমালোচনামূলক প্রশ্ন।"
+    "title": "বাংলাদেশে রাষ্ট্রীয় বাহিনীর বিরুদ্ধে বিচারবহির্ভূত হত্যার অভিযোগ: ডেটা ট্র্যাকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/extrajudicial-killings-tracker.html",
+    "description": "২০০১ থেকে বিচারবহির্ভূত হত্যার নথিভুক্ত অভিযোগ ও সাম্প্রতিক রাষ্ট্রীয় বাহিনী-সংশ্লিষ্ট মৃত্যু: পৃথক উৎসের ইন্টার‌্যাক্টিভ গ্রাফ।"
   },
   {
     "title": "চলচ্চিত্র ও তথ্যচিত্র",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/films.html",
     "description": "সহজ বাংলায় পরিসংখ্যান, গবেষণা, ইতিহাস, সমাজ ও বই নিয়ে শিখুন। সঙ্গে থাকছে গ্রাফ, উদাহরণ ও বিনামূল্যের গবেষণার টুল।"
-  },
-  {
-    "title": "How Do We Measure Income Inequality?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/gini-coefficient-en.html",
-    "description": "A clear guide to the Lorenz curve and Gini coefficient: how they summarize the distribution of income, and what their limits are."
-  },
-  {
-    "title": "আয়ের বৈষম্য কীভাবে মাপা হয়?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/gini-coefficient.html",
-    "description": "লরেঞ্জ বক্ররেখা ও জিনি সহগ দিয়ে আয়-বণ্টনের বৈষম্য কীভাবে বোঝা যায়—সহজ ভাষায়, উদাহরণ ও সীমাবদ্ধতাসহ।"
   },
   {
     "title": "Public Health in East Bengal: Colonial Rule, Social Change and Bangladesh Today",
@@ -1550,16 +1982,6 @@
     "title": "পূর্ববঙ্গের জনস্বাস্থ্য: ঔপনিবেশিক শাসন থেকে আজকের বাংলাদেশ",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/health-history-east-bengal.html",
     "description": "পূর্ববঙ্গের জনস্বাস্থ্য-ইতিহাস: রোগ, স্যানিটেশন, দুর্ভিক্ষ, রাষ্ট্রীয় সেবা, কমিউনিটি উদ্যোগ এবং আজকের বাংলাদেশ।"
-  },
-  {
-    "title": "Reading Hinton’s AI Work: Foundations, Mathematics and Limits",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/hinton-ai-guide-en.html",
-    "description": "A plain-language guide to nine landmark AI papers by Geoffrey Hinton and collaborators, explaining the mathematics, evidence, limits and social implications."
-  },
-  {
-    "title": "হিন্টনের এআই-লেখা: ভিত্তি, গণিত ও সীমা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/hinton-ai-guide.html",
-    "description": "জিওফ্রি হিন্টন ও সহলেখকদের নয়টি গুরুত্বপূর্ণ এআই-প্রবন্ধের সহজ বাংলা পাঠসহায়িকা: গাণিতিক ধারণা, প্রমাণ, সীমা ও সামাজিক তাৎপর্য।"
   },
   {
     "title": "The Evolution of East Asian Mathematics",
@@ -1592,19 +2014,14 @@
     "description": "ইউক্লিডের প্রমাণ, বণিকের অঙ্ক, ক্যালকুলাস ও আধুনিক বিমূর্ত গণিতের ইতিহাস।"
   },
   {
-    "title": "East Bengal Renaissance | Research, Policy & Public Life",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/index-en.html",
-    "description": "A working-class, pro-people research institute and think tank: independent research, critiques and audits on the history, political economy, labour, ecology and public policy of Bangladesh and East Bengal."
+    "title": "Bangladesh Human Rights Data Tracker",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/human-rights-tracker-en.html",
+    "description": "One dashboard for documented mob lynching deaths and allegations of extrajudicial killings involving state security forces, with separate series and sources."
   },
   {
-    "title": "The Crisis of Indigenous Peoples in Bangladesh: Land, State and the History of Identity",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-crisis-bangladesh-en.html",
-    "description": "From colonial rule to the present: a research-based analysis of land, the state, ethnic identity and rights."
-  },
-  {
-    "title": "বাংলাদেশের আদিবাসী জনগোষ্ঠীর সংকট: ভূমি, রাষ্ট্র ও পরিচয়ের ইতিহাস",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-crisis-bangladesh.html",
-    "description": "ঔপনিবেশিক শাসন থেকে বর্তমান: ভূমি, রাষ্ট্র, জাতিগত পরিচয় ও অধিকার নিয়ে গবেষণাভিত্তিক বিশ্লেষণ।"
+    "title": "বাংলাদেশ মানবাধিকার ডেটা ট্র্যাকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/human-rights-tracker.html",
+    "description": "গণপিটুনিতে মৃত্যু ও রাষ্ট্রীয় বাহিনীর বিরুদ্ধে বিচারবহির্ভূত হত্যার অভিযোগের পৃথক বছরভিত্তিক তথ্য, গ্রাফ ও উৎস।"
   },
   {
     "title": "Land, Labour and State: A History of Indigenous Peoples in Present-Day Bangladesh",
@@ -1615,71 +2032,6 @@
     "title": "ভূমি, শ্রম ও রাষ্ট্র: বর্তমান বাংলাদেশের আদিবাসী জনগোষ্ঠীর ইতিহাস",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-history-book-project.html",
     "description": "প্রাক্‌-ঔপনিবেশিক সমাজ থেকে বর্তমান পর্যন্ত একটি গবেষণা-প্রস্তাব।"
-  },
-  {
-    "title": "Is Indigenous Identity a “Five-Thousand-Year Test”? History, Borders and Land in the Chittagong Hill Tracts",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-identity-first-arrival-test-en.html",
-    "description": "A historically grounded examination of Indigenous identity in the Chittagong Hill Tracts, moving beyond a single first-arrival test to consider self-identification, land, institutions, colonial borders and state policy."
-  },
-  {
-    "title": "আদিবাসী পরিচয় কি ‘পাঁচ হাজার বছরের পরীক্ষা’? পার্বত্য চট্টগ্রামে ইতিহাস, সীমানা ও ভূমির প্রশ্ন",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-identity-first-arrival-test.html",
-    "description": "পার্বত্য চট্টগ্রামে আদিবাসী পরিচয়কে ‘কে আগে এসেছিল’—এই একক পরীক্ষায় না ফেলে ইতিহাস, আত্মপরিচয়, ভূমি, প্রতিষ্ঠান, ঔপনিবেশিক সীমানা ও রাষ্ট্রীয় বসতির সম্পর্ক কীভাবে বিশ্লেষণ করা যায়।"
-  },
-  {
-    "title": "Indigenous, “Tribal” and Constitutional Politics",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-or-tribal-cht-en.html",
-    "description": "The Chittagong Hill Tracts, international standards and constitutional language in Bangladesh, India and Pakistan."
-  },
-  {
-    "title": "আদিবাসী, “উপজাতি” ও সংবিধানের রাজনীতি",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-or-tribal-cht.html",
-    "description": "পার্বত্য চট্টগ্রামের ইতিহাস, আন্তর্জাতিক মানদণ্ড এবং বাংলাদেশ, ভারত ও পাকিস্তানের সাংবিধানিক ভাষার তুলনামূলক বিশ্লেষণ।"
-  },
-  {
-    "title": "History of Indigenous Peoples in East Bengal",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-peoples-east-bengal-en.html",
-    "description": "A developing research archive on Indigenous peoples’ land, work, society, culture, political relations and historical change in East Bengal."
-  },
-  {
-    "title": "পূর্ববঙ্গের আদিবাসী জনগোষ্ঠীর ইতিহাস",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-peoples-east-bengal.html",
-    "description": "পূর্ববঙ্গের আদিবাসী জনগোষ্ঠীর ভূমি, শ্রম, সমাজ, সংস্কৃতি, রাজনৈতিক সম্পর্ক ও ঐতিহাসিক পরিবর্তন নিয়ে একটি বিকাশমান গবেষণা-আর্কাইভ।"
-  },
-  {
-    "title": "শিল্প–একাডেমিয়া সহযোগিতা: জনস্বার্থ, জবাবদিহি ও বাস্তব সমাধান",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/industry-academia-social-democratic.html",
-    "description": "সহযোগিতা হোক, কিন্তু বিশ্ববিদ্যালয়ের স্বায়ত্তশাসন, শিক্ষার্থীর অধিকার ও জনস্বার্থের শর্তে।"
-  },
-  {
-    "title": "Bangladesh’s International Crimes Tribunal: History and Controversy",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-crimes-tribunal-bangladesh-en.html",
-    "description": "A balanced account of accountability for 1971 atrocities, fair-trial debates, political polarization, and the Tribunal’s evolving jurisdiction."
-  },
-  {
-    "title": "বাংলাদেশের আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল: ইতিহাস ও বিতর্ক",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-crimes-tribunal-bangladesh.html",
-    "description": "১৯৭১-এর অপরাধের বিচার, ন্যায্য বিচার, রাজনৈতিক স্বাধীনতা, পশ্চাৎপ্রযোজ্য আইন ও নির্বাচিত বিচারের বিতর্ক নিয়ে ভারসাম্যপূর্ণ আলোচনা।"
-  },
-  {
-    "title": "Indigenous Rights in Bangladesh: ILO Standards, UNDRIP and the Identity Debate",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-indigenous-rights-bangladesh-en.html",
-    "description": "An evidence-based explainer on Indigenous identity and rights through ILO Conventions 107 and 169, UNDRIP and Bangladesh's official positions."
-  },
-  {
-    "title": "বাংলাদেশে আদিবাসী অধিকার: ILO, UNDRIP ও পরিচয়ের বিতর্ক",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-indigenous-rights-bangladesh.html",
-    "description": "ILO C107, C169, UNDRIP ও বাংলাদেশের সরকারি অবস্থানের আলোকে আদিবাসী পরিচয় ও অধিকার নিয়ে একটি প্রমাণভিত্তিক ব্যাখ্যা।"
-  },
-  {
-    "title": "Did Islam make Bengalis Bengali? A historical fact-check of a quote attributed to Farhad Mazhar",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/islam-bengali-identity-factcheck-en.html",
-    "description": "A historical fact-check of the claim that Islam made Bengalis Bengali, examining the long histories of Bangla, Islamization, and Bengali Muslim identity."
-  },
-  {
-    "title": "ইসলাম কি বাঙালি পরিচয় নির্মাণ করেছে? ফরহাদ মজহারের উক্তির ঐতিহাসিক তথ্যযাচাই",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/islam-bengali-identity-factcheck.html",
-    "description": "“ইসলাম আমাদেরকে বাঙালি বানাইছে”—উক্তিটির ঐতিহাসিক তাৎপর্য ও সীমা যাচাই: বাংলার ভাষা, ইসলামায়ন এবং বাঙালি মুসলমান পরিচয়ের দীর্ঘ ইতিহাস।"
   },
   {
     "title": "Jamaat-e-Islami in 1971: Documents, Leadership, and Historical Accountability",
@@ -1702,30 +2054,12 @@
     "description": "গোলাম আযম ও ১৯৭১ নিয়ে তিনটি বাংলা ফটোকার্ডের আর্কাইভ।"
   },
   {
-    "title": "Poisoning the Knowledge Ecosystem: Could AI Lose Its Way in Its Own Data?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/knowledge-ecosystem-ai-en.html"
-  },
-  {
-    "title": "জ্ঞানের বাস্তুতন্ত্রে বিষ: এআই কি নিজের তৈরি তথ্যেই একদিন পথ হারাবে?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/knowledge-ecosystem-ai.html"
-  },
-  {
-    "title": "Ekushey in the Delta: The 1952 Language Movement and Access to the State",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/language-movement-1952-delta-en.html",
-    "description": "The state-language question was a question of access to jobs, administration and power: the language movement from 1947 to 1956, its martyrs, the 1954 election and the question it leaves today."
-  },
-  {
-    "title": "একুশের বদ্বীপ: ১৯৫২ সালের ভাষা আন্দোলন ও রাষ্ট্রে প্রবেশাধিকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/language-movement-1952-delta.html",
-    "description": "রাষ্ট্রভাষার প্রশ্ন ছিল চাকরি, প্রশাসন ও ক্ষমতায় প্রবেশাধিকারের প্রশ্ন: ১৯৪৭ থেকে ১৯৫৬ পর্যন্ত ভাষা আন্দোলন, শহীদ, ১৯৫৪-র নির্বাচন ও আজকের প্রশ্ন।"
-  },
-  {
-    "title": "Marriage in Arabia before and after Islam",
+    "title": "Marriage in Arabia: What preceded Islam, and what changed after the prophetic mission?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/marriage-arabia-before-and-after-islam-en.html",
     "description": "A historically grounded account of marriage practices in pre-Islamic Arabia, the reforms associated with the Prophet's mission, and the limits of the evidence."
   },
   {
-    "title": "আরবে বিবাহ: ইসলামের আগে ও নবুয়তের পর",
+    "title": "আরবে বিবাহ: ইসলামের আগে কী ছিল, নবুয়তের পর কী বদলাল?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/marriage-arabia-before-and-after-islam.html",
     "description": "প্রাক-ইসলামি আরবের বিবাহরীতি, নবুয়তের পর প্রবর্তিত বিধান, এবং ঐতিহাসিক সূত্রের সীমা নিয়ে একটি প্রমাণভিত্তিক আলোচনা।"
   },
@@ -1760,21 +2094,6 @@
     "description": "বিচ্ছিন্নতা ও জোটের রাজনীতি—মার্কসবাদী ধারণা দুটির সহজ ব্যাখ্যা এবং বাংলাদেশের শ্রম ও সামাজিক আন্দোলনের প্রেক্ষিতে তাদের প্রয়োগ।"
   },
   {
-    "title": "চিকিৎসাশিক্ষার মান ও রোগীর নিরাপত্তা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/medical-education-patient-safety.html",
-    "description": "বাংলাদেশে চিকিৎসাশিক্ষা, রোগীর নিরাপত্তা এবং আর্থিক, মানসিক ও রাষ্ট্রীয় ক্ষতির প্রমাণভিত্তিক পর্যালোচনা।"
-  },
-  {
-    "title": "Our method: reading the history of the Bengal delta from below",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/method-en.html",
-    "description": "The intellectual traditions behind East Bengal Renaissance and how we apply them to the history of the Bengal delta: anticolonial thought, historical materialism, history from below and the study of hegemony."
-  },
-  {
-    "title": "আমাদের পদ্ধতি: নিচ থেকে বাংলা ব-দ্বীপের ইতিহাস পড়া",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/method.html",
-    "description": "পূর্ববঙ্গ নবজাগরণের গবেষণার পেছনের চিন্তাধারা এবং বাংলা ব-দ্বীপের ইতিহাসে আমরা কীভাবে সেগুলো প্রয়োগ করি: উপনিবেশবিরোধী চিন্তা, ঐতিহাসিক বস্তুবাদ, নিচ থেকে ইতিহাস এবং আধিপত্যের পাঠ।"
-  },
-  {
     "title": "From Plassey to Liberation: A Military History of the Indian Subcontinent, 1757–1971",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/military-history-1757-1971-en.html",
     "description": "From Plassey to Liberation: A Military History of the Indian Subcontinent, 1757–1971 — proposed historical research and book project"
@@ -1785,29 +2104,24 @@
     "description": "পলাশী থেকে মুক্তিযুদ্ধ: ভারতীয় উপমহাদেশের সামরিক ইতিহাস, ১৭৫৭–১৯৭১ — proposed historical research and book project"
   },
   {
-    "title": "Military History of the Indian Subcontinent",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/military-history-subcontinent-en.html",
-    "description": "A developing East Bengal Renaissance archive on military institutions, war, states, economies, labour, resistance and ordinary people’s experiences."
+    "title": "Philosophy & Mindful Living",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/mindful-living-en.html",
+    "description": "Philosophy and reflective living for a balance between family, wellbeing, meaningful work and a humane society."
   },
   {
-    "title": "ভারতীয় উপমহাদেশের সামরিক ইতিহাস",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/military-history-subcontinent.html",
-    "description": "সামরিক প্রতিষ্ঠান, যুদ্ধ, রাষ্ট্র, অর্থনীতি, শ্রম, প্রতিরোধ ও সাধারণ মানুষের অভিজ্ঞতা নিয়ে পূর্ববঙ্গ নবজাগরণের বিকাশমান গবেষণা-আর্কাইভ।"
+    "title": "দর্শন ও মননচর্চা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/mindful-living.html",
+    "description": "পরিবার, সুস্থতা, অর্থপূর্ণ কাজ ও মানবিক সমাজের মধ্যে ভারসাম্য নিয়ে দর্শন ও সচেতন জীবনচর্চা।"
   },
   {
-    "title": "A History of Number Theory: From Prime Numbers to Digital Signatures",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/number-theory-en.html",
-    "description": "From Babylonian mathematics and Euclid’s proof to Ramanujan, digital signatures and the error correction in QR codes."
+    "title": "Mob lynching deaths in Bangladesh: Data tracker",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/mob-lynching-tracker-en.html",
+    "description": "Interactive annual tracker of documented deaths from mob lynching in Bangladesh since 2009, with sources and methods."
   },
   {
-    "title": "সংখ্যাতত্ত্বের ইতিহাস: মৌলিক সংখ্যা থেকে ডিজিটাল স্বাক্ষর",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/number-theory.html",
-    "description": "ব্যাবিলনের মাটির ফলক, ইউক্লিডের প্রমাণ ও রামানুজনের গবেষণা থেকে ডিজিটাল স্বাক্ষর এবং কিউআর কোডে সংখ্যাতত্ত্বের প্রয়োগ।"
-  },
-  {
-    "title": "আমাদের অঙ্গীকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/our-commitment.html",
-    "description": "বাংলার বদ্বীপ, কৃষি, সমবায়, ইতিহাস, দর্শন ও জননীতি বিষয়ে গবেষণার লক্ষ্য এবং সম্পাদকীয় মান ও স্বচ্ছতার অঙ্গীকার।"
+    "title": "বাংলাদেশে গণপিটুনিতে মৃত্যু: ডেটা ট্র্যাকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/mob-lynching-tracker.html",
+    "description": "২০০৯ সাল থেকে বাংলাদেশে গণপিটুনিতে নথিভুক্ত মৃত্যুর বছরভিত্তিক তথ্য, ইন্টার‌্যাক্টিভ গ্রাফ ও উৎস।"
   },
   {
     "title": "Our Commitments",
@@ -1835,26 +2149,6 @@
     "description": "পাটের বৈদেশিক মুদ্রা থেকে সামরিক ও প্রশাসনিক পদ—পূর্ব পাকিস্তানের বঞ্চনার পরিসংখ্যান ও ইতিহাস।"
   },
   {
-    "title": "Partition Seen from the Delta: What Was Really Divided in 1947",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/partition-1947-delta-en.html",
-    "description": "Famine, Tebhaga, jute, the abolition of the zamindari and decades of migration: the 1947 Partition through the eyes of East Bengal’s people."
-  },
-  {
-    "title": "বদ্বীপ থেকে দেশভাগ: ১৯৪৭ সালে আসলে কী ভাগ হয়েছিল",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/partition-1947-delta.html",
-    "description": "দুর্ভিক্ষ, তেভাগা, পাট, জমিদারি উচ্ছেদ ও দশকব্যাপী দেশত্যাগ: পূর্ববঙ্গের মানুষের চোখে ১৯৪৭-এর দেশভাগ।"
-  },
-  {
-    "title": "From Partition to 2026: Land, Labour and the State Behind Bangladesh's Ideologies",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/partition-to-2026-ideology-class-en.html",
-    "description": "The religious partition of 1947, Pakistan's Urdu and Islam, the Awami League's Six Points, Mujibnagar's promise of equality, the ideologies of Zia, Ershad, Khaleda and Hasina, and Jamaat in 1947, 1971 and 2026: who was taking hold of land, capital and the state behind each ideology."
-  },
-  {
-    "title": "দেশভাগ থেকে ২০২৬: বাংলাদেশে মতাদর্শের পেছনে জমি, শ্রম ও রাষ্ট্র",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/partition-to-2026-ideology-class.html",
-    "description": "১৯৪৭-এর ধর্মভিত্তিক দেশভাগ, পাকিস্তানের উর্দু ও ইসলাম, আওয়ামী লীগের ছয় দফা, মুজিবনগরের সাম্যের অঙ্গীকার, জিয়া-এরশাদ-খালেদা-হাসিনার মতাদর্শ, আর জামায়াতের ১৯৪৭, ১৯৭১ ও ২০২৬: প্রতিটি মতাদর্শের পেছনে কে জমি, পুঁজি ও রাষ্ট্র দখল করছিল।"
-  },
-  {
     "title": "People Who Shaped the Land",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/people-who-shaped-the-land-en.html",
     "description": "A long-term, evidence-led public history of people, work, power, knowledge, culture and ecology in the land that is now Bangladesh."
@@ -1863,16 +2157,6 @@
     "title": "যাঁরা এই ভূখণ্ড গড়েছেন",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/people-who-shaped-the-land.html",
     "description": "বর্তমান বাংলাদেশের ভূখণ্ডে মানুষ, শ্রম, ক্ষমতা, জ্ঞান, সংস্কৃতি ও পরিবেশের দীর্ঘমেয়াদি জনমুখী ইতিহাস।"
-  },
-  {
-    "title": "The History of Plains Bengali Identity: Language, Region and State",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/plains-bengali-identity-history-en.html",
-    "description": "From Bengal’s long regional history to modern Bengali identity and state formation: an evidence-based discussion of continuity, change and contestation."
-  },
-  {
-    "title": "সমতলের বাঙালি জাতিপরিচয়ের ইতিহাস: ভাষা, ভূখণ্ড ও রাষ্ট্র",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/plains-bengali-identity-history.html",
-    "description": "বাংলার দীর্ঘ আঞ্চলিক ইতিহাস থেকে আধুনিক বাঙালি পরিচয় ও রাষ্ট্রগঠন: প্রমাণ, পরিবর্তন ও বিতর্কের বিশ্লেষণ।"
   },
   {
     "title": "Political Architects of Bangladesh: A Founding Generation",
@@ -1885,36 +2169,6 @@
     "description": "নেতৃত্ব, আন্দোলন, রাজনৈতিক সংঘাত ও সাধারণ মানুষের অভিজ্ঞতার আলোকে বাংলাদেশের ইতিহাস পাঠের প্রস্তাবিত গবেষণা-ধারা।"
   },
   {
-    "title": "An Evidence-Free Counter-Narrative in the Name of Exposing Propaganda",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/propaganda-as-a-counter-narrative-en.html",
-    "description": "Funding and partnership deserve scrutiny, but they do not by themselves prove a report true or false."
-  },
-  {
-    "title": "প্রোপাগান্ডা উন্মোচনের নামে প্রমাণহীন পাল্টা-বয়ান",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/propaganda-as-a-counter-narrative.html",
-    "description": "সন্দেহ জরুরি, কিন্তু অর্থায়ন বা অংশীদারত্ব একা কোনো প্রতিবেদনকে সত্য বা মিথ্যা প্রমাণ করে না।"
-  },
-  {
-    "title": "Qayyum Chowdhury in Colour, Line and Music",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/qayyum-chowdhury-en.html",
-    "description": "A remembrance feature on Qayyum Chowdhury’s visual language of rural Bengal, folk motifs, liberation, and music."
-  },
-  {
-    "title": "রঙ, রেখা ও সুরে কাইয়ুম চৌধুরী",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/qayyum-chowdhury.html",
-    "description": "বাংলার গ্রাম, লোকজ অনুষঙ্গ, মুক্তিযুদ্ধ ও সংগীত—কাইয়ুম চৌধুরীর শিল্পভাষা নিয়ে একটি স্মরণ-ফিচার।"
-  },
-  {
-    "title": "Does the Qur’an Command Killing Nonbelievers?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/quran-9-5-context-en.html",
-    "description": "A source-based review of Qur’an 9:5, its historical setting, and the diversity of interpretation."
-  },
-  {
-    "title": "কুরআন কি অবিশ্বাসীদের হত্যা করতে বলে?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/quran-9-5-context.html",
-    "description": "সূরা তাওবা ৯:৫, যুদ্ধের ঐতিহাসিক প্রেক্ষাপট এবং ব্যাখ্যার বহুস্বর নিয়ে একটি উৎসনির্ভর পর্যালোচনা।"
-  },
-  {
     "title": "কোরআন, সমাজ ও অধিকার",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/quran-society-rights.html",
     "description": "নারী নেতৃত্ব, গণতন্ত্র, মতপ্রকাশ, ধর্মীয় ভিন্নতা ও মৌলিক প্রয়োজন: আরবি আয়াত, বাংলা–ইংরেজি ভাবার্থ ও উৎসভিত্তিক পাঠ।"
@@ -1925,24 +2179,14 @@
     "description": "সহজ বাংলায় পরিসংখ্যান, গবেষণা, ইতিহাস, সমাজ ও বই নিয়ে শিখুন। সঙ্গে থাকছে গ্রাফ, উদাহরণ ও বিনামূল্যের গবেষণার টুল।"
   },
   {
-    "title": "ধর্মীয় অবমাননা ও মতপ্রকাশের অধিকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/religion-law-free-speech.html",
-    "description": "সহজ বাংলায় পরিসংখ্যান, গবেষণা, ইতিহাস, সমাজ ও বই নিয়ে শিখুন। সঙ্গে থাকছে গ্রাফ, উদাহরণ ও বিনামূল্যের গবেষণার টুল।"
+    "title": "Reuse & privacy",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/reuse-privacy-en.html",
+    "description": "What you may reuse from East Bengal Renaissance, East Bengal Bijnan Parishad and Probash Watch, and how these sites handle your data."
   },
   {
-    "title": "An Open Letter to Fellow Teachers in Bangladesh: Leadership, Responsibility and Bangladesh",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/silicon-river-open-letter-teachers-en.html",
-    "description": "Muhammad Mustafa Hussain’s open letter to Bangladesh’s teachers on Silicon River, the accountability of academic leadership and students’ freedom."
-  },
-  {
-    "title": "বাংলাদেশের শিক্ষক সহকর্মীদের উদ্দেশে খোলা চিঠি: নেতৃত্ব, দায়িত্ব এবং বাংলাদেশ",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/silicon-river-open-letter-teachers.html",
-    "description": "সিলিকন রিভার, একাডেমিক নেতৃত্বের জবাবদিহি ও শিক্ষার্থীদের স্বাধীনতা নিয়ে বাংলাদেশের শিক্ষকদের উদ্দেশে মুহাম্মদ মুস্তফা হুসাইনের খোলা চিঠি।"
-  },
-  {
-    "title": "সমাজতান্ত্রিক দলের কাঠামো ও অভ্যন্তরীণ গণতন্ত্র",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/socialist-party-structure.html",
-    "description": "সহজ বাংলায় পরিসংখ্যান, গবেষণা, ইতিহাস, সমাজ ও বই নিয়ে শিখুন। সঙ্গে থাকছে গ্রাফ, উদাহরণ ও বিনামূল্যের গবেষণার টুল।"
+    "title": "পুনর্ব্যবহার ও গোপনীয়তা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/reuse-privacy.html",
+    "description": "পূর্ববঙ্গ নবজাগরণ, পূর্ববঙ্গ বিজ্ঞান পরিষদ ও প্রবাসপ্রহরীর লেখা কীভাবে পুনর্ব্যবহার করা যায় এবং এই সাইটগুলো আপনার তথ্য কীভাবে সামলায়।"
   },
   {
     "title": "সমাজ ও ভাবনা",
@@ -1955,22 +2199,14 @@
     "description": "সুইডেনের বই ও কাগজে ফেরার নীতি থেকে বাংলাদেশের জন্য শিক্ষা: ভিত্তিমূলক দক্ষতা, দক্ষ শিক্ষক, সমতা, প্রযুক্তি ও জলবায়ু সহনশীল শিক্ষাব্যবস্থা।"
   },
   {
-    "title": "What Does UNDRIP Say? Identity, Land and Decision-Making",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/undrip-indigenous-rights-bangladesh-en.html",
-    "description": "An explainer on eight principles in UNDRIP and their legal context in Bangladesh."
+    "title": "“She doesn’t work”? The economic value of unpaid household labour in Bangladesh",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/unpaid-household-care-work-bangladesh-en.html",
+    "description": "Cooking, cleaning, washing clothes and caring for children or ill relatives produce essential services even when no wage is paid. Having no personal…"
   },
   {
-    "title": "UNDRIP কী বলে? পরিচয়, ভূমি ও সিদ্ধান্তের অধিকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/undrip-indigenous-rights-bangladesh.html",
-    "description": "UNDRIP-এর আটটি মূল নীতি এবং বাংলাদেশের আইনি প্রেক্ষাপট নিয়ে প্রমাণভিত্তিক ব্যাখ্যা।"
-  },
-  {
-    "title": "The Economic Value of Unpaid Household Labour in Bangladesh",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/unpaid-household-care-work-bangladesh-en.html"
-  },
-  {
-    "title": "গৃহিণীদের অবৈতনিক শ্রমের অর্থনৈতিক মূল্য",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/unpaid-household-care-work-bangladesh.html"
+    "title": "গৃহিণী কি “কোনো কাজ করেন না”? বাংলাদেশের অবৈতনিক শ্রমের অর্থনৈতিক মূল্য",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/unpaid-household-care-work-bangladesh.html",
+    "description": "রান্না, ঘর পরিষ্কার, কাপড় ধোয়া, শিশু ও অসুস্থ মানুষের যত্ন—এসব কাজের জন্য বেতন না পেলেও কাজগুলো প্রয়োজনীয় সেবা তৈরি করে। তাই “গৃহিণীর আয় নেই” এবং “তাঁর…"
   },
   {
     "title": "Domestic Workers, Fatwas, and the Right to Knowledge",
@@ -1983,12 +2219,23 @@
     "description": "কুরআনের ন্যায়নীতি, ফতোয়ার যোগ্যতা, নারী আলেমদের ইতিহাস এবং শ্রেণিগত অবজ্ঞা নিয়ে বাংলা একাডেমিক আলোচনা।"
   },
   {
-    "title": "Women’s Leadership and Workplace Safety: What Does Research Say?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/women-leadership-workplace-safety-en.html"
+    "title": "Do women feel safer at work under a female boss?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/women-leadership-workplace-safety-en.html",
+    "description": "How women’s workplace experiences change when more women enter leadership is a question about representation, power and institutional accountability.…"
   },
   {
     "title": "শ্রমিকেরাই যখন মালিক",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/worker-cooperatives.html"
+  },
+  {
+    "title": "Profit versus Public Health: Dr Zafrullah Chowdhury and Bangladesh’s 1982 National Drug Policy",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/zafrullah-drug-policy-1982-en.html",
+    "description": "Medicines are both instruments of survival and commodities. This programme examines how the 1982 policy addressed that tension and who benefited. Dr…"
+  },
+  {
+    "title": "মুনাফা বনাম জনস্বাস্থ্য: ডা. জাফরুল্লাহ চৌধুরী ও ১৯৮২ সালের জাতীয় ঔষধনীতি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/zafrullah-drug-policy-1982.html",
+    "description": "ওষুধ জীবন রক্ষার উপকরণ, আবার বাজারে বিক্রিত পণ্যও। এই দ্বন্দ্বের মধ্যে ১৯৮২ সালের জাতীয় ঔষধনীতি কী পরিবর্তন এনেছিল এবং কারা তার সুফল পেয়েছিলেন, তা…"
   },
   {
     "title": "Is AI Discovering Drugs, or Shortlisting Molecules to Test?",

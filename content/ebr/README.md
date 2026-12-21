@@ -1,0 +1,49 @@
+# East Bengal Renaissance: how to publish
+
+The site is a plain list of articles, newest first. You only write the article; the home
+page, archive, topics, search, RSS, sitemap and share tags are made for you.
+
+## New article
+
+1. Copy `_template.md` to `bn/<slug>.md` and `en/<slug>.md`. The slug is the web address:
+   small English letters, digits and hyphens, for example `river-rights`.
+2. Fill in the block at the top and write the text below it. Use the same `date` and
+   `category` in both files.
+3. Commit to `main`. The "Build East Bengal Renaissance" workflow publishes
+   `/east-bengal-renaissance/<slug>.html` and `<slug>-en.html`.
+
+Nothing appears until both editions exist (owner rule: Bangla and English together).
+`draft: true` also holds an article back. The repository is public, so drafts can be read there.
+
+The same thing works from a form at https://app.pagescms.org ("EBR লেখা · বাংলা" and
+"EBR article · English"): type the same slug in both.
+
+| Field | Needed | Meaning |
+|---|---|---|
+| `title`, `summary` | yes | Shown on the home page, in search and when shared |
+| `date` | yes | `2026-12-31` |
+| `category` | yes | One key from `categories` in `site.json` |
+| `author` | no | Default: Editorial desk |
+| `image`, `image_alt`, `image_credit` | no | Picture under the title, also the share picture |
+| `updated` | no | Date of a substantive correction |
+
+Sources are footnotes: `claim.[^1]` in the text and `[^1]: Author, Title…` at the end.
+
+## Changing the site
+
+- Menu, tagline, footer, topics, posts per page: `site.json`
+- Research page: `pages/bn/programmes.md`, `pages/en/programmes.md`
+- Look: `east-bengal-renaissance/site.css`
+
+## Older articles
+
+Articles from before 21 December 2026 are still HTML files at their old addresses; edit them
+directly. `legacy-articles.json` holds their topic and date, read from the page itself. Where
+a page prints no date the entry has none, and the archive lists it under "no date recorded".
+To move one to Markdown, create `bn/<slug>.md` and `en/<slug>.md` with the same slug.
+
+## On your own computer
+
+    pip install markdown pyyaml
+    python3 tools/build-ebr.py --check
+    python3 tools/build-ebr.py

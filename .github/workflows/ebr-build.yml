@@ -1,0 +1,43 @@
+name: Build East Bengal Renaissance
+# Turns the Markdown in content/ebr/ into the published pages. See content/ebr/README.md.
+on:
+  push:
+    branches: [main]
+    paths: ["content/ebr/**", "tools/build-ebr.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: ebr-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install markdown==3.11.4 pyyaml==6.0.3
+      - name: Build
+        run: |
+          set -o pipefail
+          python3 tools/build-ebr.py | tee build.log
+          { echo '```'; cat build.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          rm build.log
+      - name: Save the built pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to publish"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Build East Bengal Renaissance pages"
+          git pull --rebase origin main
+          git push
+          # A push made by a workflow does not start a Pages build on its own.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"

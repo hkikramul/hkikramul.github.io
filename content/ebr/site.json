@@ -1,0 +1,62 @@
+{
+  "origin": "https://hkikramul.github.io",
+  "base": "/east-bengal-renaissance/",
+  "posts_per_page": 15,
+  "bn": {
+    "name": "পূর্ববঙ্গ নবজাগরণ",
+    "tagline": "ভূমি, শ্রম, জনসমাজ ও জ্ঞান",
+    "description": "বাংলার বদ্বীপকে কেন্দ্র করে তৃণমূলভিত্তিক গবেষণা: সমবায় ও কৃষি, ভূমি ও নদী, বাস্তুতন্ত্র, ইতিহাস, দর্শন, শ্রম এবং প্রমাণভিত্তিক জননীতি।",
+    "nav": [
+      ["হোম", "./"],
+      ["আর্কাইভ", "archive.html"],
+      ["বিষয়", "topics.html"],
+      ["গবেষণা", "programmes.html"],
+      ["বই", "reading.html"],
+      ["আমাদের কথা", "our-commitment.html"],
+      ["সার্চ", "search.html"]
+    ],
+    "footer": [
+      ["সম্পাদকীয় ডেস্ক", "editor.html"],
+      ["সম্পাদকীয় নীতি ও সংশোধন", "editorial-policy.html"],
+      ["পর্যবেক্ষণকেন্দ্র", "observatories.html"],
+      ["পড়ার তালিকা", "app-library.html"],
+      ["লাইসেন্স: CC BY-NC-ND 4.0", "reuse-privacy.html#free-to-read"],
+      ["আরএসএস", "feed.xml"]
+    ]
+  },
+  "en": {
+    "name": "East Bengal Renaissance",
+    "tagline": "Land, labour, community and knowledge",
+    "description": "A grassroots think tank rooted in the Bengal delta: community-led agriculture, land and rivers, ecosystems, history, philosophy, labour and evidence-based public policy.",
+    "nav": [
+      ["Home", "index-en.html"],
+      ["Archive", "archive-en.html"],
+      ["Topics", "topics-en.html"],
+      ["Research", "programmes-en.html"],
+      ["About", "our-commitment-en.html"],
+      ["Search", "search-en.html"]
+    ],
+    "footer": [
+      ["Editorial desk", "editor-en.html"],
+      ["Editorial policy and corrections", "editorial-policy-en.html"],
+      ["Observatory", "observatories-en.html"],
+      ["Reading list", "app-library.html"],
+      ["Licence: CC BY-NC-ND 4.0", "reuse-privacy-en.html#free-to-read"],
+      ["RSS", "feed.xml"]
+    ]
+  },
+  "categories": {
+    "1971": ["একাত্তর", "1971"],
+    "history": ["ইতিহাস", "History"],
+    "labour": ["শ্রম ও অর্থনীতি", "Labour and economy"],
+    "politics": ["রাষ্ট্র ও রাজনীতি", "State and politics"],
+    "society": ["সমাজ ও চিন্তা", "Society and thought"],
+    "indigenous": ["আদিবাসী ও পাহাড়", "Indigenous peoples and the hills"],
+    "religion": ["ধর্ম", "Religion"],
+    "culture": ["সংস্কৃতি", "Culture"],
+    "science": ["বিজ্ঞান ও প্রযুক্তি", "Science and technology"],
+    "data": ["ডেটা ট্র্যাকার", "Data trackers"],
+    "news": ["সংবাদ ও মতামত", "News and opinion"],
+    "personal": ["ব্যক্তিগত", "Personal"]
+  }
+}

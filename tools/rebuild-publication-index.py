@@ -13,7 +13,8 @@ ORIGIN="https://hkikramul.github.io"
 SITES={
     "east-bengal-renaissance":("পূর্ববঙ্গ নবজাগরণ | East Bengal Renaissance","ইতিহাস, সংস্কৃতি, সমাজ ও প্রকৃতি"),
 }
-SKIP={"index.html","en.html","editor.html","our-commitment.html","1971-our-identity.html","app-library.html","offline.html"}
+SKIP={"index.html","en.html","editor.html","our-commitment.html","1971-our-identity.html","app-library.html","offline.html",
+      "index-en.html","archive.html","archive-en.html","topics.html","topics-en.html","search.html","search-en.html","programmes.html","programmes-en.html"}
 class Meta(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)

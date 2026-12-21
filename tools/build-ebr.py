@@ -1,0 +1,540 @@
+#!/usr/bin/env python3
+"""Build the East Bengal Renaissance site: home, archive, topics, search, articles.
+
+    pip install markdown pyyaml
+    python3 tools/build-ebr.py           # build
+    python3 tools/build-ebr.py --check   # validate the sources only, write nothing
+
+Sources (edit these):
+    content/ebr/bn/<slug>.md, content/ebr/en/<slug>.md   one article, two editions
+    content/ebr/pages/{bn,en}/<slug>.md                  standing pages
+    content/ebr/site.json                                names, menu, footer, topics
+    content/ebr/legacy-articles.json                     topic and date of older HTML articles
+
+Output goes to east-bengal-renaissance/. Older HTML articles keep their address and
+text; only the site bar at the top and the footer are replaced. See content/ebr/README.md.
+"""
+import datetime as dt
+import html
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+import markdown
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "content" / "ebr"
+SITE = json.loads((SRC / "site.json").read_text(encoding="utf-8"))
+OUT = ROOT / SITE["base"].strip("/")
+ORIGIN, BASE = SITE["origin"], SITE["base"]
+CATS = SITE["categories"]
+LANGS = ("bn", "en")
+VERSION = "20261221"
+CARD = BASE + "share-card.jpg"
+BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+MONTHS = {
+    "bn": "জানুয়ারি ফেব্রুয়ারি মার্চ এপ্রিল মে জুন জুলাই আগস্ট সেপ্টেম্বর অক্টোবর নভেম্বর ডিসেম্বর".split(),
+    "en": "January February March April May June July August September October November December".split(),
+}
+T = {
+    "bn": dict(skip="মূল অংশে যান", menu="প্রধান মেনু", other="English", older="পুরনো লেখা →", newer="← নতুন লেখা",
+               page="পৃষ্ঠা {} / {}", archive="আর্কাইভ", archive_d="সব লেখা, বছর ও মাস ধরে।", topics="বিষয়",
+               topics_d="বিষয় ধরে সব লেখা।", undated="প্রকাশের তারিখ লেখা নেই", search="সার্চ",
+               search_d="শিরোনাম ও সারাংশে খুঁজুন।", ph="কী খুঁজছেন?", none="কিছু পাওয়া যায়নি। অন্য শব্দে খুঁজে দেখুন।",
+               found="টি লেখা", nojs="সার্চের জন্য জাভাস্ক্রিপ্ট দরকার।", related="সম্পর্কিত", share="শেয়ার করুন",
+               copy="লিংক কপি করুন", copied="কপি হয়েছে", updated="হালনাগাদ", count="{}টি লেখা",
+               corr="ভুল চোখে পড়লে জানান: সংশোধন ও সম্পাদকীয় নীতি", next="পরের লেখা", prev="আগের লেখা",
+               foot="তথ্যসূত্র", desk="সম্পাদকীয় ডেস্ক", only="ইংরেজিতে"),
+    "en": dict(skip="Skip to content", menu="Main menu", other="বাংলা", older="Older posts →", newer="← Newer posts",
+               page="Page {} / {}", archive="Archive", archive_d="Everything published, by year and month.", topics="Topics",
+               topics_d="Everything published, by topic.", undated="No publication date recorded", search="Search",
+               search_d="Search titles and summaries.", ph="What are you looking for?", none="Nothing found. Try another word.",
+               found=" articles", nojs="Search needs JavaScript.", related="Related", share="Share",
+               copy="Copy link", copied="Copied", updated="Updated", count="{} articles",
+               corr="Seen a mistake? Corrections and editorial policy", next="Next", prev="Previous",
+               foot="Sources", desk="Editorial desk", only="In Bangla"),
+}
+OLD_HOME_ANCHORS = ["grassroots", "research", "mindful-living", "programmes", "historical-archives", "critiques-audits",
+                    "knowledge-technology", "data-trackers", "publications", "approach", "1971", "labour"]
+OLD_ARCHIVE_ANCHORS = {"science": "science", "news": "news", "personal": "personal"}
+
+esc = lambda s: html.escape(str(s), quote=True)
+num = lambda n, lang: str(n).translate(BN_DIGITS) if lang == "bn" else str(n)
+suffix = lambda lang: "-en" if lang == "en" else ""
+other = lambda lang: "en" if lang == "bn" else "bn"
+
+
+def nice_date(iso, lang):
+    d = dt.date.fromisoformat(iso)
+    return f"{num(d.day, lang)} {MONTHS[lang][d.month - 1]}{',' if lang == 'bn' else ''} {num(d.year, lang)}"
+
+
+def clean_title(t):
+    names = "|".join(re.escape(SITE[l]["name"]) for l in LANGS) + "|পূর্ববঙ্গ বিজ্ঞান পরিষদ|East Bengal Bijnan Parishad|The Commons Wire"
+    return re.sub(rf"\s+[|·]\s+(?:{names}).*$", "", t).strip()
+
+
+def clip(s, n=230):
+    s = re.sub(r"\s+", " ", s).strip()
+    return s if len(s) <= n else s[:n].rsplit(" ", 1)[0].rstrip(",;:—–- ") + "…"
+
+
+# ---------- reading the sources ----------
+def read_md(path):
+    raw = path.read_text(encoding="utf-8")
+    m = re.match(r"---\s*\n(.*?)\n---\s*\n?(.*)", raw, re.S)
+    if not m:
+        raise ValueError(f"{path}: the file must start with a --- block holding title, date and category")
+    meta = yaml.safe_load(m[1]) or {}
+    return {k: v for k, v in meta.items() if v not in (None, "")}, m[2]
+
+
+def render_md(text, lang):
+    md = markdown.Markdown(extensions=["extra", "sane_lists", "smarty"],
+                           extension_configs={"smarty": {"smart_dashes": False}})
+    body = md.convert(text)
+    return body.replace('<div class="footnote">\n<hr />', f'<section class="footnote sources" id="sources"><h2>{T[lang]["foot"]}</h2>') \
+               .replace("</ol>\n</div>", "</ol>\n</section>") if 'class="footnote"' in body else body
+
+
+def load_posts():
+    posts, errors, waiting = [], [], []
+    slugs = {lang: {p.stem: p for p in (SRC / lang).glob("*.md") if not p.name.startswith("_")} for lang in LANGS}
+    for slug in sorted(set(slugs["bn"]) | set(slugs["en"])):
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug) or slug.endswith("-en"):
+            errors.append(f"{slug}: use only small English letters, digits and hyphens in the file name, without -en")
+            continue
+        item = {"slug": slug, "md": True}
+        for lang in LANGS:
+            if slug not in slugs[lang]:
+                continue
+            path = slugs[lang][slug]
+            try:
+                meta, body = read_md(path)
+            except (ValueError, yaml.YAMLError) as e:
+                errors.append(str(e))
+                continue
+            for need in ("title", "date", "category", "summary"):
+                if need not in meta:
+                    errors.append(f"{path.relative_to(ROOT)}: '{need}' is missing")
+            try:
+                meta["date"] = dt.date.fromisoformat(str(meta.get("date", ""))[:10]).isoformat()
+            except ValueError:
+                errors.append(f"{path.relative_to(ROOT)}: write the date as 2026-12-31")
+            if meta.get("category") is not None and str(meta["category"]) not in CATS:
+                errors.append(f"{path.relative_to(ROOT)}: category must be one of {', '.join(CATS)}")
+            meta["category"] = str(meta.get("category"))
+            item[lang] = {**meta, "body": body, "url": f"{slug}{suffix(lang)}.html"}
+        if any(item.get(l, {}).get("draft") for l in LANGS):
+            waiting.append(f"{slug}: marked as draft")
+            continue
+        missing = [l for l in LANGS if l not in item]
+        if missing:
+            # Owner rule: Bangla and English are published together.
+            waiting.append(f"{slug}: waiting for its {'Bangla' if missing[0] == 'bn' else 'English'} edition")
+            continue
+        if item["bn"].get("date") != item["en"].get("date") or item["bn"]["category"] != item["en"]["category"]:
+            errors.append(f"{slug}: date and category must be the same in both editions")
+        item["date"], item["category"] = item["bn"].get("date"), item["bn"]["category"]
+        posts.append(item)
+    return posts, errors, waiting
+
+
+def page_meta(path):
+    s = path.read_text(encoding="utf-8")
+    def meta(key):
+        m = re.search(rf'<meta (?:name|property)="{key}" content="([^"]*)"', s)
+        return html.unescape(m[1]) if m else ""
+    t = re.search(r"<title>(.*?)</title>", s, re.S)
+    return {"title": clean_title(meta("og:title") or html.unescape(t[1] if t else path.stem)),
+            "summary": meta("description") or meta("og:description")}
+
+
+def load_legacy(taken):
+    items, errors = [], []
+    for row in json.loads((SRC / "legacy-articles.json").read_text(encoding="utf-8")):
+        if any(row.get(l) in taken for l in LANGS):
+            continue  # the article has moved to Markdown
+        item = {"category": row["category"], "date": row.get("date"), "md": False}
+        if row["category"] not in CATS:
+            errors.append(f"legacy-articles.json: unknown category {row['category']}")
+        for lang in LANGS:
+            if lang in row:
+                path = OUT / row[lang]
+                if not path.is_file():
+                    errors.append(f"legacy-articles.json: {row[lang]} does not exist")
+                    continue
+                item[lang] = {**page_meta(path), "url": row[lang]}
+        items.append(item)
+    return items, errors
+
+
+# ---------- shared page parts ----------
+def href(target):
+    if re.match(r"(https?:|mailto:|/|#)", target):
+        return target
+    return BASE + target.removeprefix("./")
+
+
+def bar(lang, alt, current=""):
+    c, t = SITE[lang], T[lang]
+    links = "".join(f'<a href="{href(u)}"{" aria-current=page" if u == current else ""}>{esc(n)}</a>' for n, u in c["nav"])
+    home = href(c["nav"][0][1])
+    switch = f'<a class="ebr-lang" href="{href(alt)}" lang="{other(lang)}" hreflang="{other(lang)}">{t["other"]}</a>' if alt else ""
+    return (f'<!--ebr:bar--><div class="ebr-bar" role="banner"><div class="ebr-in"><a class="ebr-name" href="{home}">{esc(c["name"])}</a>'
+            f'<div class="ebr-tag">{esc(c["tagline"])}</div>'
+            f'<div class="ebr-nav" role="navigation" aria-label="{t["menu"]}">{links}{switch}</div></div></div><!--/ebr:bar-->')
+
+
+def foot(lang, related=""):
+    c = SITE[lang]
+    links = "".join(f'<a href="{href(u)}">{esc(n)}</a>' for n, u in c["footer"])
+    return (f'<!--ebr:foot--><div class="ebr-foot" role="contentinfo"><div class="ebr-in">{related}<div class="ebr-copy">© '
+            f'{num(2026, lang)} {esc(c["name"])}</div><div class="ebr-links">{links}</div></div></div><!--/ebr:foot-->')
+
+
+def shell(lang, *, title, desc, path, main, alt=None, current="", kind="website", head="", script="", robots=""):
+    url = ORIGIN + BASE + path
+    names = SITE[lang]["name"]
+    full = title if title.startswith(names) else f"{title} | {names}"
+    alts = ""
+    if alt is not None:
+        pair = {lang: url, other(lang): ORIGIN + BASE + alt}
+        alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{esc(pair[l])}">' for l in LANGS) + \
+               f'<link rel="alternate" hreflang="x-default" href="{esc(pair["bn"])}">'
+    return f"""<!doctype html>
+<html lang="{lang}" data-build="ebr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(full)}</title><meta name="description" content="{esc(clip(desc, 300))}">{robots}
+<link rel="canonical" href="{esc(url)}">{alts}
+<meta property="og:type" content="{kind}"><meta property="og:site_name" content="{esc(names)}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(clip(desc, 300))}"><meta property="og:url" content="{esc(url)}"><meta property="og:locale" content="{'bn_BD' if lang == 'bn' else 'en_US'}">
+{head or f'<meta property="og:image" content="{ORIGIN}{CARD}">'}<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="{BASE}site.css?v={VERSION}"><link rel="alternate" type="application/rss+xml" title="RSS" href="{BASE}feed.xml"><link rel="manifest" href="{BASE}manifest.webmanifest"><link rel="icon" href="{BASE}app-icon-192.png"><link rel="apple-touch-icon" href="{BASE}app-icon-192.png"></head>
+<body class="ebr"><a class="ebr-skip" href="#main">{T[lang]['skip']}</a>
+{bar(lang, alt, current)}
+{main}
+{foot(lang)}
+{script}</body></html>
+"""
+
+
+def line(item, lang):
+    """date · topic"""
+    cat = f'<a href="{href(topic_path(item["category"], lang))}">{esc(CATS[item["category"]][LANGS.index(lang)])}</a>'
+    when = f'<time datetime="{item["date"]}">{nice_date(item["date"], lang)}</time> · ' if item.get("date") else ""
+    return f'<div class="ebr-meta">{when}{cat}</div>'
+
+
+def entry(item, lang):
+    e = item[lang]
+    text = f'<p>{esc(clip(e["summary"]))}</p>' if e.get("summary") else ""
+    return f'<li><h2><a href="{href(e["url"])}">{esc(e["title"])}</a></h2>{line(item, lang)}{text}</li>'
+
+
+topic_path = lambda cat, lang: ("en/" if lang == "en" else "") + f"topic/{cat}/"
+page_path = lambda n, lang: ("index-en.html" if lang == "en" else "") if n == 1 else ("en/" if lang == "en" else "") + f"page/{n}/"
+
+
+# ---------- writing ----------
+written = []
+
+
+def write(path, text):
+    f = OUT / (path + "index.html" if path == "" or path.endswith("/") else path)
+    f.parent.mkdir(parents=True, exist_ok=True)
+    if not f.exists() or f.read_text(encoding="utf-8") != text:
+        f.write_text(text, encoding="utf-8")
+        written.append(f)
+    return f
+
+
+def build_lists(items):
+    keep = set()
+    for lang in LANGS:
+        t, c = T[lang], SITE[lang]
+        mine = [i for i in items if lang in i]
+        dated = [i for i in mine if i.get("date")]
+        # home, page by page
+        size = SITE["posts_per_page"]
+        pages = [mine[i:i + size] for i in range(0, len(mine), size)]
+        counts = {l: -(-sum(l in i for i in items) // size) for l in LANGS}
+        for n, chunk in enumerate(pages, 1):
+            newer = f'<a rel="prev" href="{href(page_path(n - 1, lang)) if n > 2 else href(c["nav"][0][1])}">{t["newer"]}</a>' if n > 1 else "<span></span>"
+            older = f'<a rel="next" href="{href(page_path(n + 1, lang))}">{t["older"]}</a>' if n < len(pages) else "<span></span>"
+            main = (f'<main id="main" class="ebr-in"><h1 class="ebr-sr">{esc(c["name"])}</h1><ul class="ebr-list">'
+                    + "".join(entry(i, lang) for i in chunk)
+                    + f'</ul><div class="ebr-pager">{newer}<span>{t["page"].format(num(n, lang), num(len(pages), lang))}</span>{older}</div></main>')
+            script = ""
+            if n == 1:
+                script = ("<script>(function(){var h=location.hash.slice(1);if(" + json.dumps(OLD_HOME_ANCHORS)
+                          + f'.indexOf(h)>-1)location.replace("{BASE}programmes{suffix(lang)}.html#"+h)}})()</script>')
+            ld = {"@context": "https://schema.org", "@type": "ResearchOrganization", "name": SITE["en"]["name"],
+                  "alternateName": SITE["bn"]["name"], "url": ORIGIN + BASE, "description": c["description"],
+                  "publishingPrinciples": f"{ORIGIN}{BASE}method{suffix(lang)}.html", "knowsLanguage": ["bn", "en"]}
+            head = f'<meta property="og:image" content="{ORIGIN}{CARD}">' + \
+                   (f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if n == 1 else "")
+            title = f'{c["name"]} | {c["tagline"]}' + (f' | {t["page"].format(num(n, lang), num(len(pages), lang))}' if n > 1 else "")
+            keep.add(write(page_path(n, lang), shell(lang, title=title, desc=c["description"], path=page_path(n, lang), main=main,
+                     alt=page_path(n, other(lang)) if n <= counts[other(lang)] else None, current=c["nav"][0][1] if n == 1 else "",
+                     head=head, script=script)))
+        # archive, by year and month
+        rows, year, month = [], None, None
+        for i in dated:
+            y, m = i["date"][:4], int(i["date"][5:7])
+            if y != year:
+                rows.append(("</ul>" if month else "") + f'<h2 id="y{y}">{num(y, lang)}</h2>')
+                year, month = y, None
+            if m != month:
+                rows.append(("</ul>" if month else "") + f'<h3>{MONTHS[lang][m - 1]}</h3><ul class="ebr-rows">')
+                month = m
+            rows.append(f'<li><time datetime="{i["date"]}">{num(int(i["date"][8:]), lang)}</time><a href="{href(i[lang]["url"])}">{esc(i[lang]["title"])}</a></li>')
+        rows.append("</ul>")
+        rest = [i for i in mine if not i.get("date")]
+        if rest:
+            rows.append(f'<h2 id="undated">{t["undated"]}</h2><ul class="ebr-rows ebr-plain">'
+                        + "".join(f'<li><a href="{href(i[lang]["url"])}">{esc(i[lang]["title"])}</a></li>' for i in rest) + "</ul>")
+        main = (f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{t["archive"]}</h1><p>{t["archive_d"]} {t["count"].format(num(len(mine), lang))}{"।" if lang == "bn" else "."}</p></div>'
+                + "".join(rows) + "</main>")
+        script = ("<script>(function(){var m=" + json.dumps({k: BASE + topic_path(v, lang) for k, v in OLD_ARCHIVE_ANCHORS.items()})
+                  + ";var u=m[location.hash.slice(1)];if(u)location.replace(u)})()</script>")
+        name = f"archive{suffix(lang)}.html"
+        keep.add(write(name, shell(lang, title=t["archive"], desc=t["archive_d"], path=name, main=main,
+                                   alt=f"archive{suffix(other(lang))}.html", current=name, script=script)))
+        # topics
+        groups = {k: [i for i in mine if i["category"] == k] for k in CATS}
+        main = (f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{t["topics"]}</h1><p>{t["topics_d"]}</p></div><ul class="ebr-topics">'
+                + "".join(f'<li><a href="{href(topic_path(k, lang))}">{esc(CATS[k][LANGS.index(lang)])}</a><span>{num(len(v), lang)}</span></li>'
+                          for k, v in groups.items() if v) + "</ul></main>")
+        name = f"topics{suffix(lang)}.html"
+        keep.add(write(name, shell(lang, title=t["topics"], desc=t["topics_d"], path=name, main=main,
+                                   alt=f"topics{suffix(other(lang))}.html", current=name)))
+        for k, v in groups.items():
+            if not v:
+                continue
+            label = CATS[k][LANGS.index(lang)]
+            main = (f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{esc(label)}</h1><p>{t["count"].format(num(len(v), lang))}</p></div>'
+                    f'<ul class="ebr-list">' + "".join(entry(i, lang) for i in v) + "</ul></main>")
+            both = any(other(lang) in i and i["category"] == k for i in items)
+            keep.add(write(topic_path(k, lang), shell(lang, title=label, desc=f'{label}: {c["description"]}', path=topic_path(k, lang),
+                                                      main=main, alt=topic_path(k, other(lang)) if both else None)))
+        # search
+        index = [[i[lang]["title"], href(i[lang]["url"]), nice_date(i["date"], lang) if i.get("date") else "",
+                  CATS[i["category"]][LANGS.index(lang)], clip(i[lang].get("summary", ""))] for i in mine]
+        write(f"search-index-{lang}.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n")
+        name = f"search{suffix(lang)}.html"
+        main = (f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{t["search"]}</h1><p>{t["search_d"]}</p></div>'
+                f'<form class="ebr-search" role="search"><input id="q" name="q" type="search" autocomplete="off" aria-label="{t["search"]}" placeholder="{t["ph"]}"></form>'
+                f'<div id="n" class="ebr-meta" role="status"></div><ul id="r" class="ebr-list"></ul><noscript><p>{t["nojs"]}</p></noscript></main>')
+        keep.add(write(name, shell(lang, title=t["search"], desc=t["search_d"], path=name, main=main,
+                                   alt=f"search{suffix(other(lang))}.html", current=name,
+                                   script=SEARCH_JS.replace("@DATA", f"{BASE}search-index-{lang}.json")
+                                   .replace("@NONE", json.dumps(t["none"], ensure_ascii=False))
+                                   .replace("@FOUND", json.dumps(t["found"], ensure_ascii=False)))))
+    # list pages that no longer exist (a topic was emptied, the page count fell)
+    for folder in ("page", "topic", "en/page", "en/topic"):
+        for f in (OUT / folder).rglob("index.html"):
+            if f not in keep:
+                f.unlink()
+
+
+SEARCH_JS = """<script>(function(){
+var q=document.getElementById('q'),r=document.getElementById('r'),n=document.getElementById('n'),bn=document.documentElement.lang==='bn',data=[];
+function norm(s){return s.normalize('NFC').toLowerCase()}
+function digits(v){return bn?String(v).replace(/[0-9]/g,function(d){return '০১২৩৪৫৬৭৮৯'[d]}):String(v)}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function run(){
+ var words=norm(q.value).split(/\\s+/).filter(Boolean);r.textContent='';n.textContent='';
+ if(!words.length||!data.length)return;
+ var hits=[];
+ data.forEach(function(d,i){var a=norm(d[0]),b=norm(d[3]+' '+d[4]),s=0;
+  for(var k=0;k<words.length;k++){if(a.indexOf(words[k])>-1)s+=3;else if(b.indexOf(words[k])>-1)s+=1;else return}
+  hits.push([s,i])});
+ hits.sort(function(x,y){return y[0]-x[0]||x[1]-y[1]});
+ n.textContent=hits.length?digits(hits.length)+@FOUND:@NONE;
+ hits.slice(0,60).forEach(function(h){var d=data[h[1]],li=el('li'),t=el('h2'),a=el('a','',d[0]);a.href=d[1];t.append(a);
+  li.append(t,el('div','ebr-meta',(d[2]?d[2]+' · ':'')+d[3]));if(d[4])li.append(el('p','',d[4]));r.append(li)});
+ history.replaceState(null,'',location.pathname+'?q='+encodeURIComponent(q.value));
+}
+q.form.addEventListener('submit',function(e){e.preventDefault();run()});q.addEventListener('input',run);
+q.value=new URLSearchParams(location.search).get('q')||'';
+fetch('@DATA').then(function(x){return x.json()}).then(function(d){data=d;run()});
+if(!q.value)q.focus();
+})()</script>"""
+
+SHARE_JS = """<script>document.querySelector('.ebr-copylink').addEventListener('click',function(){var b=this;navigator.clipboard.writeText(document.querySelector('link[rel=canonical]').href).then(function(){b.textContent=b.dataset.done})})</script>"""
+
+
+def build_posts(items):
+    for lang in LANGS:
+        t = T[lang]
+        mine = [i for i in items if lang in i]
+        for at, i in enumerate(mine):
+            if not i["md"]:
+                continue
+            p, twin = i[lang], i[other(lang)]
+            url = ORIGIN + BASE + p["url"]
+            image = p.get("image")
+            share = image if image and image.startswith("http") else ORIGIN + (href(image) if image else CARD)
+            ld = {"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["summary"],
+                  "datePublished": i["date"], "dateModified": str(p.get("updated", i["date"]))[:10], "inLanguage": lang, "image": share,
+                  "mainEntityOfPage": url, "author": {"@type": "Person" if p.get("author") else "Organization", "name": p.get("author") or SITE[lang]["name"]},
+                  "publisher": {"@type": "Organization", "name": SITE["en"]["name"], "url": ORIGIN + BASE}}
+            head = (f'<meta property="og:image" content="{esc(share)}"><meta property="article:published_time" content="{i["date"]}">'
+                    f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
+            figure = ""
+            if image:
+                cap = f'<figcaption>{esc(p["image_credit"])}</figcaption>' if p.get("image_credit") else ""
+                figure = f'<figure><img src="{esc(href(image))}" alt="{esc(p.get("image_alt", ""))}">{cap}</figure>'
+            upd = f' · {t["updated"]} {nice_date(str(p["updated"])[:10], lang)}' if p.get("updated") else ""
+            near = ""
+            if at + 1 < len(mine):
+                near += f'<a rel="prev" href="{href(mine[at + 1][lang]["url"])}"><span>{t["prev"]}</span>{esc(mine[at + 1][lang]["title"])}</a>'
+            if at:
+                near += f'<a rel="next" href="{href(mine[at - 1][lang]["url"])}"><span>{t["next"]}</span>{esc(mine[at - 1][lang]["title"])}</a>'
+            fb = "https://www.facebook.com/sharer/sharer.php?u=" + url
+            main = (f'<main id="main" class="ebr-in"><article class="ebr-post"><header><h1>{esc(p["title"])}</h1>{line(i, lang)}'
+                    f'<div class="ebr-meta">{esc(p.get("author") or t["desk"])}{upd}</div><p class="ebr-deck">{esc(p["summary"])}</p></header>{figure}'
+                    f'<div class="ebr-body">{render_md(p["body"], lang)}</div>'
+                    f'<div class="ebr-share"><a href="{esc(fb)}" rel="noopener">{"ফেসবুকে " if lang == "bn" else ""}{t["share"]}{" on Facebook" if lang == "en" else ""}</a>'
+                    f'<button type="button" class="ebr-copylink" data-done="{t["copied"]}">{t["copy"]}</button>'
+                    f'<a href="{href("editorial-policy" + suffix(lang) + ".html#corrections")}">{t["corr"]}</a></div></article>'
+                    f'<nav class="ebr-near" aria-label="{t["related"]}">{near}</nav></main>')
+            write(p["url"], shell(lang, title=p["title"], desc=p["summary"], path=p["url"], main=main, alt=twin["url"], kind="article",
+                                  head=head, script=SHARE_JS))
+
+
+def build_pages():
+    for lang in LANGS:
+        for path in sorted((SRC / "pages" / lang).glob("*.md")):
+            meta, body = read_md(path)
+            name = f"{path.stem}{suffix(lang)}.html"
+            alt = f"{path.stem}{suffix(other(lang))}.html" if (SRC / "pages" / other(lang) / path.name).exists() else None
+            main = f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{esc(meta["title"])}</h1></div><div class="ebr-body">{render_md(body, lang)}</div></main>'
+            write(name, shell(lang, title=meta["title"], desc=meta["summary"], path=name, main=main, alt=alt, current=name))
+
+
+# ---------- older HTML articles: same bar and footer, text untouched ----------
+GENERIC = re.compile(r"^(index(-en)?|en|our-commitment(-en)?|editorial-policy(-en)?|method(-en)?|editor(-en)?|reading|society|films|"
+                     r"civic-library|archive(-en)?|app-library|observatories(-en)?|reuse-privacy(-en)?)\.html$")
+
+
+def top_level(s, start, end):
+    """(tag, from, to) of header/nav/footer that are direct children of <body> or of a direct child <div>."""
+    found, stack = [], []
+    void = {"img", "br", "hr", "input", "meta", "link", "source", "wbr", "path", "circle", "rect", "line", "use"}
+    raw = None
+    for m in re.finditer(r"<!--.*?-->|<(/?)([a-zA-Z][\w-]*)\b((?:[^>\"']|\"[^\"]*\"|'[^']*')*)>", s[start:end], re.S):
+        if not m[2]:
+            continue
+        tag, close, a, b = m[2].lower(), bool(m[1]), start + m.start(), start + m.end()
+        if raw:
+            if close and tag == raw:
+                raw = None
+            continue
+        if not close and tag in ("script", "style", "svg") and not m[3].endswith("/"):
+            raw = tag
+            continue
+        if tag in void or m[3].endswith("/"):
+            continue
+        if not close:
+            stack.append((tag, a, m[3]))
+        else:
+            for k in range(len(stack) - 1, -1, -1):
+                if stack[k][0] == tag:
+                    parents = [x[0] for x in stack[:k]]
+                    if tag in ("header", "nav", "footer") and parents in ([], ["div"]):
+                        found.append((tag, stack[k][1], b))
+                    del stack[k:]
+                    break
+    return found
+
+
+def restyle(path, twin):
+    """Replace the page's own site header and footer by the shared ones. Returns True when changed."""
+    s = original = path.read_text(encoding="utf-8")
+    if re.search(r'http-equiv=["\']refresh', s, re.I) or 'data-build="ebr"' in s or "</head>" not in s:
+        return False
+    m = re.search(r'<html[^>]*\blang=["\'](\w+)', s)
+    lang = "en" if m and m[1] == "en" else "bn"
+    open_body = re.search(r"<body\b[^>]*>", s) or re.search(r"</head>", s)
+    if "<!--ebr:bar-->" in s:
+        related = re.search(r'<div class="ebr-rel">.*?</div>', s, re.S)
+        s = re.sub(r"<!--ebr:bar-->.*?<!--/ebr:bar-->", lambda _: bar(lang, twin), s, flags=re.S)
+        s = re.sub(r"<!--ebr:foot-->.*?<!--/ebr:foot-->", lambda _: foot(lang, related[0] if related else ""), s, flags=re.S)
+    else:
+        end = s.rfind("</body>")
+        end = len(s) if end < 0 else end
+        parts = top_level(s, open_body.end(), end)
+        links = []
+        for _, a, b in parts:
+            for h, text in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', s[a:b], re.S):
+                text = re.sub(r"<[^>]+>", "", text).strip(" ←→↗·")
+                name = h.split("#")[0].removeprefix(ORIGIN).removeprefix(BASE).removeprefix("./")
+                local = re.fullmatch(r"[\w-]+\.html", name) and not GENERIC.match(name) and name not in (path.name, twin)
+                text = re.sub(r"^(Related|সম্পর্কিত)\s*:\s*", "", text)
+                if re.search(r"বাংলা(য়|\s|$)|English", text):
+                    continue  # a link to the other language; the bar has its own
+                if local and (OUT / name).is_file() and text and (h, text) not in links:
+                    links.append((h, text))
+        related = ('<div class="ebr-rel">' + T[lang]["related"] + ": " + " · ".join(f'<a href="{h}">{x}</a>' for h, x in links) + "</div>") if links else ""
+        for _, a, b in sorted(parts, key=lambda p: -p[1]):
+            s = s[:a] + s[b:]
+        open_body = re.search(r"<body\b[^>]*>", s) or re.search(r"</head>", s)
+        skip = re.match(r'\s*<a class="skip(?:-link)?"[^>]*>.*?</a>', s[open_body.end():], re.S)
+        at = open_body.end() + (skip.end() if skip else 0)
+        s = s[:at] + bar(lang, twin) + s[at:]
+        at = s.rfind("</body>")
+        at = len(s) if at < 0 else at
+        s = s[:at] + foot(lang, related) + s[at:]
+    s = re.sub(rf'<link rel="stylesheet" href="{BASE}site\.css[^"]*">', "", s)
+    s = s.replace("</head>", f'<link rel="stylesheet" href="{BASE}site.css?v={VERSION}"></head>', 1)
+    if s != original:
+        path.write_text(s, encoding="utf-8")
+        written.append(path)
+        return True
+    return False
+
+
+def restyle_all():
+    files = {p.name for p in OUT.glob("*.html")}
+    n = 0
+    for name in sorted(files - {"offline.html", "app-library.html"}):
+        stem = name[:-5]
+        twin = f"{stem[:-3]}.html" if stem.endswith("-en") else f"{stem}-en.html"
+        if twin not in files:
+            twin = f"{stem[:-3]}-bn.html" if stem.endswith("-en") else (f"{stem[:-3]}-en.html" if stem.endswith("-bn") else "")
+        n += restyle(OUT / name, twin if twin in files and not is_forward(OUT / twin) else "")
+    return n
+
+
+def is_forward(path):
+    return bool(re.search(r'http-equiv=["\']refresh', path.read_text(encoding="utf-8"), re.I))
+
+
+def main():
+    posts, errors, waiting = load_posts()
+    legacy, more = load_legacy({p[l]["url"] for p in posts for l in LANGS})
+    errors += more
+    for w in waiting:
+        print("Not published yet:", w)
+    if errors:
+        print("Please fix:\n  " + "\n  ".join(errors))
+        return 1
+    items = sorted(posts + legacy, key=lambda i: i.get("date") or "", reverse=True)
+    if "--check" in sys.argv:
+        print(f"Sources are fine: {len(posts)} Markdown article(s), {len(legacy)} older article(s)")
+        return 0
+    build_lists(items)
+    build_posts(items)
+    build_pages()
+    n = restyle_all()
+    for tool in ("rebuild-publication-index.py", "build-sitemap.py"):
+        subprocess.run([sys.executable, str(ROOT / "tools" / tool)], check=True)
+    print(f"{len(items)} articles listed; {len(written)} page(s) written, of which {n} older article(s)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

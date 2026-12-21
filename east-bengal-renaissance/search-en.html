@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-build="ebr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search | East Bengal Renaissance</title><meta name="description" content="Search titles and summaries.">
+<link rel="canonical" href="https://hkikramul.github.io/east-bengal-renaissance/search-en.html"><link rel="alternate" hreflang="bn" href="https://hkikramul.github.io/east-bengal-renaissance/search.html"><link rel="alternate" hreflang="en" href="https://hkikramul.github.io/east-bengal-renaissance/search-en.html"><link rel="alternate" hreflang="x-default" href="https://hkikramul.github.io/east-bengal-renaissance/search.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="East Bengal Renaissance"><meta property="og:title" content="Search"><meta property="og:description" content="Search titles and summaries."><meta property="og:url" content="https://hkikramul.github.io/east-bengal-renaissance/search-en.html"><meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://hkikramul.github.io/east-bengal-renaissance/share-card.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/east-bengal-renaissance/site.css?v=20261221"><link rel="alternate" type="application/rss+xml" title="RSS" href="/east-bengal-renaissance/feed.xml"><link rel="manifest" href="/east-bengal-renaissance/manifest.webmanifest"><link rel="icon" href="/east-bengal-renaissance/app-icon-192.png"><link rel="apple-touch-icon" href="/east-bengal-renaissance/app-icon-192.png"></head>
+<body class="ebr"><a class="ebr-skip" href="#main">Skip to content</a>
+<!--ebr:bar--><div class="ebr-bar" role="banner"><div class="ebr-in"><a class="ebr-name" href="/east-bengal-renaissance/index-en.html">East Bengal Renaissance</a><div class="ebr-tag">Land, labour, community and knowledge</div><div class="ebr-nav" role="navigation" aria-label="Main menu"><a href="/east-bengal-renaissance/index-en.html">Home</a><a href="/east-bengal-renaissance/archive-en.html">Archive</a><a href="/east-bengal-renaissance/topics-en.html">Topics</a><a href="/east-bengal-renaissance/programmes-en.html">Research</a><a href="/east-bengal-renaissance/our-commitment-en.html">About</a><a href="/east-bengal-renaissance/search-en.html" aria-current=page>Search</a><a class="ebr-lang" href="/east-bengal-renaissance/search.html" lang="bn" hreflang="bn">বাংলা</a></div></div></div><!--/ebr:bar-->
+<main id="main" class="ebr-in"><div class="ebr-head"><h1>Search</h1><p>Search titles and summaries.</p></div><form class="ebr-search" role="search"><input id="q" name="q" type="search" autocomplete="off" aria-label="Search" placeholder="What are you looking for?"></form><div id="n" class="ebr-meta" role="status"></div><ul id="r" class="ebr-list"></ul><noscript><p>Search needs JavaScript.</p></noscript></main>
+<!--ebr:foot--><div class="ebr-foot" role="contentinfo"><div class="ebr-in"><div class="ebr-copy">© 2026 East Bengal Renaissance</div><div class="ebr-links"><a href="/east-bengal-renaissance/editor-en.html">Editorial desk</a><a href="/east-bengal-renaissance/editorial-policy-en.html">Editorial policy and corrections</a><a href="/east-bengal-renaissance/observatories-en.html">Observatory</a><a href="/east-bengal-renaissance/app-library.html">Reading list</a><a href="/east-bengal-renaissance/reuse-privacy-en.html#free-to-read">Licence: CC BY-NC-ND 4.0</a><a href="/east-bengal-renaissance/feed.xml">RSS</a></div></div></div><!--/ebr:foot-->
+<script>(function(){
+var q=document.getElementById('q'),r=document.getElementById('r'),n=document.getElementById('n'),bn=document.documentElement.lang==='bn',data=[];
+function norm(s){return s.normalize('NFC').toLowerCase()}
+function digits(v){return bn?String(v).replace(/[0-9]/g,function(d){return '০১২৩৪৫৬৭৮৯'[d]}):String(v)}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function run(){
+ var words=norm(q.value).split(/\s+/).filter(Boolean);r.textContent='';n.textContent='';
+ if(!words.length||!data.length)return;
+ var hits=[];
+ data.forEach(function(d,i){var a=norm(d[0]),b=norm(d[3]+' '+d[4]),s=0;
+  for(var k=0;k<words.length;k++){if(a.indexOf(words[k])>-1)s+=3;else if(b.indexOf(words[k])>-1)s+=1;else return}
+  hits.push([s,i])});
+ hits.sort(function(x,y){return y[0]-x[0]||x[1]-y[1]});
+ n.textContent=hits.length?digits(hits.length)+" articles":"Nothing found. Try another word.";
+ hits.slice(0,60).forEach(function(h){var d=data[h[1]],li=el('li'),t=el('h2'),a=el('a','',d[0]);a.href=d[1];t.append(a);
+  li.append(t,el('div','ebr-meta',(d[2]?d[2]+' · ':'')+d[3]));if(d[4])li.append(el('p','',d[4]));r.append(li)});
+ history.replaceState(null,'',location.pathname+'?q='+encodeURIComponent(q.value));
+}
+q.form.addEventListener('submit',function(e){e.preventDefault();run()});q.addEventListener('input',run);
+q.value=new URLSearchParams(location.search).get('q')||'';
+fetch('/east-bengal-renaissance/search-index-en.json').then(function(x){return x.json()}).then(function(d){data=d;run()});
+if(!q.value)q.focus();
+})()</script></body></html>

@@ -1,4 +1,179 @@
+media:
+  input: east-bengal-renaissance/images
+  output: /east-bengal-renaissance/images
 content:
+- name: ebr_bn
+  label: EBR লেখা · বাংলা
+  type: collection
+  path: content/ebr/bn
+  filename: '{fields.slug}.md'
+  format: yaml-frontmatter
+  view:
+    fields:
+    - title
+    - date
+    - category
+    sort:
+    - date
+    default:
+      sort: date
+      order: desc
+  fields:
+  - name: slug
+    label: ঠিকানা (ইংরেজি ছোট হাতের অক্ষর, যেমন river-rights)
+    type: string
+    required: true
+    pattern:
+      regex: ^[a-z0-9]+(-[a-z0-9]+)*$
+      message: Use small English letters, digits and hyphens.
+  - name: title
+    label: শিরোনাম
+    type: string
+    required: true
+  - name: date
+    label: তারিখ
+    type: date
+    required: true
+  - name: category
+    label: বিষয়
+    type: select
+    required: true
+    options:
+      values:
+      - value: '1971'
+        label: একাত্তর
+      - value: history
+        label: ইতিহাস
+      - value: labour
+        label: শ্রম ও অর্থনীতি
+      - value: politics
+        label: রাষ্ট্র ও রাজনীতি
+      - value: society
+        label: সমাজ ও চিন্তা
+      - value: indigenous
+        label: আদিবাসী ও পাহাড়
+      - value: religion
+        label: ধর্ম
+      - value: culture
+        label: সংস্কৃতি
+      - value: science
+        label: বিজ্ঞান ও প্রযুক্তি
+      - value: data
+        label: ডেটা ট্র্যাকার
+      - value: news
+        label: সংবাদ ও মতামত
+      - value: personal
+        label: ব্যক্তিগত
+  - name: summary
+    label: সারাংশ
+    type: text
+    required: true
+  - name: author
+    label: লেখক (খালি রাখলে সম্পাদকীয় ডেস্ক)
+    type: string
+  - name: image
+    label: ছবি
+    type: image
+  - name: image_alt
+    label: ছবির বর্ণনা
+    type: string
+  - name: image_credit
+    label: ছবির স্বত্ব
+    type: string
+  - name: draft
+    label: খসড়া (প্রকাশ হবে না)
+    type: boolean
+  - name: body
+    label: লেখা
+    type: code
+    options:
+      format: markdown
+- name: ebr_en
+  label: EBR article · English
+  type: collection
+  path: content/ebr/en
+  filename: '{fields.slug}.md'
+  format: yaml-frontmatter
+  view:
+    fields:
+    - title
+    - date
+    - category
+    sort:
+    - date
+    default:
+      sort: date
+      order: desc
+  fields:
+  - name: slug
+    label: Address (same as the Bangla edition)
+    type: string
+    required: true
+    pattern:
+      regex: ^[a-z0-9]+(-[a-z0-9]+)*$
+      message: Use small English letters, digits and hyphens.
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: date
+    label: Date
+    type: date
+    required: true
+  - name: category
+    label: Topic
+    type: select
+    required: true
+    options:
+      values:
+      - value: '1971'
+        label: '1971'
+      - value: history
+        label: History
+      - value: labour
+        label: Labour and economy
+      - value: politics
+        label: State and politics
+      - value: society
+        label: Society and thought
+      - value: indigenous
+        label: Indigenous peoples and the hills
+      - value: religion
+        label: Religion
+      - value: culture
+        label: Culture
+      - value: science
+        label: Science and technology
+      - value: data
+        label: Data trackers
+      - value: news
+        label: News and opinion
+      - value: personal
+        label: Personal
+  - name: summary
+    label: Summary
+    type: text
+    required: true
+  - name: author
+    label: 'Author (empty: Editorial desk)'
+    type: string
+  - name: image
+    label: Picture
+    type: image
+  - name: image_alt
+    label: Picture description
+    type: string
+  - name: image_credit
+    label: Picture credit
+    type: string
+  - name: draft
+    label: Draft (not published)
+    type: boolean
+  - name: body
+    label: Text
+    type: code
+    options:
+      format: markdown
 - name: academic_home
   label: Academic · Home & headline
   type: file
