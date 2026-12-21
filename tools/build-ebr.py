@@ -268,7 +268,7 @@ def build_lists(items):
                     + f'</ul><div class="ebr-pager">{newer}<span>{t["page"].format(num(n, lang), num(len(pages), lang))}</span>{older}</div></main>')
             script = ""
             if n == 1:
-                script = ("<script>(function(){var h=location.hash.slice(1);if(" + json.dumps(OLD_HOME_ANCHORS)
+                script = ("<script>(function f(){onhashchange=f;var h=location.hash.slice(1);if(" + json.dumps(OLD_HOME_ANCHORS)
                           + f'.indexOf(h)>-1)location.replace("{BASE}programmes{suffix(lang)}.html#"+h)}})()</script>')
             ld = {"@context": "https://schema.org", "@type": "ResearchOrganization", "name": SITE["en"]["name"],
                   "alternateName": SITE["bn"]["name"], "url": ORIGIN + BASE, "description": c["description"],
