@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-labelledby="title desc">
+  <title id="title">ক্লডকে শুধু প্রশ্ন নয়, একটি লক্ষ্য দিন</title>
+  <desc id="desc">চার ধাপের সহজ কৌশল: লক্ষ্য, প্রেক্ষাপট, ফলের ধরন, যাচাই। বিজ্ঞানজিজ্ঞাসার একটি ধারণাভিত্তিক ভেক্টর চিত্র।</desc>
+  <rect width="1080" height="1080" rx="32" fill="#f7f6ef"/>
+  <rect x="40" y="40" width="1000" height="1000" rx="26" fill="none" stroke="#173e32" stroke-width="4"/>
+  <path d="M70 196H1010" stroke="#c5d0c5" stroke-width="3"/>
+  <text x="86" y="112" fill="#275b47" font-family="'Noto Sans Bengali',sans-serif" font-size="32" font-weight="700">বিজ্ঞানজিজ্ঞাসা</text>
+  <text x="86" y="170" fill="#677a6e" font-family="'Noto Sans Bengali',sans-serif" font-size="22">কাজের সহজ কৌশল</text>
+
+  <text x="86" y="290" fill="#173e32" font-family="'Noto Sans Bengali',sans-serif" font-size="56" font-weight="800">ক্লডকে শুধু প্রশ্ন নয়,</text>
+  <text x="86" y="365" fill="#173e32" font-family="'Noto Sans Bengali',sans-serif" font-size="64" font-weight="800">একটি লক্ষ্য দিন</text>
+  <text x="86" y="418" fill="#52675d" font-family="'Noto Sans Bengali',sans-serif" font-size="28">ভালো ফলের জন্য কাজটি চার ধাপে স্পষ্ট করুন</text>
+
+  <g transform="translate(0 0)" font-family="'Noto Sans Bengali',sans-serif">
+    <path d="M150 545H905" stroke="#9caf9f" stroke-width="8" stroke-linecap="round"/>
+    <path d="m882 527 30 18-30 18" fill="none" stroke="#9caf9f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g>
+      <circle cx="170" cy="545" r="56" fill="#2c7255"/><text x="170" y="554" text-anchor="middle" fill="#fff" font-size="34" font-weight="700">১</text>
+      <circle cx="410" cy="545" r="56" fill="#c96d47"/><text x="410" y="554" text-anchor="middle" fill="#fff" font-size="34" font-weight="700">২</text>
+      <circle cx="650" cy="545" r="56" fill="#537c88"/><text x="650" y="554" text-anchor="middle" fill="#fff" font-size="34" font-weight="700">৩</text>
+      <circle cx="890" cy="545" r="56" fill="#6c7e56"/><text x="890" y="554" text-anchor="middle" fill="#fff" font-size="34" font-weight="700">৪</text>
+    </g>
+    <g fill="#203b31" text-anchor="middle" font-size="30" font-weight="700">
+      <text x="170" y="650">লক্ষ্য</text>
+      <text x="410" y="650">প্রেক্ষাপট</text>
+      <text x="650" y="650">ফলের ধরন</text>
+      <text x="890" y="650">যাচাই</text>
+    </g>
+  </g>
+
+  <rect x="86" y="720" width="908" height="178" rx="20" fill="#e8eee8" stroke="#cad6cb" stroke-width="2"/>
+  <path d="M118 765h32m-16-16v32" stroke="#c96d47" stroke-width="7" stroke-linecap="round"/>
+  <text x="175" y="779" fill="#234b39" font-family="'Noto Sans Bengali',sans-serif" font-size="29" font-weight="700">প্রথমে খসড়া চাইুন; শেষে নিজে যাচাই করুন।</text>
+  <text x="175" y="832" fill="#4f6257" font-family="'Noto Sans Bengali',sans-serif" font-size="26">প্রয়োজনীয় তথ্য দিন, অনিশ্চয়তা আলাদা করতে বলুন।</text>
+  <text x="86" y="964" fill="#587066" font-family="'Noto Sans Bengali',sans-serif" font-size="22">ধারণাভিত্তিক ভেক্টর চিত্র; এআই দিয়ে তৈরি ছবি নয়</text>
+  <text x="994" y="964" text-anchor="end" fill="#587066" font-family="'Noto Sans Bengali',sans-serif" font-size="22">বিজ্ঞানজিজ্ঞাসা</text>
+</svg>

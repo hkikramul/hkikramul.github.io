@@ -48,18 +48,6 @@
     "date": "2026-12-20"
   },
   {
-    "title": "জনযুদ্ধের স্বীকৃতি কার জন্য? মুক্তিযুদ্ধের রাষ্ট্রীয় সম্মাননার গণতান্ত্রিক ও অন্তর্ভুক্তিমূলক পুনর্গঠন",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-inclusive-national-honours.html",
-    "description": "১৯৭৩ সালের বীরত্বসূচক খেতাবের বণ্টন, বেসামরিক শ্রম, নারী ও আদিবাসী জনগোষ্ঠীর অবদান এবং একটি বহুমাত্রিক জাতীয় সম্মাননা কাঠামোর প্রস্তাব।",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "Whose War, Whose Recognition? Reimagining Bangladesh’s Liberation War Honours through Diversity, Equity and Inclusion",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-inclusive-national-honours-en.html",
-    "description": "An examination of the 1973 gallantry awards, civilian labour, women and Indigenous communities, with a proposal for a more inclusive national honours framework.",
-    "date": "2026-12-19"
-  },
-  {
     "title": "ইতিহাসের কাছে দায়বদ্ধ এক বুদ্ধিজীবী: বদরুদ্দীন উমরের ৯৫তম জন্মবার্ষিকীতে শ্রদ্ধাঞ্জলি",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/badruddin-umar-tribute.html",
     "description": "ভাষা আন্দোলনের ইতিহাস, সাম্প্রদায়িকতা ও সংস্কৃতি, শ্রেণিসম্পর্ক এবং রাজনৈতিক গণবুদ্ধিজীবী হিসেবে বদরুদ্দীন উমরের উত্তরাধিকারের প্রতি সমালোচনামূলক শ্রদ্ধাঞ্জলি।",
@@ -70,6 +58,18 @@
     "url": "https://hkikramul.github.io/east-bengal-renaissance/badruddin-umar-tribute-en.html",
     "description": "A critical tribute to Badruddin Umar’s research on the Language Movement, communalism, culture, class relations and the legacy of a politically engaged public intellectual.",
     "date": "2026-12-20"
+  },
+  {
+    "title": "জনযুদ্ধের স্বীকৃতি কার জন্য? মুক্তিযুদ্ধের রাষ্ট্রীয় সম্মাননার গণতান্ত্রিক ও অন্তর্ভুক্তিমূলক পুনর্গঠন",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-inclusive-national-honours.html",
+    "description": "১৯৭৩ সালের বীরত্বসূচক খেতাবের বণ্টন, বেসামরিক শ্রম, নারী ও আদিবাসী জনগোষ্ঠীর অবদান এবং একটি বহুমাত্রিক জাতীয় সম্মাননা কাঠামোর প্রস্তাব।",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Whose War, Whose Recognition? Reimagining Bangladesh’s Liberation War Honours through Diversity, Equity and Inclusion",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-inclusive-national-honours-en.html",
+    "description": "An examination of the 1973 gallantry awards, civilian labour, women and Indigenous communities, with a proposal for a more inclusive national honours framework.",
+    "date": "2026-12-19"
   },
   {
     "title": "বদ্বীপভিত্তিক পরিবেশবাদী গণতান্ত্রিক সমাজতন্ত্র",
@@ -132,6 +132,110 @@
     "date": "2026-12-19"
   },
   {
+    "title": "The Architects of Statistics: From Theory to Computation",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/architects-of-statistics-en.html",
+    "description": "The work, practical applications and scientific significance of 27 statisticians across theory, computation, biostatistics, statistical learning and causal inference.",
+    "date": "2026-12-19",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/architects-of-statistics-en.html"
+  },
+  {
+    "title": "পরিসংখ্যানের স্থপতিরা: Theory থেকে Computation",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/architects-of-statistics.html",
+    "description": "২৭ জন পরিসংখ্যানবিদের কাজ, বাস্তব প্রয়োগ ও বৈজ্ঞানিক গুরুত্ব; তত্ত্ব, কম্পিউটেশন, বায়োস্ট্যাটিস্টিকস, মেশিন লার্নিং ও Causal Inference।",
+    "date": "2026-12-19",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/architects-of-statistics.html"
+  },
+  {
+    "title": "The Right to Know — Medical Prognosis, Uncertainty and Patient Autonomy",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/right-to-know-medical-prognosis-en.html",
+    "description": "The right to know a serious medical prognosis, statistical uncertainty about survival, the SPIKES communication protocol and patient dignity in Bangladesh.",
+    "date": "2026-12-19",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/right-to-know-medical-prognosis-en.html"
+  },
+  {
+    "title": "নিজের মৃত্যুর সত্য জানার অধিকার — চিকিৎসাবিজ্ঞান, অনিশ্চয়তা ও রোগীর স্বায়ত্তশাসন",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/right-to-know-medical-prognosis.html",
+    "description": "গুরুতর রোগে সত্য জানার অধিকার, আয়ুষ্কালের পরিসংখ্যানগত অনিশ্চয়তা, SPIKES যোগাযোগ পদ্ধতি ও বাংলাদেশের চিকিৎসাব্যবস্থায় রোগীর মর্যাদা।",
+    "date": "2026-12-19",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/right-to-know-medical-prognosis.html"
+  },
+  {
+    "title": "Press Under Attack: One Year Without Charge Sheets",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/press-under-attack-accountability-en.html",
+    "description": "A visual evidence review of the attacks on The Daily Star and Prothom Alo: nine missed investigation deadlines, 40 arrests and neither charge sheet filed.",
+    "date": "2026-12-19",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/analysis/press-under-attack-accountability-en.html"
+  },
+  {
+    "title": "আক্রমণের মুখে সংবাদমাধ্যম: এক বছরেও অভিযোগপত্র নেই",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/analysis/press-under-attack-accountability-bn.html",
+    "description": "দ্য ডেইলি স্টার ও প্রথম আলোতে হামলার প্রমাণ পর্যালোচনা: নয়টি অতিক্রান্ত সময়সীমা, ৪০ জন গ্রেপ্তার, কোনো মামলাতেই অভিযোগপত্র নেই।",
+    "date": "2026-12-19",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/analysis/press-under-attack-accountability-bn.html"
+  },
+  {
+    "title": "জল, জঙ্গল, জমিন ও সার্বভৌমত্ব: ভারতের উন্নয়ন মডেল এবং আধিপত্যবাদের রাজনীতি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/editorial/india-land-forest-sovereignty-bn.html",
+    "description": "আদিবাসীদের ভূমি ও বনাধিকার, আসামের উচ্ছেদ এবং বাংলাদেশের সার্বভৌমত্বের প্রশ্নে আমাদের অবস্থান: আধিপত্যের বিরুদ্ধে, নিপীড়িত মানুষের পক্ষে।",
+    "date": "2026-12-19",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/editorial/india-land-forest-sovereignty-bn.html"
+  },
+  {
+    "title": "দল নিষিদ্ধ হতে পারে, মানুষের জীবনের অধিকার নয়",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/editorial/political-identity-right-to-life-bn.html",
+    "description": "রাষ্ট্রীয় সহিংসতা, রাজনৈতিক প্রতিহিংসা ও গণতান্ত্রিক বাংলাদেশের ভবিষ্যৎ",
+    "date": "2026-12-19",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/editorial/political-identity-right-to-life-bn.html"
+  },
+  {
+    "title": "৬৫১টি হীরা উদ্ধারের পর দুই পরিচয়ে ২০১ বার বাংলাদেশে প্রবেশের অভিযোগ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/reporting/dhaka-airport-diamond-seizure-dual-identity-bn.html",
+    "description": "১৩ ডিসেম্বর হীরা উদ্ধারের তথ্য জানিয়েছে কাস্টমস গোয়েন্দা অধিদপ্তর। পরবর্তী প্রতিবেদনে ভিন্ন পরিচয়ে দীর্ঘদিন যাতায়াতের অভিযোগ উঠেছে; ইমিগ্রেশন নথি ও যাতায়াতের উদ্দেশ্য স্বাধীনভাবে যাচাই করা যায়নি।",
+    "date": "2026-12-19",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/reporting/dhaka-airport-diamond-seizure-dual-identity-bn.html"
+  },
+  {
+    "title": "Land, Forests and Sovereignty: India’s Development Model and the Politics of Hegemony",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/editorial/india-land-forest-sovereignty-en.html",
+    "description": "From Adivasi land and forest rights to evictions in Assam and Bangladesh’s sovereignty, our position is clear: stand against domination and with the people who bear its costs.",
+    "date": "2026-12-19",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/editorial/india-land-forest-sovereignty-en.html"
+  },
+  {
+    "title": "A Party’s Activities May Be Banned. The Right to Life Cannot Be.",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/editorial/political-identity-right-to-life-en.html",
+    "description": "State violence, political retaliation and the future of a democratic Bangladesh",
+    "date": "2026-12-19",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/editorial/political-identity-right-to-life-en.html"
+  },
+  {
+    "title": "Jets, Drones and an Arms Plant: Who Pays for Bangladesh’s Post-Hasina Arms Push?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/reporting/bangladesh-post-hasina-arms-push-en.html",
+    "description": "Bangladesh is negotiating 20 Chinese fighter jets, has handed a closed textile mill’s land to the Army for an arms factory and is buying from five governments. Parliament has heard plans, not costs.",
+    "date": "2026-12-19",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/reporting/bangladesh-post-hasina-arms-push-en.html"
+  },
+  {
+    "title": "After 651 diamonds seized at Dhaka airport, report alleges dual identities and 201 entries",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/reporting/dhaka-airport-diamond-seizure-dual-identity-en.html",
+    "description": "Customs officials confirmed the seizure on 13 December. A subsequent news report alleges years of travel under different identities; the immigration records and purpose of the journeys have not been independently verified.",
+    "date": "2026-12-19",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/reporting/dhaka-airport-diamond-seizure-dual-identity-en.html"
+  },
+  {
     "title": "কৃষি সম্প্রসারণ তত্ত্বের পুনর্মূল্যায়ন: পূর্ববঙ্গে ইসলামের বিস্তারের একটি পরিমাণগত ও গুণগত ঐতিহাসিক অনুসন্ধান",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/beyond-the-agrarian-frontier.html",
     "description": "রিচার্ড এম. ইটনের পূর্ববঙ্গে ইসলাম বিস্তারের ব্যাখ্যাকে পুনর্নির্মাণ ও পরীক্ষা করার প্রস্তাবিত গবেষণা: ঐতিহাসিক জিআইএস, পরিমাণগত বিশ্লেষণ, আর্কাইভাল অনুসন্ধান ও গুণগত প্রক্রিয়া বিশ্লেষণ।",
@@ -154,6 +258,22 @@
     "url": "https://hkikramul.github.io/east-bengal-renaissance/socialism-beyond-the-myths-en.html",
     "description": "A proposed research series on socialism, communism, the Soviet Union, Mao-era China, Cuba and comparative political economy, centred on working people's lives and historical evidence.",
     "date": "2026-12-18"
+  },
+  {
+    "title": "Teaching Science or Teaching Scientific Thinking?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/grade-3-science-textbook-review-en.html",
+    "description": "A comprehensive chapter-level review of Bangladesh’s Grade III Primary Science textbook: accuracy, inquiry, safety, equity and reform.",
+    "date": "2026-12-18",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/grade-3-science-textbook-review-en.html"
+  },
+  {
+    "title": "বিজ্ঞান শেখানো, নাকি বৈজ্ঞানিকভাবে চিন্তা করতে শেখানো?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/grade-3-science-textbook-review.html",
+    "description": "তৃতীয় শ্রেণির প্রাথমিক বিজ্ঞান পাঠ্যপুস্তকের পূর্ণাঙ্গ অধ্যায়ভিত্তিক পর্যালোচনা: বৈজ্ঞানিক যথার্থতা, শিক্ষণপদ্ধতি, স্বাস্থ্য ও নিরাপত্তা এবং সংস্কারের রূপরেখা।",
+    "date": "2026-12-18",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/grade-3-science-textbook-review.html"
   },
   {
     "title": "বাংলাদেশে রাষ্ট্রীয় বাহিনীর বিরুদ্ধে বিচারবহির্ভূত হত্যার অভিযোগ: ডেটা ট্র্যাকার",
@@ -288,6 +408,22 @@
     "date": "2026-12-16"
   },
   {
+    "title": "Debabrata Basu (1924–2001): The Son of Dhaka Who Challenged the Foundations of Statistics",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/debabrata-basu-en.html",
+    "description": "Basu’s life, theorem and famous fifty-elephant sampling example.",
+    "date": "2026-12-16",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/debabrata-basu-en.html"
+  },
+  {
+    "title": "দেবব্রত বসু (১৯২৪–২০০১): ঢাকার সন্তান, যিনি পরিসংখ্যানের ভিত্তিকে নতুন করে ভাবতে শিখিয়েছিলেন",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/debabrata-basu.html",
+    "description": "দেবব্রত বসুর জীবন, Basu’s Theorem এবং পঞ্চাশটি হাতির গল্প।",
+    "date": "2026-12-16",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/debabrata-basu.html"
+  },
+  {
     "title": "What Does a Public Intellectual Do? Working-Class Knowledge, Power and Accountability",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/working-class-intellectuals-en.html",
     "description": "An analysis of public intellectuals, working-class knowledge and the political accountability of intellectual work.",
@@ -310,6 +446,22 @@
     "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-killing-fields-map.html",
     "description": "একাত্তরের যেসব বধ্যভূমি, গণকবর, গণহত্যাস্থল ও নির্যাতনকেন্দ্রের বিবরণ প্রকাশিত সূত্রে আছে, তার ১৫২টি এক মানচিত্রে: কোথায়, কবে, কারা দায়ী, আর সূত্রে কতজন নিহতের কথা আছে। কোনো সংখ্যা বা অবস্থান অনুমানে বসানো হয়নি।",
     "date": "2026-12-15"
+  },
+  {
+    "title": "“We Can No Longer Be Confident”: What Anthropic’s Model 7 Report Says About AI Safety",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/ai-model-7-alignment-risk-en.html",
+    "description": "An AI company says its safeguards might not catch its newest model. What the evidence shows, and its limits.",
+    "date": "2026-12-15",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/ai-model-7-alignment-risk-en.html"
+  },
+  {
+    "title": "“আর নিশ্চিত থাকতে পারছি না”: মডেল ৭ নিয়ে অ্যান্থ্রপিকের রিপোর্ট এআই নিরাপত্তা নিয়ে কী বলছে",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/ai-model-7-alignment-risk.html",
+    "description": "এক এআই কোম্পানি বলছে, তাদের নতুন মডেলকে হয়তো তারা নিজেরাই ধরতে পারবে না। প্রমাণ কী দেখাচ্ছে, আর তার সীমা কোথায়।",
+    "date": "2026-12-15",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/ai-model-7-alignment-risk.html"
   },
   {
     "title": "Their stories deserve to be heard: the Birangonas of 1971",
@@ -346,6 +498,70 @@
     "url": "https://hkikramul.github.io/east-bengal-renaissance/organic-intellectuals-democracy.html",
     "description": "একাত্তরের ঘাতকেরা ভেবেছিল জাতির চিন্তা থাকে কয়েকটা মাথায়। একাত্তর, নব্বই, দেড় দশকের দমন আর জুলাইয়ের অভিজ্ঞতা দেখায়, গণতন্ত্র টেকে তখনই যখন চিন্তা ছড়িয়ে থাকে গ্রামের শিক্ষক, শ্রমিক সংগঠক আর হাটের মানুষের মধ্যে।",
     "date": "2026-12-14"
+  },
+  {
+    "title": "Satyendra Nath Bose: The Dhaka Teacher Who Gave His Name to a Family of Particles",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/satyendra-nath-bose-en.html",
+    "description": "A four-page paper written in Dhaka, translated and published by Einstein himself. Today a whole family of particles bears his name: the boson.",
+    "date": "2026-12-14",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/satyendra-nath-bose-en.html"
+  },
+  {
+    "title": "সত্যেন্দ্রনাথ বসু: ঢাকার শিক্ষক, যাঁর নামে কণাদের এক পরিবার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/satyendra-nath-bose.html",
+    "description": "ঢাকায় বসে লেখা চার পাতার এক পেপার, যা আইনস্টাইন নিজে অনুবাদ করে ছাপালেন। কণাদের একটা গোটা পরিবার আজ তাঁর নামে: বোসন।",
+    "date": "2026-12-14",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/satyendra-nath-bose.html"
+  },
+  {
+    "title": "A Map of the Fruit Fly’s Brain Gets a Virtual Body",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/virtual-fruit-fly-connectome-body-en.html",
+    "description": "From a brain map to walking and turning: a new computer model, and its limits.",
+    "date": "2026-12-14",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/virtual-fruit-fly-connectome-body-en.html"
+  },
+  {
+    "title": "ফলের মাছির মস্তিষ্ক-মানচিত্র পেল একটা ভার্চুয়াল শরীর",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/virtual-fruit-fly-connectome-body.html",
+    "description": "মস্তিষ্কের মানচিত্র থেকে হাঁটা ও বাঁক নেওয়া বোঝার চেষ্টা: নতুন কম্পিউটার মডেল, আর তার সীমা।",
+    "date": "2026-12-14",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/virtual-fruit-fly-connectome-body.html"
+  },
+  {
+    "title": "Netra News, Call Records and the Question of Accountability",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/netra-cdr-miraj-sheikh-accountability-en.html",
+    "description": "Netra News used call detail records to place missing Mongla fisherman Miraj Sheikh near a Coast Guard base. Asking how it got the records is fair. It cannot replace the bigger question: where is Miraj Sheikh?",
+    "date": "2026-12-14",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/analysis/netra-cdr-miraj-sheikh-accountability-en.html"
+  },
+  {
+    "title": "নেত্র নিউজ, সিডিআর ও জবাবদিহির প্রশ্ন",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/analysis/netra-cdr-miraj-sheikh-accountability-bn.html",
+    "description": "কল ডিটেইল রেকর্ড বিশ্লেষণ করে নেত্র নিউজ দেখিয়েছে, নিখোঁজ জেলে মিরাজ শেখের সিম কোস্ট গার্ডের দপ্তরের কাছের টাওয়ারে যুক্ত ছিল। রেকর্ড কোথা থেকে এল, সে প্রশ্ন ন্যায্য। কিন্তু তা বড় প্রশ্নকে ঢাকতে পারে না: মিরাজ শেখ কোথায়?",
+    "date": "2026-12-14",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/analysis/netra-cdr-miraj-sheikh-accountability-bn.html"
+  },
+  {
+    "title": "সিইওদের ভ্যান্স: সমৃদ্ধির ভাগ দিন, নইলে আমেরিকায় আসবে সমাজতন্ত্র",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/reporting/vance-ceos-inequality-socialism-warning-bn.html",
+    "description": "মার্কিন ভাইস প্রেসিডেন্ট জেডি ভ্যান্স শীর্ষ প্রধান নির্বাহীদের সতর্ক করেছেন, উৎপাদনশীলতার লাভে শ্রমিকেরা ভাগ না পেলে যুক্তরাষ্ট্র সমাজতন্ত্রের দিকে ঝুঁকবে। তাঁর প্রস্তাব মালিকের ইচ্ছায় মজুরি ও স্টকের ভাগ, শ্রমিকের ক্ষমতা নয়।",
+    "date": "2026-12-14",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/reporting/vance-ceos-inequality-socialism-warning-bn.html"
+  },
+  {
+    "title": "Vance Tells CEOs: Share the Prosperity or America Gets Socialism",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/reporting/vance-ceos-inequality-socialism-warning-en.html",
+    "description": "US Vice President JD Vance warned Fortune 100 chief executives that if workers do not share in productivity gains, the US will turn to socialism. He asked for voluntary wage and stock sharing, not workers’ power.",
+    "date": "2026-12-14",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/reporting/vance-ceos-inequality-socialism-warning-en.html"
   },
   {
     "title": "Bauls, Fakirs and Lalon: From the Charyapada to Today’s Crisis",
@@ -394,6 +610,86 @@
     "url": "https://hkikramul.github.io/east-bengal-renaissance/martyred-intellectuals-day-labour-history.html",
     "description": "শহীদ বুদ্ধিজীবীর রাষ্ট্রীয় সংজ্ঞা শুরু হয় ‘বাঙালি’ শব্দ দিয়ে, আর তার পেশার তালিকায় শ্রমিক-কৃষকের জায়গা নেই। চা-বাগান, পাটকল আর চুকনগরের নিহতরা কেন ১৪ ডিসেম্বরের স্মৃতির বাইরে: শ্রমের ইতিহাস থেকে একটি বিশ্লেষণ।",
     "date": "2026-12-13"
+  },
+  {
+    "title": "Paid Less Every Year: How Bangladeshi Families Lost Buying Power Since 2020, in Data",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/bangladesh-purchasing-power-data-en.html",
+    "description": "For 58 months in a row, prices in Bangladesh have risen faster than wages. Tk 100 of wages from 2019-20 buys about Tk 94 of goods today, and a garment worker’s pay floor lost about a quarter of its value before each raise.",
+    "date": "2026-12-13",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/analysis/bangladesh-purchasing-power-data-en.html"
+  },
+  {
+    "title": "Killed at the Border: 26 Years of BSF Violence Against Bangladeshis, in Data",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/bsf-border-killings-data-en.html",
+    "description": "At least 1,353 Bangladeshis were killed by India’s Border Security Force from 2000 to May 2026, by Odhikar’s count. How three tallies compare, where the gaps are, and why almost no one is held to account.",
+    "date": "2026-12-13",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/analysis/bsf-border-killings-data-en.html"
+  },
+  {
+    "title": "প্রতি বছর কম মজুরি: ২০২০ থেকে বাংলাদেশি পরিবারের ক্রয়ক্ষমতা কতটা কমেছে, তথ্যে",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/analysis/bangladesh-purchasing-power-data-bn.html",
+    "description": "টানা ৫৮ মাস ধরে বাংলাদেশে দাম বেড়েছে মজুরির চেয়ে দ্রুত। ২০১৯-২০ সালের ১০০ টাকা মজুরি দিয়ে আজ মোটামুটি ৯৪ টাকার জিনিস কেনা যায়, আর প্রতিটি বৃদ্ধির আগে পোশাকশ্রমিকের ন্যূনতম মজুরির প্রায় এক-চতুর্থাংশ মূল্য হারিয়ে গেছে।",
+    "date": "2026-12-13",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/analysis/bangladesh-purchasing-power-data-bn.html"
+  },
+  {
+    "title": "সীমান্তে নিহত: বাংলাদেশিদের ওপর বিএসএফের সহিংসতার ২৬ বছর, তথ্যে",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/analysis/bsf-border-killings-data-bn.html",
+    "description": "অধিকারের হিসাবে ২০০০ থেকে মে ২০২৬ পর্যন্ত ভারতের সীমান্তরক্ষী বাহিনীর হাতে অন্তত ১,৩৫৩ বাংলাদেশি নিহত। তিনটি হিসাব কীভাবে মেলে, কোথায় ফাঁক, আর কেন প্রায় কারও জবাবদিহি হয় না।",
+    "date": "2026-12-13",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/analysis/bsf-border-killings-data-bn.html"
+  },
+  {
+    "title": "বাংলাদেশের আরেকটা ডিজিটাল নিরাপত্তা আইন দরকার নেই",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/editorial/cyber-security-act-2026-free-speech-bn.html",
+    "description": "সাইবার সুরক্ষা আইন ২০২৬-এর কথা ছিল ৫৭ ধারা আর ডিএসএর যুগ শেষ করা। এখন যে সংশোধনী তৈরি হচ্ছে, তা গুজব আর মানহানির জন্য আবার জেল ফিরিয়ে আনবে। এটি প্রত্যাহার করা হোক।",
+    "date": "2026-12-13",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/editorial/cyber-security-act-2026-free-speech-bn.html"
+  },
+  {
+    "title": "গঙ্গার পানি দিল্লির রেশন নয়",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/editorial/ganges-treaty-expiry-river-rights-bn.html",
+    "description": "১৯৯৬ সালের গঙ্গা চুক্তির মেয়াদ ১২ ডিসেম্বর শেষ হয়েছে, নতুন চুক্তি ছাড়াই। আন্তর্জাতিক আইন বাংলাদেশের পক্ষে, কিন্তু কোনো আদালত ভারতকে আলোচনায় বাধ্য করতে পারে না। দরকার অন্তর্বর্তী ব্যবস্থা, গ্যারান্টি ক্লজ আর মানুষের পানিনীতি।",
+    "date": "2026-12-13",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/editorial/ganges-treaty-expiry-river-rights-bn.html"
+  },
+  {
+    "title": "তেতো বড়ি: ওষুধের দাম বাড়লে লাভ কার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/reporting/bangladesh-medicine-prices-pharma-media-owners-bn.html",
+    "description": "নভেম্বরের শেষে প্রায় ২০০ ওষুধের দাম ১০ থেকে ১০০ শতাংশ বেড়েছে, ২৯৫টি ওষুধের দামের তালিকা বাতিলের তিন মাস পর। বাজারের ৭১ শতাংশ ১০টি কোম্পানির হাতে, আর তার তিনটির মালিক গোষ্ঠী জাতীয় গণমাধ্যমেরও মালিক।",
+    "date": "2026-12-13",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/reporting/bangladesh-medicine-prices-pharma-media-owners-bn.html"
+  },
+  {
+    "title": "Bangladesh Does Not Need Another Digital Security Act",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/editorial/cyber-security-act-2026-free-speech-en.html",
+    "description": "The Cyber Security Act 2026 was meant to end the era of Section 57 and the DSA. The amendment now being drafted would bring back jail for rumour and defamation. Withdraw it.",
+    "date": "2026-12-13",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/editorial/cyber-security-act-2026-free-speech-en.html"
+  },
+  {
+    "title": "The Ganges Is Not Delhi’s to Ration",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/editorial/ganges-treaty-expiry-river-rights-en.html",
+    "description": "The 1996 Ganges treaty expired on 12 December with no successor. International law is on Bangladesh’s side, but no court can force India to the table. Dhaka needs an interim deal, a guarantee clause and a people’s water policy.",
+    "date": "2026-12-13",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/editorial/ganges-treaty-expiry-river-rights-en.html"
+  },
+  {
+    "title": "The Bitter Pill: Who Profits When Bangladesh’s Medicine Prices Rise",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/reporting/bangladesh-medicine-prices-pharma-media-owners-en.html",
+    "description": "About 200 medicines rose 10% to 100% in late November, three months after a 295-drug price list was scrapped. Ten firms hold 71% of the market, and the groups behind three of them own national media.",
+    "date": "2026-12-13",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/reporting/bangladesh-medicine-prices-pharma-media-owners-en.html"
   },
   {
     "title": "Counting Began for Tax and Soldiers",
@@ -486,6 +782,22 @@
     "date": "2026-12-09"
   },
   {
+    "title": "রোকেয়ার অসমাপ্ত কাজ আজকের রাজনীতির প্রশ্ন",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/editorial/rokeya-unfinished-work-bn.html",
+    "description": "প্রতি রোকেয়া দিবসে আসে আনুষ্ঠানিক শ্রদ্ধা আর অনলাইনে তাঁকে ইসলামবিরোধী বলার প্রচার। দুটোই আসল কথা এড়িয়ে যায়: তাঁর দাবিগুলো ছিল সুনির্দিষ্ট, আর বেশির ভাগ এখনো পূরণ হয়নি।",
+    "date": "2026-12-09",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/editorial/rokeya-unfinished-work-bn.html"
+  },
+  {
+    "title": "Rokeya’s Unfinished Work Is a Political Question",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/editorial/rokeya-unfinished-work-en.html",
+    "description": "Every Rokeya Day brings official tributes and online campaigns branding her an enemy of Islam. Both miss the point: her demands were concrete, and most are still unmet.",
+    "date": "2026-12-09",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/editorial/rokeya-unfinished-work-en.html"
+  },
+  {
     "title": "Constitution and Inclusion: Turning Equality into Everyday Rights",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/constitution-inclusion-everyday-rights-en.html",
     "description": "The Constitution contains meaningful commitments to equality and social justice. Their value depends on whether people can shape decisions and claim rights in daily life.",
@@ -534,6 +846,14 @@
     "date": "2026-12-05"
   },
   {
+    "title": "Statement on the Hatichhara Attack: Justice, Self-Determination and Peace",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/editorial/hatichhara-attack-justice-self-determination-en.html",
+    "description": "The Commons Wire condemns the Hatichhara killings, rejects collective blame and calls for accountability, Indigenous rights and a political peace grounded in self-determination.",
+    "date": "2026-12-05",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/editorial/hatichhara-attack-justice-self-determination-en.html"
+  },
+  {
     "title": "Culture, Power and Class: Bangladesh’s Divisions, 1971–2026",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/culture-power-class-bangladesh-1971-2026-en.html",
     "description": "How identity narratives interacted with political power, class interests and working people’s economic lives after independence.",
@@ -558,6 +878,78 @@
     "date": "2026-12-04"
   },
   {
+    "title": "Who Pays for the Crisis? Bangladesh’s Cost of Living, Work and Economic Sovereignty",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/bangladesh-economic-crisis-working-class-democracy-en.html",
+    "description": "An evidence-led analysis of Bangladesh’s food insecurity, real wages, LPG and medicine prices, AI-related job risks, and the distributional stakes of the US trade agreement.",
+    "date": "2026-12-04",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/analysis/bangladesh-economic-crisis-working-class-democracy-en.html"
+  },
+  {
+    "title": "Who Pays When Medicine Prices Rise? Bangladesh Needs More Than a Price Freeze",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/bangladesh-medicine-prices-npa-statement-audit.html",
+    "description": "A document-based analysis of a public statement on medicine prices, what recent reporting establishes, and how Bangladesh can protect patients while sustaining supply.",
+    "date": "2026-12-04",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/analysis/bangladesh-medicine-prices-npa-statement-audit.html"
+  },
+  {
+    "title": "Bangladesh’s Political Economy: Who Sets the Terms, Who Pays?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/bangladesh-political-economy-who-pays-en.html",
+    "description": "An evidence-led card series on Bangladesh’s trade terms, garment wages, a proposed border-screening fee, human-rights safeguards and food insecurity.",
+    "date": "2026-12-04",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/analysis/bangladesh-political-economy-who-pays-en.html"
+  },
+  {
+    "title": "Who Pays for Bangladesh’s Proposed Border-Screening System?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/securiport-bangladesh-border-system-en.html",
+    "description": "A proposed $6.29 passenger charge, direct procurement and sensitive travel data raise questions about accountability, affordability and who controls Bangladesh’s border technology.",
+    "date": "2026-12-04",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/analysis/securiport-bangladesh-border-system-en.html"
+  },
+  {
+    "title": "From Shahbag to Shapla: A Protocol for Working-Class Unity",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/shahbag-shapla-working-class-unity-protocol-en.html",
+    "description": "A practical framework for building working-class unity in Bangladesh without erasing the Shahbag–Shapla history, religious freedom, women’s rights or accountability.",
+    "date": "2026-12-04",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/analysis/shahbag-shapla-working-class-unity-protocol-en.html"
+  },
+  {
+    "title": "Beyond Crossfire: The Hills Need Civilian Accountability and Peace",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/editorial/hill-tracts-hatichhara-accountability-peace-en.html",
+    "description": "After four security personnel were reported killed near Hatichhara, this editorial condemns the attack, rejects collective blame and calls for independent scrutiny and implementation of the 1997 Hill Tracts Accord.",
+    "date": "2026-12-04",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/editorial/hill-tracts-hatichhara-accountability-peace-en.html"
+  },
+  {
+    "title": "Saudi Arabia Needs Migrant Labour. Repatriation Is Not a Reward.",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/editorial/saudi-executions-migrant-workers-en.html",
+    "description": "A forceful editorial on the executions of four Bangladeshis in Saudi Arabia, the state’s consular duties, families’ right to bury their dead, and justice for the woman they were convicted of assaulting.",
+    "date": "2026-12-04",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/editorial/saudi-executions-migrant-workers-en.html"
+  },
+  {
+    "title": "Basad Names Manisha Chakraborty as Barishal Mayor Candidate",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/reporting/basad-barishal-anniversary-manish-chakraborty-mayor-candidate-en.html",
+    "description": "At its 46th anniversary meeting in Barishal, Basad named Dr Manisha Chakraborty as its mayoral candidate and put forward demands on trade, port policy, gas, roads and workers’ rights.",
+    "date": "2026-12-04",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/reporting/basad-barishal-anniversary-manish-chakraborty-mayor-candidate-en.html"
+  },
+  {
+    "title": "Food Risk Is Not the Same as Food Shortage: Understanding Bangladesh’s Crisis",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/analysis/bangladesh-food-security-world-bank-november-2026-en.html",
+    "description": "What the World Bank’s November 2026 update and IPC analysis say about food access, purchasing power, seasonal risk, and policy in Bangladesh.",
+    "date": "2026-12-03",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/analysis/bangladesh-food-security-world-bank-november-2026-en.html"
+  },
+  {
     "title": "ফেউ: কন্টেন্টের সাম্রাজ্যে এক স্মরণীয় শিল্পনির্মাণ",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/feu-review-saikat-de.html",
     "description": "‘ফেউ’ নিছক কন্টেন্ট নয়। — সৈকত দে",
@@ -576,6 +968,22 @@
     "date": "2026-12-01"
   },
   {
+    "title": "মাইক্রোচিপে জিনের শ্রমিক ইউনিয়ন চাই!",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/satire/ai-jinn-satire-bn.html",
+    "description": "এআই, জিন ও অদৃশ্য মানবশ্রম নিয়ে ব্যঙ্গরচনা।",
+    "date": "2026-12-01",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/satire/ai-jinn-satire-bn.html"
+  },
+  {
+    "title": "A workers’ union for the jinn inside microchips!",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/satire/ai-jinn-satire-en.html",
+    "description": "Satire about AI, jinn and invisible human labour.",
+    "date": "2026-12-01",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/satire/ai-jinn-satire-en.html"
+  },
+  {
     "title": "When Sexual Violence Becomes a Weapon of War: 1971 and the Politics of Military Power",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-sexual-violence-military-power-en.html",
     "description": "An evidence-based editorial on sexual violence by the Pakistani military in 1971, institutional responsibility, and the material rights of survivors.",
@@ -586,6 +994,46 @@
     "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-sexual-violence-military-power.html",
     "description": "পাকিস্তানি সামরিক বাহিনীর যৌন সহিংসতা, রাষ্ট্রীয় ক্ষমতা, প্রাতিষ্ঠানিক দায় ও বীরাঙ্গনাদের বাস্তব অধিকার নিয়ে প্রমাণনির্ভর সম্পাদকীয়।",
     "date": "2026-11-30"
+  },
+  {
+    "title": "Let a Child’s First Laboratory Be the World Around Them",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/first-laboratory-play-based-learning-en.html",
+    "description": "Hands-on experience, guided play, and affordable, inclusive early childhood education in Bangladesh.",
+    "date": "2026-11-30",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/first-laboratory-play-based-learning-en.html"
+  },
+  {
+    "title": "শিশুর প্রথম গবেষণাগার হোক তার চারপাশের পৃথিবী",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/first-laboratory-play-based-learning.html",
+    "description": "প্রাক্‌-প্রাথমিক শিক্ষায় হাতে-কলমে অভিজ্ঞতা, নির্দেশিত খেলা এবং বাংলাদেশের জন্য সাশ্রয়ী ও অন্তর্ভুক্তিমূলক শিক্ষানীতি।",
+    "date": "2026-11-30",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/first-laboratory-play-based-learning.html"
+  },
+  {
+    "title": "শ্রমিকের ঘাম, মালিকের মুনাফা: ১৭ হাজারে জীবন চলে না",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/editorial/garment-wage-editorial-response-bn.html",
+    "description": "৩০ হাজার টাকার ন্যূনতম মজুরি দাবির বিপরীতে ১৭ হাজার টাকার সিদ্ধান্তের বিরুদ্ধে Anker living-wage benchmark ও শ্রমিকের অধিকারভিত্তিক সম্পাদকীয়।",
+    "date": "2026-11-25",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/editorial/garment-wage-editorial-response-bn.html"
+  },
+  {
+    "title": "‘গৃহিণী’ নয়, ‘প্রজন্মের রূপকার’: দুবাইয়ে নতুন উপাধির উদ্যোগ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/reporting/dubai-generation-shaper-bn.html",
+    "description": "মাতৃ দিবসে দুবাইয়ের ক্রাউন প্রিন্স শেখ হামদান Community Development Authority-কে ‘housewife’-এর বদলে ‘Generation Shaper’ উপাধি গ্রহণের নির্দেশ দেন।",
+    "date": "2026-11-25",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/reporting/dubai-generation-shaper-bn.html"
+  },
+  {
+    "title": "Dubai Moves to Replace “Housewife” with “Generation Shaper”",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/reporting/dubai-generation-shaper-en.html",
+    "description": "On UAE Mother’s Day, Dubai Crown Prince Sheikh Hamdan directed the Community Development Authority to adopt “Generation Shaper” in place of “housewife.”",
+    "date": "2026-11-25",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/reporting/dubai-generation-shaper-en.html"
   },
   {
     "title": "Garment Wages: Limits of CPD’s Estimate and the Case for Tk 30,000",
@@ -622,6 +1070,22 @@
     "url": "https://hkikramul.github.io/east-bengal-renaissance/sustainable-wage-system.html",
     "description": "ধাপে ধাপে মজুরি বৃদ্ধি, শ্রমিকের দরকষাকষির ক্ষমতা, ছোট ব্যবসার জন্য লক্ষ্যভিত্তিক সহায়তা এবং জনসেবার সমন্বিত প্রস্তাব।",
     "date": "2026-11-23"
+  },
+  {
+    "title": "ন্যূনতম মজুরি নিয়ে ACT ব্র্যান্ডগুলোর বক্তব্য: সমর্থনকে কার্যকর অঙ্গীকারে রূপ দিতে হবে",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/editorial/act-bangladesh-garment-wage-statement-bn.html",
+    "description": "বাংলাদেশের তৈরি পোশাকশ্রমিকদের ন্যূনতম মজুরি বৃদ্ধি নিয়ে ACT সদস্য ব্র্যান্ডগুলোর বক্তব্যের পরিপ্রেক্ষিতে পূর্ববঙ্গ নবজাগরণের সম্পাদকীয় বিবৃতি।",
+    "date": "2026-11-23",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/editorial/act-bangladesh-garment-wage-statement-bn.html"
+  },
+  {
+    "title": "ACT Brands’ Statement on Garment Wages: Turn Support into Commitments",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/editorial/act-bangladesh-garment-wage-statement-en.html",
+    "description": "An editorial response to ACT member brands’ statement on raising minimum wages for Bangladesh’s garment workers.",
+    "date": "2026-11-23",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/editorial/act-bangladesh-garment-wage-statement-en.html"
   },
   {
     "title": "Bangladesh’s 11 Sector Reform Commission Reports and PDFs",
@@ -698,6 +1162,22 @@
     "url": "https://hkikramul.github.io/east-bengal-renaissance/medical-education-patient-safety-en.html",
     "description": "Evidence-informed analysis of medical education, patient safety and financial, psychological and health-system consequences in Bangladesh.",
     "date": "2026-11-01"
+  },
+  {
+    "title": "নাচ ও বিষণ্নতা: গবেষণা কী বলছে?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/dance-depression.html",
+    "description": "নাচ, মানসিক স্বাস্থ্য ও গবেষণার সীমা: BMJ এবং আরও দুটি পর্যালোচনার আলোকে।",
+    "date": "2026-11-01",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/dance-depression.html"
+  },
+  {
+    "title": "জন ন্যাশ: ভাবনার সাহস, আর পাশে থাকার শক্তি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/personal/john-nash-inspiration.html",
+    "description": "জন ফোর্বস ন্যাশ জুনিয়রের গবেষণা, জীবনের নানা বাঁক এবং তাঁর গল্প থেকে শেখার কিছু কথা।",
+    "date": "2026-10-21",
+    "collection": "personal",
+    "original_url": "https://hkikramul.github.io/writing/john-nash-inspiration.html"
   },
   {
     "title": "The Spirit of 1971: Class, Labour and the Politics of Memory",
@@ -1509,5 +1989,152 @@
   {
     "title": "শ্রমিকেরাই যখন মালিক",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/worker-cooperatives.html"
+  },
+  {
+    "title": "Is AI Discovering Drugs, or Shortlisting Molecules to Test?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/ai-drug-discovery-bangladesh-en.html",
+    "description": "From docking scores to laboratory and clinical evidence: where AI helps in drug discovery, and where its limits remain.",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/ai-drug-discovery-bangladesh-en.html"
+  },
+  {
+    "title": "এআই কি ওষুধ আবিষ্কার করছে, নাকি সম্ভাব্য অণু বাছছে?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/ai-drug-discovery-bangladesh.html",
+    "description": "ডকিং স্কোর থেকে পরীক্ষাগার ও ক্লিনিক্যাল প্রমাণ: ড্রাগ ডিসকভারিতে এআই কোথায় কাজে লাগে, আর কোথায় সীমা।",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/ai-drug-discovery-bangladesh.html"
+  },
+  {
+    "title": "AI-এর কি ষষ্ঠ ইন্দ্রিয় আছে? কৃত্রিম সংবেদন, চেতনা ও agency",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/ai-sixth-sense-consciousness-agency.html",
+    "description": "AI-র কৃত্রিম ইন্দ্রিয়, মেশিনের intuition, consciousness ও agency—মানবিক অভিজ্ঞতা এবং যন্ত্রের তথ্যপ্রক্রিয়ার পার্থক্য নিয়ে সূত্রভিত্তিক বাংলা আলোচনা।",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/ai-sixth-sense-consciousness-agency.html"
+  },
+  {
+    "title": "Less Sugar in the First 1,000 Days: What a Study Found About Cancer and Aging",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/first-1000-days-sugar-cancer-en.html",
+    "description": "A UK sugar-rationing natural experiment using 64,761 UK Biobank participants links early-life sugar restriction with lower rates of several adult cancers and differences in aging markers. Here are the findings and their limits.",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/first-1000-days-sugar-cancer-en.html"
+  },
+  {
+    "title": "জীবনের প্রথম ১,০০০ দিনে কম চিনি: ক্যানসার ও বার্ধক্য নিয়ে কী জানাল গবেষণা?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/first-1000-days-sugar-cancer.html",
+    "description": "যুক্তরাজ্যের চিনি রেশনিংকে প্রাকৃতিক পরীক্ষা হিসেবে ব্যবহার করে ৬৪,৭৬১ জনের তথ্য বিশ্লেষণ: শৈশবের প্রথম দিকে কম চিনির পরিবেশ, প্রাপ্তবয়স্ক ক্যানসার ও বার্ধক্যের সূচক নিয়ে গবেষণাটি কী দেখেছে এবং কোথায় তার সীমা।",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/first-1000-days-sugar-cancer.html"
+  },
+  {
+    "title": "Four Colors for Every Map? A New Algorithmic Breakthrough",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/four-color-theorem-en.html",
+    "description": "The Four Color Theorem was proved in 1976. New 2026 research makes it much faster to find a valid four-coloring for large planar graphs.",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/four-color-theorem-en.html"
+  },
+  {
+    "title": "চার রঙেই মানচিত্র? পুরোনো উপপাদ্যে নতুন গতি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/four-color-theorem.html",
+    "description": "চার রঙের উপপাদ্য ১৯৭৬ সালেই প্রমাণিত হয়েছিল। ২০২৬ সালের নতুন গবেষণা দেখায়, বড় মানচিত্রকে চার রঙে রাঙানোর অ্যালগরিদম কীভাবে দ্রুত করা যায়।",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/four-color-theorem.html"
+  },
+  {
+    "title": "মানুষের ইন্দ্রিয়, ষষ্ঠ ইন্দ্রিয়, চেতনা ও Human Agency",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/human-senses-consciousness-agency.html",
+    "description": "মানুষের পাঁচ ও অতিরিক্ত ইন্দ্রিয়, ষষ্ঠ ইন্দ্রিয়ের ধারণা, intuition, consciousness, self-awareness ও human agency—বিজ্ঞান ও দর্শনের আলোকে সহজ বাংলা আলোচনা।",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/human-senses-consciousness-agency.html"
+  },
+  {
+    "title": "Microplastics in rice, vegetables, fish, eggs and milk?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/microplastics-food-bangladesh-en.html",
+    "description": "Bangladesh studies have detected microplastics in samples of rice, leafy vegetables, fish, eggs and dairy. What the evidence shows—and what remains uncertain.",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/microplastics-food-bangladesh-en.html"
+  },
+  {
+    "title": "ভাত, শাক, মাছ, ডিম, দুধে মাইক্রোপ্লাস্টিক?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/microplastics-food-bangladesh.html",
+    "description": "বাংলাদেশের ভাত, শাকপাতা, মাছ, ডিম ও দুধের কিছু নমুনায় মাইক্রোপ্লাস্টিক শনাক্ত হয়েছে। গবেষণা কী বলছে, আর কী এখনো জানা নেই?",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/microplastics-food-bangladesh.html"
+  },
+  {
+    "title": "One Year With a Pig Kidney: A Medical Milestone",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/pig-kidney-one-year-en.html",
+    "description": "Molly Falco has spent a year dialysis-free with a genetically edited pig kidney. What the xenotransplant milestone shows, and what remains unknown.",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/pig-kidney-one-year-en.html"
+  },
+  {
+    "title": "শূকরের কিডনি নিয়ে এক বছর: চিকিৎসাবিজ্ঞানের নতুন মাইলফলক",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/science/pig-kidney-one-year.html",
+    "description": "জিনগতভাবে পরিবর্তিত শূকরের কিডনি নিয়ে এক বছর ডায়ালাইসিসমুক্ত Molly Falco। জেনোট্রান্সপ্লান্টেশনের অগ্রগতি, ঝুঁকি ও সীমা সহজ ভাষায়।",
+    "collection": "science",
+    "original_url": "https://hkikramul.github.io/bijnan-parishad/pig-kidney-one-year.html"
+  },
+  {
+    "title": "From a UNLV conversation to a governor-elect’s victory",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/personal/aaron-ford-unlv-graduate-workers-en.html",
+    "description": "Md. Ikramul Haq Khan reflects on Aaron Ford’s victory and his campaign commitment to support UNLV graduate-assistant union recognition.",
+    "collection": "personal",
+    "original_url": "https://hkikramul.github.io/writing/aaron-ford-unlv-graduate-workers-en.html"
+  },
+  {
+    "title": "AI, Machine Learning, and Search Engines Through a Statistical Lens",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/personal/ai-machine-learning-search-statistics.html",
+    "description": "A mathematical and statistical guide to AI, machine learning, and search engines, with intuitive examples and a practical learning path.",
+    "collection": "personal",
+    "original_url": "https://hkikramul.github.io/writing/ai-machine-learning-search-statistics.html"
+  },
+  {
+    "title": "তৃণমূলের ইতিহাস ও জনচাহিদা | Grassroots Histories and Public Needs",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/personal/npa-public-needs-proposal.html",
+    "description": "বাংলা–ইংরেজি ব্যক্তিগত প্রস্তাব: বাংলাদেশ, ভারতীয় উপমহাদেশ ও বিশ্বের তৃণমূল আন্দোলনের ইতিহাস; জনচাহিদা ও সামাজিক অধিকার।",
+    "collection": "personal",
+    "original_url": "https://hkikramul.github.io/writing/npa-public-needs-proposal.html"
+  },
+  {
+    "title": "Seeking Truth Through Theoretical Statistics: A Personal Journey",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/personal/seeking-truth-theoretical-statistics-en.html",
+    "description": "A personal essay on the history, mathematical discipline and spiritual meaning of seeking truth through theoretical statistics.",
+    "collection": "personal",
+    "original_url": "https://hkikramul.github.io/writing/seeking-truth-theoretical-statistics-en.html"
+  },
+  {
+    "title": "তাত্ত্বিক পরিসংখ্যানের চোখে সত্যের সন্ধান: আমার এক যাত্রা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/personal/seeking-truth-theoretical-statistics.html",
+    "description": "তাত্ত্বিক পরিসংখ্যানের ইতিহাস, গাণিতিক শৃঙ্খলা ও আত্মিক তাৎপর্য নিয়ে একটি ব্যক্তিগত প্রবন্ধ।",
+    "collection": "personal",
+    "original_url": "https://hkikramul.github.io/writing/seeking-truth-theoretical-statistics.html"
+  },
+  {
+    "title": "জ্ঞানের সা রে গা মা পা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/personal/shared-notes-of-knowledge.html",
+    "description": "শেখা, বিষয়ের মধ্যে সংযোগ এবং জ্ঞানের ভিত নিয়ে একটি ব্যক্তিগত ভাবনা।",
+    "collection": "personal",
+    "original_url": "https://hkikramul.github.io/writing/shared-notes-of-knowledge.html"
+  },
+  {
+    "title": "২০২৬ মার্কিন মধ্যবর্তী নির্বাচন: দুই দল, দুই কক্ষ, Michigan-এর ফল",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/analysis/michigan-midterms-el-sayed-bn.html",
+    "description": "২০২৬ মার্কিন মধ্যবর্তী নির্বাচনে ডেমোক্র্যাট ও রিপাবলিকানদের ফল, কংগ্রেসের নিয়ন্ত্রণ এবং Michigan Senate ভোটের তথ্য—উৎস ও চার্টসহ।",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/analysis/michigan-midterms-el-sayed-bn.html"
+  },
+  {
+    "title": "এল-সায়েদের বিজয়: রবিনসনের যুক্তি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/opinion/el-sayed-current-affairs-reading-bn.html",
+    "description": "পূর্ববঙ্গ নবজাগরণের উদ্দেশ্য, সম্পাদকীয় নীতি, তথ্যসূত্র, সংশোধন ও স্বচ্ছতার অঙ্গীকার।",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/opinion/el-sayed-current-affairs-reading-bn.html"
+  },
+  {
+    "title": "আন্তর্জাতিক বিষয়াবলি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/archive/commons-wire/bn/reporting/global-politics-protest-watch-bn.html",
+    "description": "আন্তর্জাতিক বিষয়াবলির সাপ্তাহিক সংবাদসংক্ষেপ।",
+    "collection": "news",
+    "original_url": "https://thecommonswire.com/bn/reporting/global-politics-protest-watch-bn.html"
   }
 ]

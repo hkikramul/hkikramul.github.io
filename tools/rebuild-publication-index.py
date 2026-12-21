@@ -12,7 +12,6 @@ ROOT=Path(__file__).resolve().parents[1]
 ORIGIN="https://hkikramul.github.io"
 SITES={
     "east-bengal-renaissance":("পূর্ববঙ্গ নবজাগরণ | East Bengal Renaissance","ইতিহাস, সংস্কৃতি, সমাজ ও প্রকৃতি"),
-    "bijnan-parishad":("পূর্ববঙ্গ বিজ্ঞান পরিষদ | East Bengal Bijnan Parishad","বিজ্ঞান, গবেষণা ও জীববৈচিত্র্য"),
 }
 SKIP={"index.html","en.html","editor.html","our-commitment.html","1971-our-identity.html","app-library.html","offline.html"}
 class Meta(HTMLParser):
@@ -50,6 +49,11 @@ def write_index(site, name, description):
         day=date_value(p.meta.get("article:published_time") or p.date)
         if day:row["date"]=day
         articles.append(row)
+    # Legacy writing is a frozen archive; the only active editorial index is EBR.
+    manifest = folder / "archive" / "manifest.json"
+    if site == "east-bengal-renaissance" and manifest.exists():
+        known = {row["url"] for row in articles}
+        articles.extend(row for row in json.loads(manifest.read_text(encoding="utf-8")) if row["url"] not in known)
     articles.sort(key=lambda x:x.get("date",""),reverse=True)
     (folder/"article-index.json").write_text(json.dumps(articles,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     ET.register_namespace("atom","http://www.w3.org/2005/Atom")

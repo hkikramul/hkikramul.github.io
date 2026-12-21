@@ -1,14 +1,18 @@
+# Academic website maintenance — owner decision 21 December 2026
+
+The one active professional site is https://hkikramul.github.io/. It is for biography, CV, research, manuscripts, professional presentations, teaching, statistics learning resources and the founding vision at /debabrata-basu/. Public-interest journalism, general science communication, philosophy, society and personal essays belong in the one editorial home, EBR. The historic personal writing and science paths are archival; keep them accessible and link EBR rather than maintaining separate public sites. Private trackers and drafts stay private. Update only meaningful verified academic milestones. Keep existing URLs, preserve manuscript version history and don't infer completion from planned events.
+
 # Academic website maintenance
 
 Public pages: index.html, research.html, teaching.html, presentations.html, notes.html. Edit these files directly; these pages no longer load the legacy content-loader.js, so stale CMS JSON cannot overwrite the revised layout. The legacy editor continues to serve other existing content; its old academic fields do not control these pages.
 
-Keep homepage updates limited to meaningful research/teaching milestones. Update accepted versus delivered status after events. Keep working schedules, tentative conference targets and unpublished protocols in private planning files; Google Calendar holds scheduled commitments. Review links and dates each semester. Keep পূর্ববঙ্গ বিজ্ঞান পরিষদ independent.
+Keep homepage updates limited to meaningful research/teaching milestones. Update accepted versus delivered status after events. Keep working schedules, tentative conference targets and unpublished protocols in private planning files; Google Calendar holds scheduled commitments. Review links and dates each semester. General public science is now an EBR section; specialist professional learning resources belong to the academic site.
 
 Preserve manuscript version history on research.html. Do not infer completion from scheduled work.
 
 ## Audience and content ownership
 Academic site: biography, CV, research projects/manuscripts, delivered/accepted research presentations, teaching appointments/philosophy/course handouts, seminar records and project-specific scholarly references.
-পূর্ববঙ্গ বিজ্ঞান পরিষদ: introductory lessons and interactive tools, graduate tutorial notes, conceptual method explainers, general biomedical learning pathway, educator reading guide, statistics reading and research collections. Maintain full learning resources only there and link from academic pages.
+Legacy learning archive (maintenance goes through the academic site): introductory lessons and interactive tools, graduate tutorial notes, conceptual method explainers, general biomedical learning pathway, educator reading guide, statistics reading and research collections. Maintain full learning resources only there and link from academic pages.
 পূর্ববঙ্গ বিজ্ঞান পরিষদ static page layout/text is edited in HTML; lessons and searchable resources still load from content/learning/lessons.json and resources.json via app.js. Legacy CMS text fields do not control revised static pages.
 
 ## Resource discovery

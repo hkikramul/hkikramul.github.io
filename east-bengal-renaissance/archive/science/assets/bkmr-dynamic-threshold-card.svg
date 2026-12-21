@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img" aria-labelledby="title desc">
+<title id="title">পরিসংখ্যানের ছোট সিদ্ধান্ত, গবেষণার বড় প্রভাব | A cutoff can change what a model selects</title>
+<desc id="desc">A bilingual editorial illustration comparing a fixed 0.5 posterior inclusion probability cutoff with a dynamic cutoff based on outcome variability and sample size. Simulation results were closer to a 5% reference under the dynamic rule, but it is not a guarantee of error control.</desc>
+<rect width="1080" height="1350" fill="#f7f6f1"/>
+<rect x="0" y="0" width="14" height="1350" fill="#1e4b45"/>
+<text x="72" y="76" font-family="Noto Sans Bengali, sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#bf694d">BIGGAN JIGGASHA  ·  গবেষণা-ঝলক</text>
+<text x="72" y="155" font-family="Noto Sans Bengali, sans-serif" font-size="49" font-weight="700" fill="#183b36">একটি কাট-অফ বদলালে</text>
+<text x="72" y="218" font-family="Noto Sans Bengali, sans-serif" font-size="49" font-weight="700" fill="#183b36">গবেষণার সিদ্ধান্তও বদলায়</text>
+<text x="74" y="266" font-family="Noto Sans, sans-serif" font-size="24" fill="#425e59">Can a fixed 0.5 cutoff mislead mixture research?</text>
+<line x1="72" y1="300" x2="1008" y2="300" stroke="#c8d0c7" stroke-width="2"/>
+<text x="72" y="348" font-family="Noto Sans Bengali, sans-serif" font-size="27" font-weight="700" fill="#183b36">BKMR-এ PIP বাছাইয়ের দুই নিয়ম</text>
+<text x="74" y="381" font-family="Noto Sans, sans-serif" font-size="18" fill="#536963">Two ways to select exposures using posterior inclusion probability</text>
+<!-- fixed threshold panel -->
+<rect x="72" y="412" width="452" height="330" rx="10" fill="#fff" stroke="#b9c9c0" stroke-width="2"/>
+<rect x="72" y="412" width="452" height="12" rx="6" fill="#ba7257"/>
+<text x="105" y="470" font-family="Noto Sans Bengali, sans-serif" font-size="26" font-weight="700" fill="#183b36">স্থির নিয়ম</text>
+<text x="105" y="502" font-family="Noto Sans, sans-serif" font-size="17" fill="#536963">FIXED CUTOFF</text>
+<text x="105" y="552" font-family="Noto Sans Bengali, sans-serif" font-size="21" fill="#263e39">সব ক্ষেত্রেই PIP &gt; ০.৫</text>
+<text x="105" y="582" font-family="Noto Sans, sans-serif" font-size="17" fill="#536963">One threshold for every dataset</text>
+<line x1="120" y1="644" x2="474" y2="644" stroke="#82968c" stroke-width="5" stroke-linecap="round"/>
+<line x1="297" y1="614" x2="297" y2="677" stroke="#bb694e" stroke-width="4"/>
+<circle cx="342" cy="644" r="13" fill="#1e4b45"/>
+<text x="117" y="708" font-family="Noto Sans, sans-serif" font-size="15" fill="#536963">0</text><text x="459" y="708" font-family="Noto Sans, sans-serif" font-size="15" fill="#536963">1</text>
+<text x="260" y="704" font-family="Noto Sans, sans-serif" font-size="15" fill="#a0523a">0.5</text>
+<!-- dynamic threshold panel -->
+<rect x="556" y="412" width="452" height="330" rx="10" fill="#fff" stroke="#b9c9c0" stroke-width="2"/>
+<rect x="556" y="412" width="452" height="12" rx="6" fill="#4c8172"/>
+<text x="589" y="470" font-family="Noto Sans Bengali, sans-serif" font-size="26" font-weight="700" fill="#183b36">পরিবর্তনশীল নিয়ম</text>
+<text x="589" y="502" font-family="Noto Sans, sans-serif" font-size="17" fill="#536963">DYNAMIC CUTOFF</text>
+<rect x="589" y="529" width="171" height="46" rx="23" fill="#e7efeb"/>
+<text x="674" y="559" text-anchor="middle" font-family="Noto Sans Bengali, sans-serif" font-size="19" fill="#244e44">নমুনার আকার</text>
+<text x="674" y="596" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="15" fill="#536963">sample size (n)</text>
+<rect x="781" y="529" width="194" height="46" rx="23" fill="#f4e9e2"/>
+<text x="878" y="559" text-anchor="middle" font-family="Noto Sans Bengali, sans-serif" font-size="19" fill="#754735">পরিবর্তনশীলতা</text>
+<text x="878" y="596" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="15" fill="#536963">coefficient of variation (CV)</text>
+<path d="M674 610V628H782M878 610V628H782V642" fill="none" stroke="#4c8172" stroke-width="3"/>
+<circle cx="782" cy="645" r="10" fill="#4c8172"/>
+<text x="782" y="687" text-anchor="middle" font-family="Noto Sans Bengali, sans-serif" font-size="18" fill="#244e44">তথ্য অনুযায়ী কাট-অফ</text>
+<text x="782" y="715" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="15" fill="#536963">threshold adapts to data conditions</text>
+<!-- result metric -->
+<rect x="72" y="780" width="936" height="240" rx="10" fill="#e9efea"/>
+<text x="105" y="829" font-family="Noto Sans Bengali, sans-serif" font-size="26" font-weight="700" fill="#183b36">সিমুলেশনে কী দেখা গেল?</text>
+<text x="105" y="860" font-family="Noto Sans, sans-serif" font-size="17" fill="#536963">Median absolute deviation from a 5% simulated reference</text>
+<text x="105" y="921" font-family="Noto Sans Bengali, sans-serif" font-size="19" fill="#263e39">পরিবর্তনশীল</text>
+<rect x="322" y="891" width="185" height="42" rx="5" fill="#4c8172"/>
+<text x="527" y="923" font-family="Noto Sans, sans-serif" font-size="24" font-weight="700" fill="#244e44">0.026</text>
+<text x="105" y="981" font-family="Noto Sans Bengali, sans-serif" font-size="19" fill="#263e39">স্থির ০.৫</text>
+<rect x="322" y="951" width="326" height="42" rx="5" fill="#bb765b"/>
+<text x="668" y="983" font-family="Noto Sans, sans-serif" font-size="24" font-weight="700" fill="#754735">0.046</text>
+<text x="788" y="924" font-family="Noto Sans Bengali, sans-serif" font-size="17" fill="#536963">কম বিচ্যুতি</text>
+<text x="788" y="953" font-family="Noto Sans, sans-serif" font-size="15" fill="#536963">closer to reference</text>
+<!-- caution -->
+<rect x="72" y="1048" width="936" height="157" rx="8" fill="#f2e8d9"/>
+<text x="104" y="1091" font-family="Noto Sans Bengali, sans-serif" font-size="22" font-weight="700" fill="#754735">সীমা মনে রাখুন</text>
+<text x="104" y="1127" font-family="Noto Sans Bengali, sans-serif" font-size="18" fill="#4c4036">এটি সিমুলেশন-নির্ভর বাছাই-নিয়ম—৫% ত্রুটি নিয়ন্ত্রণের নিশ্চয়তা নয়।</text>
+<text x="104" y="1158" font-family="Noto Sans, sans-serif" font-size="16" fill="#4c4036">A simulation-calibrated selection rule, not guaranteed error control or a causal test.</text>
+<text x="104" y="1186" font-family="Noto Sans Bengali, sans-serif" font-size="16" fill="#4c4036">ছোট নমুনায় বেশি, বড় নমুনায় কম সংবেদনশীল হতে পারে।</text>
+<line x1="72" y1="1241" x2="1008" y2="1241" stroke="#c8d0c7" stroke-width="2"/>
+<text x="72" y="1283" font-family="Noto Sans Bengali, sans-serif" font-size="16" font-weight="700" fill="#183b36">Hasan et al. · Research in Statistics · 2026</text>
+<text x="72" y="1312" font-family="Noto Sans, sans-serif" font-size="15" fill="#536963">DOI: 10.1080/27684520.2026.2762229  ·  Biggan Jiggasha</text>
+</svg>

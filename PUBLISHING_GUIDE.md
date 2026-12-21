@@ -1,17 +1,11 @@
-# One publishing system
+# Two active websites: one editorial home, one academic home
 
-## Shared mission
+## Permanent homes (21 December 2026)
 
-The central theme across the three editorial publications is grassroots community life in the Bengal delta: sustainable agriculture, land, rivers, ecosystems, cooperative livelihoods, history, philosophy, labour, accessible science and evidence-based policy. EBR leads the emerging research and community-action agenda; Bijnan Parishad supports it through independent science education; The Commons Wire reports on the politics and material conditions of everyday life. Preserve their distinct scopes, editorial independence, language rules and archives. See [the central agenda](https://hkikramul.github.io/east-bengal-renaissance/index-en.html#grassroots) and AGENTS.md for practical principles. This does not change the academic profile or the separate biomedical institute vision.
-
-## Permanent homes
-Brand roles (owner decision, 9 December 2026). Route every piece to the one brand whose role it fits; anything that fits none is not published.
-- The Commons Wire (https://thecommonswire.com, separate repository `hkikramul/the-commons-wire`): working-class political news only. Reporting, news analysis, editorials, opinion on current politics, fact-checks and labelled satire (the Yellow Journalism desk). Its rules live in that repository's AGENTS.md. `/lokbani/` and `/yellow-journalism/` here only forward to it.
-- East Bengal Renaissance (`east-bengal-renaissance/`): central grassroots think tank for the Bengal delta. Community-led agrarian, ecological and cooperative research, history and philosophy are priorities. Research essays, critiques and audits of published claims, history (1971, colonial Bengal, Indigenous history), policy research and proposals, and critical readings of knowledge and technology (history of mathematics, AI and society). Bangla, English, or paired editions.
-- East Bengal Bijnan Parishad / পূর্ববঙ্গ বিজ্ঞান পরিষদ (`bijnan-parishad/`, formerly `/making-sense/` and briefly `/biggan-jiggasha/`; both now only forward): natural science for communities, prioritizing agroecology, soil, water, biodiversity and public scientific literacy. Biology and life sciences, health and medicine, ecology and environment, food and nutrition, the senses and the brain, and the science behind technology, with attention to who funds, owns and benefits from the science. Bangla, English, or paired editions.
-- Debabrata Basu (`debabrata-basu/`, academic site, moved Dec 2026): English-only long-term personal founding vision; update only when a real milestone occurs.
-- Probash Watch (`east-bengal-renaissance/probash-watch/`): EBR subsection; maintain dashboard source and public data here only. Follow its UPDATE_POLICY.md.
-- Academic profile (root): biography, CV, research records, publications, teaching, contact. Statistics teaching notes, methods protocols and reading lists live at `statistics/`.
+- East Bengal Renaissance: all public writing and civic research. The consolidated [archive](https://hkikramul.github.io/east-bengal-renaissance/archive-en.html) includes earlier EBR writing, Bijnan Parishad public science, The Commons Wire reporting and personal essays. New articles in Bangla and English are published only in EBR. Historic source paths and the archived copies remain available, retaining attribution, dates, sources and existing translations. No separate publishing and no new independent project websites.
+- Academic website: https://hkikramul.github.io/ — biography, CV, scholarly research, teaching, presentations, statistics resources and the Debabrata Basu founding vision. Maintain professional learning materials at /statistics/ and never move private trackers or working documents into public pages.
+- Observatories: use one EBR Integrated Research Observatory. Historic Bijnan and Commons Wire observatories are research tracks, not new sites or separately scheduled projects. Keep distinct datasets and methods where required.
+- Family, home and self-care first; professional responsibilities second; civic work only with remaining capacity. No per-site or per-section quota. Preserve the old URLs and archive records rather than deleting them. Maintain a single EBR search index/feed and archive manifest.
 
 ## One home per article
 Choose the destination before drafting. Link from other sites with a title and short introduction. Preserve original publication dates and sources. Record a substantive revision date only when the content changes. Keep existing reader controls and accessible layouts.

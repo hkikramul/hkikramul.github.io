@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>পূর্ববঙ্গ বিজ্ঞান পরিষদ | East Bengal Bijnan Parishad</title>
+    <link>https://hkikramul.github.io/bijnan-parishad/</link>
+    <description>বিজ্ঞান, গবেষণা ও জীববৈচিত্র্য</description>
+    <language>bn</language>
+    <atom:link href="https://hkikramul.github.io/bijnan-parishad/feed.xml" rel="self" type="application/rss+xml" />
+    <item><title>পরিসংখ্যানের স্থপতিরা: Theory থেকে Computation</title><link>https://hkikramul.github.io/bijnan-parishad/architects-of-statistics.html</link><guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/architects-of-statistics.html</guid><description>২৭ জন পরিসংখ্যানবিদের কাজ, বাস্তব প্রয়োগ ও বৈজ্ঞানিক গুরুত্ব; তত্ত্ব, কম্পিউটেশন, বায়োস্ট্যাটিস্টিকস, মেশিন লার্নিং ও Causal Inference।</description><pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>The Architects of Statistics: From Theory to Computation</title><link>https://hkikramul.github.io/bijnan-parishad/architects-of-statistics-en.html</link><guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/architects-of-statistics-en.html</guid><description>The work, practical applications and scientific significance of 27 statisticians across theory, computation, biostatistics, statistical learning and causal inference.</description><pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>নিজের মৃত্যুর সত্য জানার অধিকার: চিকিৎসাবিজ্ঞান, অনিশ্চয়তা ও রোগীর স্বায়ত্তশাসন</title><link>https://hkikramul.github.io/bijnan-parishad/right-to-know-medical-prognosis.html</link><guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/right-to-know-medical-prognosis.html</guid><description>গুরুতর রোগে সত্য জানার অধিকার, আয়ুষ্কালের পরিসংখ্যানগত অনিশ্চয়তা, SPIKES যোগাযোগ পদ্ধতি ও বাংলাদেশের চিকিৎসাব্যবস্থায় রোগীর মর্যাদা।</description><pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>The Right to Know: Medical Prognosis, Uncertainty and Patient Autonomy</title><link>https://hkikramul.github.io/bijnan-parishad/right-to-know-medical-prognosis-en.html</link><guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/right-to-know-medical-prognosis-en.html</guid><description>The right to know a serious medical prognosis, statistical uncertainty about survival, the SPIKES communication protocol and patient dignity in Bangladesh.</description><pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>বিজ্ঞান শেখানো, নাকি বৈজ্ঞানিকভাবে চিন্তা করতে শেখানো?</title><link>https://hkikramul.github.io/bijnan-parishad/grade-3-science-textbook-review.html</link><guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/grade-3-science-textbook-review.html</guid><description>তৃতীয় শ্রেণির প্রাথমিক বিজ্ঞান পাঠ্যপুস্তকের পূর্ণাঙ্গ অধ্যায়ভিত্তিক পর্যালোচনা: বৈজ্ঞানিক যথার্থতা, শিক্ষণপদ্ধতি, স্বাস্থ্য ও নিরাপত্তা এবং সংস্কারের রূপরেখা।</description><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>Teaching Science or Teaching Scientific Thinking?</title><link>https://hkikramul.github.io/bijnan-parishad/grade-3-science-textbook-review-en.html</link><guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/grade-3-science-textbook-review-en.html</guid><description>A comprehensive chapter-level review of Bangladesh’s Grade III Primary Science textbook: accuracy, inquiry, safety, equity and reform.</description><pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>দেবব্রত বসু (১৯২৪–২০০১): ঢাকার সন্তান, যিনি পরিসংখ্যানের ভিত্তিকে নতুন করে ভাবতে শিখিয়েছিলেন</title><link>https://hkikramul.github.io/bijnan-parishad/debabrata-basu.html</link><guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/debabrata-basu.html</guid><description>দেবব্রত বসুর জীবন, উপপাদ্য ও হাতির গল্প।</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate></item>
+<item><title>Debabrata Basu (1924–2001): The Son of Dhaka Who Challenged the Foundations of Statistics</title><link>https://hkikramul.github.io/bijnan-parishad/debabrata-basu-en.html</link><guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/debabrata-basu-en.html</guid><description>Basu’s life, theorem and elephant sampling example.</description><pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate></item>
+<item>
+      <title>“We Can No Longer Be Confident”: What Anthropic’s Model 7 Report Says About AI Safety</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/ai-model-7-alignment-risk-en.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/ai-model-7-alignment-risk-en.html</guid>
+      <description>An AI company says its safeguards might not catch its newest model. What the evidence shows, and its limits.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>“আর নিশ্চিত থাকতে পারছি না”: মডেল ৭ নিয়ে অ্যান্থ্রপিকের রিপোর্ট এআই নিরাপত্তা নিয়ে কী বলছে</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/ai-model-7-alignment-risk.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/ai-model-7-alignment-risk.html</guid>
+      <description>এক এআই কোম্পানি বলছে, তাদের নতুন মডেলকে হয়তো তারা নিজেরাই ধরতে পারবে না। প্রমাণ কী দেখাচ্ছে, আর তার সীমা কোথায়।</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Satyendra Nath Bose: The Dhaka Teacher Who Gave His Name to a Family of Particles</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/satyendra-nath-bose-en.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/satyendra-nath-bose-en.html</guid>
+      <description>A four-page paper written in Dhaka, translated and published by Einstein himself. Today a whole family of particles bears his name: the boson.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>সত্যেন্দ্রনাথ বসু: ঢাকার শিক্ষক, যাঁর নামে কণাদের এক পরিবার</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/satyendra-nath-bose.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/satyendra-nath-bose.html</guid>
+      <description>ঢাকায় বসে লেখা চার পাতার এক পেপার, যা আইনস্টাইন নিজে অনুবাদ করে ছাপালেন। কণাদের একটা গোটা পরিবার আজ তাঁর নামে: বোসন।</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Map of the Fruit Fly’s Brain Gets a Virtual Body</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/virtual-fruit-fly-connectome-body-en.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/virtual-fruit-fly-connectome-body-en.html</guid>
+      <description>From a brain map to walking and turning: a new computer model, and its limits.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ফলের মাছির মস্তিষ্ক-মানচিত্র পেল একটা ভার্চুয়াল শরীর</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/virtual-fruit-fly-connectome-body.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/virtual-fruit-fly-connectome-body.html</guid>
+      <description>মস্তিষ্কের মানচিত্র থেকে হাঁটা ও বাঁক নেওয়া বোঝার চেষ্টা: নতুন কম্পিউটার মডেল, আর তার সীমা।</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Let a Child’s First Laboratory Be the World Around Them</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/first-laboratory-play-based-learning-en.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/first-laboratory-play-based-learning-en.html</guid>
+      <description>Hands-on experience, guided play, and affordable, inclusive early childhood education in Bangladesh.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>শিশুর প্রথম গবেষণাগার হোক তার চারপাশের পৃথিবী</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/first-laboratory-play-based-learning.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/first-laboratory-play-based-learning.html</guid>
+      <description>প্রাক্‌-প্রাথমিক শিক্ষায় হাতে-কলমে অভিজ্ঞতা, নির্দেশিত খেলা এবং বাংলাদেশের জন্য সাশ্রয়ী ও অন্তর্ভুক্তিমূলক শিক্ষানীতি।</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>নাচ ও বিষণ্নতা: গবেষণা কী বলছে?</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/dance-depression.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/dance-depression.html</guid>
+      <description>নাচ, মানসিক স্বাস্থ্য ও গবেষণার সীমা: BMJ এবং আরও দুটি পর্যালোচনার আলোকে।</description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Is AI Discovering Drugs, or Shortlisting Molecules to Test?</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/ai-drug-discovery-bangladesh-en.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/ai-drug-discovery-bangladesh-en.html</guid>
+      <description>From docking scores to laboratory and clinical evidence: where AI helps in drug discovery, and where its limits remain.</description>
+    </item>
+    <item>
+      <title>এআই কি ওষুধ আবিষ্কার করছে, নাকি সম্ভাব্য অণু বাছছে?</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/ai-drug-discovery-bangladesh.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/ai-drug-discovery-bangladesh.html</guid>
+      <description>ডকিং স্কোর থেকে পরীক্ষাগার ও ক্লিনিক্যাল প্রমাণ: ড্রাগ ডিসকভারিতে এআই কোথায় কাজে লাগে, আর কোথায় সীমা।</description>
+    </item>
+    <item>
+      <title>AI-এর কি ষষ্ঠ ইন্দ্রিয় আছে? কৃত্রিম সংবেদন, চেতনা ও agency</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/ai-sixth-sense-consciousness-agency.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/ai-sixth-sense-consciousness-agency.html</guid>
+      <description>AI-র কৃত্রিম ইন্দ্রিয়, মেশিনের intuition, consciousness ও agency—মানবিক অভিজ্ঞতা এবং যন্ত্রের তথ্যপ্রক্রিয়ার পার্থক্য নিয়ে সূত্রভিত্তিক বাংলা আলোচনা।</description>
+    </item>
+    <item>
+      <title>Editorial desk | East Bengal Bijnan Parishad</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/editor-en.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/editor-en.html</guid>
+      <description>The editorial desk of an independent, volunteer-run science publication.</description>
+    </item>
+    <item>
+      <title>Less Sugar in the First 1,000 Days: What a Study Found About Cancer and Aging</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/first-1000-days-sugar-cancer-en.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/first-1000-days-sugar-cancer-en.html</guid>
+      <description>A UK sugar-rationing natural experiment using 64,761 UK Biobank participants links early-life sugar restriction with lower rates of several adult cancers and differences in aging markers. Here are the findings and their limits.</description>
+    </item>
+    <item>
+      <title>জীবনের প্রথম ১,০০০ দিনে কম চিনি: ক্যানসার ও বার্ধক্য নিয়ে কী জানাল গবেষণা?</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/first-1000-days-sugar-cancer.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/first-1000-days-sugar-cancer.html</guid>
+      <description>যুক্তরাজ্যের চিনি রেশনিংকে প্রাকৃতিক পরীক্ষা হিসেবে ব্যবহার করে ৬৪,৭৬১ জনের তথ্য বিশ্লেষণ: শৈশবের প্রথম দিকে কম চিনির পরিবেশ, প্রাপ্তবয়স্ক ক্যানসার ও বার্ধক্যের সূচক নিয়ে গবেষণাটি কী দেখেছে এবং কোথায় তার সীমা।</description>
+    </item>
+    <item>
+      <title>Four Colors for Every Map? A New Algorithmic Breakthrough</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/four-color-theorem-en.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/four-color-theorem-en.html</guid>
+      <description>The Four Color Theorem was proved in 1976. New 2026 research makes it much faster to find a valid four-coloring for large planar graphs.</description>
+    </item>
+    <item>
+      <title>চার রঙেই মানচিত্র? পুরোনো উপপাদ্যে নতুন গতি</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/four-color-theorem.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/four-color-theorem.html</guid>
+      <description>চার রঙের উপপাদ্য ১৯৭৬ সালেই প্রমাণিত হয়েছিল। ২০২৬ সালের নতুন গবেষণা দেখায়, বড় মানচিত্রকে চার রঙে রাঙানোর অ্যালগরিদম কীভাবে দ্রুত করা যায়।</description>
+    </item>
+    <item>
+      <title>মানুষের ইন্দ্রিয়, ষষ্ঠ ইন্দ্রিয়, চেতনা ও Human Agency</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/human-senses-consciousness-agency.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/human-senses-consciousness-agency.html</guid>
+      <description>মানুষের পাঁচ ও অতিরিক্ত ইন্দ্রিয়, ষষ্ঠ ইন্দ্রিয়ের ধারণা, intuition, consciousness, self-awareness ও human agency—বিজ্ঞান ও দর্শনের আলোকে সহজ বাংলা আলোচনা।</description>
+    </item>
+    <item>
+      <title>Microplastics in rice, vegetables, fish, eggs and milk?</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/microplastics-food-bangladesh-en.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/microplastics-food-bangladesh-en.html</guid>
+      <description>Bangladesh studies have detected microplastics in samples of rice, leafy vegetables, fish, eggs and dairy. What the evidence shows—and what remains uncertain.</description>
+    </item>
+    <item>
+      <title>ভাত, শাক, মাছ, ডিম, দুধে মাইক্রোপ্লাস্টিক?</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/microplastics-food-bangladesh.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/microplastics-food-bangladesh.html</guid>
+      <description>বাংলাদেশের ভাত, শাকপাতা, মাছ, ডিম ও দুধের কিছু নমুনায় মাইক্রোপ্লাস্টিক শনাক্ত হয়েছে। গবেষণা কী বলছে, আর কী এখনো জানা নেই?</description>
+    </item>
+    <item>
+      <title>One Year With a Pig Kidney: A Medical Milestone</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/pig-kidney-one-year-en.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/pig-kidney-one-year-en.html</guid>
+      <description>Molly Falco has spent a year dialysis-free with a genetically edited pig kidney. What the xenotransplant milestone shows, and what remains unknown.</description>
+    </item>
+    <item>
+      <title>শূকরের কিডনি নিয়ে এক বছর: চিকিৎসাবিজ্ঞানের নতুন মাইলফলক</title>
+      <link>https://hkikramul.github.io/bijnan-parishad/pig-kidney-one-year.html</link>
+      <guid isPermaLink="true">https://hkikramul.github.io/bijnan-parishad/pig-kidney-one-year.html</guid>
+      <description>জিনগতভাবে পরিবর্তিত শূকরের কিডনি নিয়ে এক বছর ডায়ালাইসিসমুক্ত Molly Falco। জেনোট্রান্সপ্লান্টেশনের অগ্রগতি, ঝুঁকি ও সীমা সহজ ভাষায়।</description>
+    </item>
+  </channel>
+</rss>

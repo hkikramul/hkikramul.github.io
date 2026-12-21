@@ -10,7 +10,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://hkikramul.github.io"
-SKIP_DIRS = {".git", "admin", "docs", "tools", "scripts", "source", "node_modules"}
+SKIP_DIRS = {".git", "admin", "docs", "tools", "scripts", "source", "node_modules", "archive"}
 urls = []
 for f in sorted(ROOT.rglob("*.html")):
     rel = f.relative_to(ROOT)

@@ -1,4 +1,6 @@
-# Shared publishing queue
+# Single EBR editorial queue
+
+Routing update (21 December 2026): all future public-interest writing goes to EBR only. Historical destination labels below record provenance, not separate active assignments. Unpublished ideas are optional and may remain paused indefinitely; no quota or separate cadence. Professional scholarship and teaching remain on the academic website.
 
 Keep drafts outside this public repository until they are suitable for public viewing. This queue contains non-sensitive titles and status only.
 
