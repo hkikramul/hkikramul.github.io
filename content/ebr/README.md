@@ -23,9 +23,11 @@ The same thing works from a form at https://app.pagescms.org ("EBR লেখা 
 | `title`, `summary` | yes | Shown on the home page, in search and when shared |
 | `date` | yes | `2026-12-31` |
 | `category` | yes | One key from `categories` in `site.json` |
-| `author` | no | Default: Editorial desk |
+| `author` | no | Your name on your own articles. Left out, the page says Editorial desk |
 | `image`, `image_alt`, `image_credit` | no | Picture under the title, also the share picture |
 | `updated` | no | Date of a substantive correction |
+
+Long articles (1,500 words and four sections or more) get a contents list by themselves.
 
 Sources are footnotes: `claim.[^1]` in the text and `[^1]: Author, Title…` at the end.
 

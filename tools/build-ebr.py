@@ -32,7 +32,7 @@ OUT = ROOT / SITE["base"].strip("/")
 ORIGIN, BASE = SITE["origin"], SITE["base"]
 CATS = SITE["categories"]
 LANGS = ("bn", "en")
-VERSION = "20261223"
+VERSION = "20261224"
 CARD = BASE + "share-card.jpg"
 BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 MONTHS = {
@@ -70,6 +70,8 @@ other = lambda lang: "en" if lang == "bn" else "bn"
 
 def on_home(item):
     """Archive-only articles and hidden topics stay in the archive and search, off the home list."""
+    if any(item[l]["url"] in SITE.get("start_here", []) for l in LANGS if l in item):
+        return False  # already at the top of the home page
     return not item.get("archive_only") and item["category"] not in HOME_HIDDEN
 
 
@@ -196,11 +198,19 @@ def bar(lang, alt, current=""):
             f'<div class="ebr-nav" role="navigation" aria-label="{t["menu"]}">{links}{switch}</div></div></div><!--/ebr:bar-->')
 
 
-def foot(lang, related=""):
+def contents(page):
+    """The script that adds a contents list, for long articles with several sections and no list of their own."""
+    body = re.sub(r"<!--ebr:(bar|foot)-->.*?<!--/ebr:\1-->|<(script|style|svg)\b.*?</\2>", " ", page[max(page.find("<body"), 0):], flags=re.S)
+    has_own = re.search(r'class="[^"]*\b(toc|contents|ebr-toc|reading-jumps)\b', body)
+    long = len(re.sub(r"<[^>]+>", " ", body).split()) >= 1500 and len(re.findall(r"<h2\b", body)) >= 4
+    return f'<script defer src="{BASE}contents.js?v={VERSION}"></script>' if long and not has_own else ""
+
+
+def foot(lang, related="", extra=""):
     c = SITE[lang]
     links = "".join(f'<a href="{href(u)}">{esc(n)}</a>' for n, u in c["footer"])
     return (f'<!--ebr:foot--><div class="ebr-foot" role="contentinfo"><div class="ebr-in">{related}<div class="ebr-copy">© '
-            f'{num(2026, lang)} {esc(c["name"])}</div><div class="ebr-links">{links}</div></div></div><!--/ebr:foot-->')
+            f'{num(2026, lang)} {esc(c["name"])}</div><div class="ebr-links">{links}</div></div></div>{extra}<!--/ebr:foot-->')
 
 
 def shell(lang, *, title, desc, path, main, alt=None, current="", kind="website", head="", script="", robots=""):
@@ -232,6 +242,15 @@ def line(item, lang):
     cat = f'<a href="{href(topic_path(item["category"], lang))}">{esc(CATS[item["category"]][LANGS.index(lang)])}</a>'
     when = f'<time datetime="{item["date"]}">{nice_date(item["date"], lang)}</time> · ' if item.get("date") else ""
     return f'<div class="ebr-meta">{when}{cat}</div>'
+
+
+def pick_note(item, lang, mine):
+    """Topic name beside a start-here pick; a section's own page gets a link to all its articles."""
+    label = CATS[item["category"]][LANGS.index(lang)]
+    if item[lang]["title"].casefold() != label.casefold():
+        return esc(label)
+    count = sum(i["category"] == item["category"] and not i.get("archive_only") for i in mine)
+    return f'<a href="{href(topic_path(item["category"], lang))}">{T[lang]["all"].format(num(count, lang))}</a>'
 
 
 def entry(item, lang):
@@ -275,7 +294,7 @@ def build_lists(items):
             if n == 1:
                 picks = [i for u in SITE.get("start_here", []) for i in mine if i.get("bn", i[lang])["url"] == u]
                 begin = (f'<section class="ebr-start"><h2>{t["start"]}</h2><ul>' + "".join(
-                    f'<li><a href="{href(i[lang]["url"])}">{esc(i[lang]["title"])}</a> <span>{esc(CATS[i["category"]][LANGS.index(lang)])}</span></li>'
+                    f'<li><a href="{href(i[lang]["url"])}">{esc(i[lang]["title"])}</a> <span>{pick_note(i, lang, mine)}</span></li>'
                     for i in picks) + f'</ul></section><h2 class="ebr-label">{t["latest"]}</h2>') if picks else ""
             main = (f'<main id="main" class="ebr-in"><h1 class="ebr-sr">{esc(c["name"])}</h1>{begin}<ul class="ebr-list">'
                     + "".join(entry(i, lang) for i in chunk)
@@ -425,7 +444,7 @@ def build_posts(items):
                     f'<a href="{href("editorial-policy" + suffix(lang) + ".html#corrections")}">{t["corr"]}</a></div></article>'
                     f'<nav class="ebr-near" aria-label="{t["related"]}">{near}</nav></main>')
             write(p["url"], shell(lang, title=p["title"], desc=p["summary"], path=p["url"], main=main, alt=twin["url"], kind="article",
-                                  head=head, script=SHARE_JS))
+                                  head=head, script=SHARE_JS + contents(main)))
 
 
 def build_pages():
@@ -474,7 +493,7 @@ def top_level(s, start, end):
     return found
 
 
-def restyle(path, twin, source=""):
+def restyle(path, twin, source="", listed=False):
     """Replace the page's own site header and footer by the shared ones. Returns True when changed."""
     s = original = path.read_text(encoding="utf-8")
     if re.search(r'http-equiv=["\']refresh', s, re.I) or 'data-build="ebr"' in s or "</head>" not in s:
@@ -485,7 +504,8 @@ def restyle(path, twin, source=""):
     if "<!--ebr:bar-->" in s:
         related = re.search(r'<div class="ebr-rel">.*?</div>', s, re.S)
         s = re.sub(r"<!--ebr:bar-->.*?<!--/ebr:bar-->", lambda _: bar(lang, twin), s, flags=re.S)
-        s = re.sub(r"<!--ebr:foot-->.*?<!--/ebr:foot-->", lambda _: foot(lang, related[0] if related else ""), s, flags=re.S)
+        more = contents(s) if listed else ""
+        s = re.sub(r"<!--ebr:foot-->.*?<!--/ebr:foot-->", lambda _: foot(lang, related[0] if related else "", more), s, flags=re.S)
     else:
         end = s.rfind("</body>")
         end = len(s) if end < 0 else end
@@ -510,7 +530,7 @@ def restyle(path, twin, source=""):
         s = s[:at] + bar(lang, twin) + source + s[at:]
         at = s.rfind("</body>")
         at = len(s) if at < 0 else at
-        s = s[:at] + foot(lang, related) + s[at:]
+        s = s[:at] + foot(lang, related, contents(s) if listed else "") + s[at:]
     s = re.sub(rf'<link rel="stylesheet" href="{BASE}site\.css[^"]*">', "", s)
     s = s.replace("</head>", f'<link rel="stylesheet" href="{BASE}site.css?v={VERSION}"></head>', 1)
     if s != original:
@@ -522,25 +542,27 @@ def restyle(path, twin, source=""):
 
 def restyle_all():
     files = {p.name for p in OUT.glob("*.html")}
+    rows = json.loads((SRC / "legacy-articles.json").read_text(encoding="utf-8"))
+    listed = {row[lang] for row in rows for lang in LANGS if lang in row}
     n = 0
     for name in sorted(files - {"offline.html", "app-library.html"}):
         stem = name[:-5]
         twin = f"{stem[:-3]}.html" if stem.endswith("-en") else f"{stem}-en.html"
         if twin not in files:
             twin = f"{stem[:-3]}-bn.html" if stem.endswith("-en") else (f"{stem[:-3]}-en.html" if stem.endswith("-bn") else "")
-        n += restyle(OUT / name, twin if twin in files and not is_forward(OUT / twin) else "")
+        n += restyle(OUT / name, twin if twin in files and not is_forward(OUT / twin) else "", listed=name in listed)
     # Articles that came from the two earlier sites: same bar, with the first publication named.
     names = {"commons-wire": ("The Commons Wire", "The Commons Wire"), "personal": ("ব্যক্তিগত লেখা, ইকরামুল হক খান", "Personal writing, Md Ikramul Haq Khan"),
              "science": ("পূর্ববঙ্গ বিজ্ঞান পরিষদ", "East Bengal Bijnan Parishad")}
     origin = {r["url"].split(BASE, 1)[1]: r["original_url"] for r in json.loads((OUT / "archive" / "manifest.json").read_text(encoding="utf-8"))}
-    for row in json.loads((SRC / "legacy-articles.json").read_text(encoding="utf-8")):
+    for row in rows:
         for lang in LANGS:
             url = row.get(lang, "")
             if url.startswith("archive/"):
                 label = names[url.split("/")[1]][LANGS.index(lang)]
                 where = f'<a href="{esc(origin[url])}">{label}</a>' if url in origin else label
                 note = f'<div class="ebr-from ebr-in">{T[lang]["first"]}: {where}</div>'
-                n += restyle(OUT / url, row.get(other(lang), ""), note)
+                n += restyle(OUT / url, row.get(other(lang), ""), note, listed=True)
     return n
 
 

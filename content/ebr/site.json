@@ -46,6 +46,7 @@
     ]
   },
   "start_here": [
+    "mindful-living.html",
     "partition-1947-delta.html",
     "1971-labour-behind-independence.html",
     "crisis-owners-workers-bangladesh.html",
@@ -68,8 +69,11 @@
       "সংবিধান, গণতন্ত্র, দল, মতাদর্শ ও সংস্কার।",
       "Constitution, democracy, parties, ideology and reform."],
     "society": ["সমাজ, ধর্ম ও চিন্তা", "Society, religion and thought",
-      "নারী, শিক্ষা, ধর্ম, দর্শন ও বুদ্ধিজীবীর দায়।",
-      "Women, education, religion, philosophy and the duties of intellectuals."],
+      "নারী, শিক্ষা, ধর্ম ও বুদ্ধিজীবীর দায়।",
+      "Women, education, religion and the duties of intellectuals."],
+    "philosophy": ["দর্শন ও মননচর্চা", "Philosophy & Mindful Living",
+      "বৌদ্ধ, সুফি ও স্টোয়িক দর্শন, বাংলার লোকদর্শন, চেতনা ও অর্থপূর্ণ জীবন।",
+      "Buddhist, Sufi and Stoic thought, Bengal's folk philosophy, consciousness and a meaningful life."],
     "indigenous": ["আদিবাসী ও পাহাড়", "Indigenous peoples and the hills",
       "পার্বত্য চট্টগ্রাম ও সমতলের আদিবাসীদের ভূমি, পরিচয় ও অধিকার।",
       "Land, identity and rights of indigenous peoples in the hills and the plains."],
