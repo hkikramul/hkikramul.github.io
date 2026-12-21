@@ -42,28 +42,22 @@ content:
       values:
       - value: '1971'
         label: একাত্তর
-      - value: history
-        label: ইতিহাস
-      - value: labour
-        label: শ্রম ও অর্থনীতি
-      - value: politics
+      - value: 'history'
+        label: ইতিহাস ও সংস্কৃতি
+      - value: 'labour'
+        label: ভূমি, শ্রম ও অর্থনীতি
+      - value: 'politics'
         label: রাষ্ট্র ও রাজনীতি
-      - value: society
-        label: সমাজ ও চিন্তা
-      - value: indigenous
+      - value: 'society'
+        label: সমাজ, ধর্ম ও চিন্তা
+      - value: 'indigenous'
         label: আদিবাসী ও পাহাড়
-      - value: religion
-        label: ধর্ম
-      - value: culture
-        label: সংস্কৃতি
-      - value: science
+      - value: 'science'
         label: বিজ্ঞান ও প্রযুক্তি
-      - value: data
-        label: ডেটা ট্র্যাকার
-      - value: news
+      - value: 'news'
         label: সংবাদ ও মতামত
-      - value: personal
-        label: ব্যক্তিগত
+      - value: 'data'
+        label: ডেটা ট্র্যাকার
   - name: summary
     label: সারাংশ
     type: text
@@ -127,29 +121,23 @@ content:
     options:
       values:
       - value: '1971'
-        label: '1971'
-      - value: history
-        label: History
-      - value: labour
-        label: Labour and economy
-      - value: politics
+        label: 1971
+      - value: 'history'
+        label: History and culture
+      - value: 'labour'
+        label: Land, labour and economy
+      - value: 'politics'
         label: State and politics
-      - value: society
-        label: Society and thought
-      - value: indigenous
+      - value: 'society'
+        label: Society, religion and thought
+      - value: 'indigenous'
         label: Indigenous peoples and the hills
-      - value: religion
-        label: Religion
-      - value: culture
-        label: Culture
-      - value: science
+      - value: 'science'
         label: Science and technology
-      - value: data
-        label: Data trackers
-      - value: news
+      - value: 'news'
         label: News and opinion
-      - value: personal
-        label: Personal
+      - value: 'data'
+        label: Data trackers
   - name: summary
     label: Summary
     type: text

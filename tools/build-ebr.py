@@ -32,7 +32,7 @@ OUT = ROOT / SITE["base"].strip("/")
 ORIGIN, BASE = SITE["origin"], SITE["base"]
 CATS = SITE["categories"]
 LANGS = ("bn", "en")
-VERSION = "20261222"
+VERSION = "20261223"
 CARD = BASE + "share-card.jpg"
 BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 MONTHS = {
@@ -47,7 +47,7 @@ T = {
                found="টি লেখা", nojs="সার্চের জন্য জাভাস্ক্রিপ্ট দরকার।", related="সম্পর্কিত", share="শেয়ার করুন",
                copy="লিংক কপি করুন", copied="কপি হয়েছে", updated="হালনাগাদ", count="{}টি লেখা",
                corr="ভুল চোখে পড়লে জানান: সংশোধন ও সম্পাদকীয় নীতি", next="পরের লেখা", prev="আগের লেখা",
-               foot="তথ্যসূত্র", desk="সম্পাদকীয় ডেস্ক", only="ইংরেজিতে"),
+               foot="তথ্যসূত্র", desk="সম্পাদকীয় ডেস্ক", start="শুরু করুন এখান থেকে", latest="নতুন লেখা", all="সব {}টি লেখা →", first="প্রথম প্রকাশ"),
     "en": dict(skip="Skip to content", menu="Main menu", other="বাংলা", older="Older posts →", newer="← Newer posts",
                page="Page {} / {}", archive="Archive", archive_d="Everything published, by year and month.", topics="Topics",
                topics_d="Everything published, by topic.", undated="No publication date recorded", search="Search",
@@ -55,11 +55,12 @@ T = {
                found=" articles", nojs="Search needs JavaScript.", related="Related", share="Share",
                copy="Copy link", copied="Copied", updated="Updated", count="{} articles",
                corr="Seen a mistake? Corrections and editorial policy", next="Next", prev="Previous",
-               foot="Sources", desk="Editorial desk", only="In Bangla"),
+               foot="Sources", desk="Editorial desk", start="Start here", latest="Latest", all="All {} articles →", first="First published in"),
 }
 OLD_HOME_ANCHORS = ["grassroots", "research", "mindful-living", "programmes", "historical-archives", "critiques-audits",
                     "knowledge-technology", "data-trackers", "publications", "approach", "1971", "labour"]
-OLD_ARCHIVE_ANCHORS = {"science": "science", "news": "news", "personal": "personal"}
+OLD_ARCHIVE_ANCHORS = {"science": "science", "news": "news", "personal": "society"}
+HOME_HIDDEN = set(SITE.get("not_on_home", []))
 
 esc = lambda s: html.escape(str(s), quote=True)
 num = lambda n, lang: str(n).translate(BN_DIGITS) if lang == "bn" else str(n)
@@ -73,7 +74,7 @@ def nice_date(iso, lang):
 
 
 def clean_title(t):
-    names = "|".join(re.escape(SITE[l]["name"]) for l in LANGS) + "|পূর্ববঙ্গ বিজ্ঞান পরিষদ|East Bengal Bijnan Parishad|The Commons Wire"
+    names = "|".join(re.escape(SITE[l]["name"]) for l in LANGS) + "|পূর্ববঙ্গ বিজ্ঞান পরিষদ|East Bengal Bijnan Parishad|The Commons Wire|দ্য কমনস ওয়্যার|Md Ikramul Haq Khan"
     return re.sub(rf"\s+[|·]\s+(?:{names}).*$", "", t).strip()
 
 
@@ -255,15 +256,22 @@ def build_lists(items):
     for lang in LANGS:
         t, c = T[lang], SITE[lang]
         mine = [i for i in items if lang in i]
+        front = [i for i in mine if i["category"] not in HOME_HIDDEN]
         dated = [i for i in mine if i.get("date")]
         # home, page by page
         size = SITE["posts_per_page"]
-        pages = [mine[i:i + size] for i in range(0, len(mine), size)]
-        counts = {l: -(-sum(l in i for i in items) // size) for l in LANGS}
+        pages = [front[i:i + size] for i in range(0, len(front), size)]
+        counts = {l: -(-sum(l in i and i["category"] not in HOME_HIDDEN for i in items) // size) for l in LANGS}
         for n, chunk in enumerate(pages, 1):
             newer = f'<a rel="prev" href="{href(page_path(n - 1, lang)) if n > 2 else href(c["nav"][0][1])}">{t["newer"]}</a>' if n > 1 else "<span></span>"
             older = f'<a rel="next" href="{href(page_path(n + 1, lang))}">{t["older"]}</a>' if n < len(pages) else "<span></span>"
-            main = (f'<main id="main" class="ebr-in"><h1 class="ebr-sr">{esc(c["name"])}</h1><ul class="ebr-list">'
+            begin = ""
+            if n == 1:
+                picks = [i for u in SITE.get("start_here", []) for i in mine if i.get("bn", i[lang])["url"] == u]
+                begin = (f'<section class="ebr-start"><h2>{t["start"]}</h2><ul>' + "".join(
+                    f'<li><a href="{href(i[lang]["url"])}">{esc(i[lang]["title"])}</a> <span>{esc(CATS[i["category"]][LANGS.index(lang)])}</span></li>'
+                    for i in picks) + f'</ul></section><h2 class="ebr-label">{t["latest"]}</h2>') if picks else ""
+            main = (f'<main id="main" class="ebr-in"><h1 class="ebr-sr">{esc(c["name"])}</h1>{begin}<ul class="ebr-list">'
                     + "".join(entry(i, lang) for i in chunk)
                     + f'</ul><div class="ebr-pager">{newer}<span>{t["page"].format(num(n, lang), num(len(pages), lang))}</span>{older}</div></main>')
             script = ""
@@ -304,9 +312,12 @@ def build_lists(items):
                                    alt=f"archive{suffix(other(lang))}.html", current=name, script=script)))
         # topics
         groups = {k: [i for i in mine if i["category"] == k] for k in CATS}
-        main = (f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{t["topics"]}</h1><p>{t["topics_d"]}</p></div><ul class="ebr-topics">'
-                + "".join(f'<li><a href="{href(topic_path(k, lang))}">{esc(CATS[k][LANGS.index(lang)])}</a><span>{num(len(v), lang)}</span></li>'
-                          for k, v in groups.items() if v) + "</ul></main>")
+        main = (f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{t["topics"]}</h1><p>{t["topics_d"]}</p></div>'
+                + "".join(f'<section class="ebr-topic"><h2><a href="{href(topic_path(k, lang))}">{esc(CATS[k][LANGS.index(lang)])}</a></h2>'
+                          f'<p>{esc(CATS[k][2 + LANGS.index(lang)])}</p><ul>'
+                          + "".join(f'<li><a href="{href(i[lang]["url"])}">{esc(i[lang]["title"])}</a></li>' for i in v[:3])
+                          + f'</ul><a class="ebr-more" href="{href(topic_path(k, lang))}">{t["all"].format(num(len(v), lang))}</a></section>'
+                          for k, v in groups.items() if v) + "</main>")
         name = f"topics{suffix(lang)}.html"
         keep.add(write(name, shell(lang, title=t["topics"], desc=t["topics_d"], path=name, main=main,
                                    alt=f"topics{suffix(other(lang))}.html", current=name)))
@@ -314,7 +325,7 @@ def build_lists(items):
             if not v:
                 continue
             label = CATS[k][LANGS.index(lang)]
-            main = (f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{esc(label)}</h1><p>{t["count"].format(num(len(v), lang))}</p></div>'
+            main = (f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{esc(label)}</h1><p>{esc(CATS[k][2 + LANGS.index(lang)])} {t["count"].format(num(len(v), lang))}</p></div>'
                     f'<ul class="ebr-list">' + "".join(entry(i, lang) for i in v) + "</ul></main>")
             both = any(other(lang) in i and i["category"] == k for i in items)
             keep.add(write(topic_path(k, lang), shell(lang, title=label, desc=f'{label}: {c["description"]}', path=topic_path(k, lang),
@@ -332,6 +343,12 @@ def build_lists(items):
                                    script=SEARCH_JS.replace("@DATA", f"{BASE}search-index-{lang}.json")
                                    .replace("@NONE", json.dumps(t["none"], ensure_ascii=False))
                                    .replace("@FOUND", json.dumps(t["found"], ensure_ascii=False)))))
+    # topics that were merged into another one keep a forwarding page
+    for lang in LANGS:
+        for gone, now in SITE.get("moved_topics", {}).items():
+            to = href(topic_path(now, lang))
+            keep.add(write(topic_path(gone, lang), f'<!doctype html><html lang="{lang}" data-build="ebr"><head><meta charset="utf-8"><title>{esc(CATS[now][LANGS.index(lang)])}</title>'
+                     f'<meta name="robots" content="noindex"><link rel="canonical" href="{ORIGIN}{to}"><meta http-equiv="refresh" content="0;url={to}"></head><body><a href="{to}">{esc(CATS[now][LANGS.index(lang)])}</a></body></html>\n'))
     # list pages that no longer exist (a topic was emptied, the page count fell)
     for folder in ("page", "topic", "en/page", "en/topic"):
         for f in (OUT / folder).rglob("index.html"):
@@ -451,7 +468,7 @@ def top_level(s, start, end):
     return found
 
 
-def restyle(path, twin):
+def restyle(path, twin, source=""):
     """Replace the page's own site header and footer by the shared ones. Returns True when changed."""
     s = original = path.read_text(encoding="utf-8")
     if re.search(r'http-equiv=["\']refresh', s, re.I) or 'data-build="ebr"' in s or "</head>" not in s:
@@ -469,7 +486,7 @@ def restyle(path, twin):
         parts = top_level(s, open_body.end(), end)
         links = []
         for _, a, b in parts:
-            for h, text in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', s[a:b], re.S):
+            for h, text in [] if source else re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', s[a:b], re.S):
                 text = re.sub(r"<[^>]+>", "", text).strip(" ←→↗·")
                 name = h.split("#")[0].removeprefix(ORIGIN).removeprefix(BASE).removeprefix("./")
                 local = re.fullmatch(r"[\w-]+\.html", name) and not GENERIC.match(name) and name not in (path.name, twin)
@@ -484,7 +501,7 @@ def restyle(path, twin):
         open_body = re.search(r"<body\b[^>]*>", s) or re.search(r"</head>", s)
         skip = re.match(r'\s*<a class="skip(?:-link)?"[^>]*>.*?</a>', s[open_body.end():], re.S)
         at = open_body.end() + (skip.end() if skip else 0)
-        s = s[:at] + bar(lang, twin) + s[at:]
+        s = s[:at] + bar(lang, twin) + source + s[at:]
         at = s.rfind("</body>")
         at = len(s) if at < 0 else at
         s = s[:at] + foot(lang, related) + s[at:]
@@ -506,6 +523,18 @@ def restyle_all():
         if twin not in files:
             twin = f"{stem[:-3]}-bn.html" if stem.endswith("-en") else (f"{stem[:-3]}-en.html" if stem.endswith("-bn") else "")
         n += restyle(OUT / name, twin if twin in files and not is_forward(OUT / twin) else "")
+    # Articles that came from the two earlier sites: same bar, with the first publication named.
+    names = {"commons-wire": ("The Commons Wire", "The Commons Wire"), "personal": ("ব্যক্তিগত লেখা, ইকরামুল হক খান", "Personal writing, Md Ikramul Haq Khan"),
+             "science": ("পূর্ববঙ্গ বিজ্ঞান পরিষদ", "East Bengal Bijnan Parishad")}
+    origin = {r["url"].split(BASE, 1)[1]: r["original_url"] for r in json.loads((OUT / "archive" / "manifest.json").read_text(encoding="utf-8"))}
+    for row in json.loads((SRC / "legacy-articles.json").read_text(encoding="utf-8")):
+        for lang in LANGS:
+            url = row.get(lang, "")
+            if url.startswith("archive/"):
+                label = names[url.split("/")[1]][LANGS.index(lang)]
+                where = f'<a href="{esc(origin[url])}">{label}</a>' if url in origin else label
+                note = f'<div class="ebr-from ebr-in">{T[lang]["first"]}: {where}</div>'
+                n += restyle(OUT / url, row.get(other(lang), ""), note)
     return n
 
 

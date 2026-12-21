@@ -32,6 +32,8 @@ Sources are footnotes: `claim.[^1]` in the text and `[^1]: Author, Title…` at 
 ## Changing the site
 
 - Menu, tagline, footer, topics, posts per page: `site.json`
+- The "Start here" list on the home page: `start_here` in `site.json` (Bangla page names, in order)
+- Topics that stay off the home list: `not_on_home`. When a topic is merged, add it to `moved_topics` so its old address forwards
 - Research page: `pages/bn/programmes.md`, `pages/en/programmes.md`
 - Look: `east-bengal-renaissance/site.css`
 

@@ -35,6 +35,8 @@ def date_value(value):
     except (ValueError,TypeError):return ""
 def write_index(site, name, description):
     folder=ROOT/site
+    # Dates checked by hand for older EBR articles; a correction date is not a publication date.
+    known_dates={row[l]:row.get("date","") for row in json.loads((ROOT/"content/ebr/legacy-articles.json").read_text(encoding="utf-8")) for l in ("bn","en") if l in row}
     articles=[]
     for f in sorted(folder.glob("*.html")):
         if f.name in SKIP:continue
@@ -47,7 +49,7 @@ def write_index(site, name, description):
         row={"title":title,"url":f"{ORIGIN}/{site}/{f.name}"}
         summary=p.meta.get("og:description") or p.meta.get("description")
         if summary:row["description"]=summary
-        day=date_value(p.meta.get("article:published_time") or p.date)
+        day=known_dates[f.name] if f.name in known_dates else date_value(p.meta.get("article:published_time") or p.date)
         if day:row["date"]=day
         articles.append(row)
     # Legacy writing is a frozen archive; the only active editorial index is EBR.

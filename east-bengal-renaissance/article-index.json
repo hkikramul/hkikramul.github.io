@@ -1,5 +1,29 @@
 [
   {
+    "title": "Bangladesh Human Rights Data Tracker",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/human-rights-tracker-en.html",
+    "description": "One dashboard for documented mob lynching deaths and allegations of extrajudicial killings involving state security forces, with separate series and sources.",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "বাংলাদেশ মানবাধিকার ডেটা ট্র্যাকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/human-rights-tracker.html",
+    "description": "গণপিটুনিতে মৃত্যু ও রাষ্ট্রীয় বাহিনীর বিরুদ্ধে বিচারবহির্ভূত হত্যার অভিযোগের পৃথক বছরভিত্তিক তথ্য, গ্রাফ ও উৎস।",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Philosophy & Mindful Living",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/mindful-living-en.html",
+    "description": "Philosophy and reflective living for a balance between family, wellbeing, meaningful work and a humane society.",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "দর্শন ও মননচর্চা",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/mindful-living.html",
+    "description": "পরিবার, সুস্থতা, অর্থপূর্ণ কাজ ও মানবিক সমাজের মধ্যে ভারসাম্য নিয়ে দর্শন ও সচেতন জীবনচর্চা।",
+    "date": "2026-12-21"
+  },
+  {
     "title": "An Intellectual Accountable to History: A Tribute to Badruddin Umar on His 95th Birth Anniversary",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/badruddin-umar-tribute-en.html",
     "description": "A critical tribute to Badruddin Umar’s research on the Language Movement, communalism, culture, class relations and the legacy of a politically engaged public intellectual.",
@@ -336,6 +360,30 @@
     "date": "2026-12-17"
   },
   {
+    "title": "Alleged extrajudicial killings by state security forces in Bangladesh: Data tracker",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/extrajudicial-killings-tracker-en.html",
+    "description": "Annual documented allegations of extrajudicial killings since 2001 and a separate series of recent deaths involving law enforcement.",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "বাংলাদেশে রাষ্ট্রীয় বাহিনীর বিরুদ্ধে বিচারবহির্ভূত হত্যার অভিযোগ: ডেটা ট্র্যাকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/extrajudicial-killings-tracker.html",
+    "description": "২০০১ থেকে বিচারবহির্ভূত হত্যার নথিভুক্ত অভিযোগ ও সাম্প্রতিক রাষ্ট্রীয় বাহিনী-সংশ্লিষ্ট মৃত্যু: পৃথক উৎসের ইন্টার‌্যাক্টিভ গ্রাফ।",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Mob lynching deaths in Bangladesh: Data tracker",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/mob-lynching-tracker-en.html",
+    "description": "Interactive annual tracker of documented deaths from mob lynching in Bangladesh since 2009, with sources and methods.",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "বাংলাদেশে গণপিটুনিতে মৃত্যু: ডেটা ট্র্যাকার",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/mob-lynching-tracker.html",
+    "description": "২০০৯ সাল থেকে বাংলাদেশে গণপিটুনিতে নথিভুক্ত মৃত্যুর বছরভিত্তিক তথ্য, ইন্টার‌্যাক্টিভ গ্রাফ ও উৎস।",
+    "date": "2026-12-17"
+  },
+  {
     "title": "People’s 1971: The Underexplored History of Bangladesh’s Liberation War",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/peoples-1971-research-series-en.html",
     "description": "Labour, economy, public health and everyday life behind the Liberation War: fifteen research questions and a ten-part research proposal.",
@@ -577,6 +625,18 @@
     "title": "জনবুদ্ধিজীবীর কাজ কী? শ্রমজীবী মানুষের জ্ঞান, ক্ষমতা ও জবাবদিহি",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/working-class-intellectuals.html",
     "description": "জনবুদ্ধিজীবীর পরিচয় ডিগ্রি বা পেশায় সীমাবদ্ধ নয়। শ্রমজীবী মানুষের জ্ঞান, ক্ষমতা, রাজনৈতিক সংগঠন ও বুদ্ধিজীবীর জবাবদিহি নিয়ে একটি বিশ্লেষণ।",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Profit versus Public Health: Dr Zafrullah Chowdhury and Bangladesh’s 1982 National Drug Policy",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/zafrullah-drug-policy-1982-en.html",
+    "description": "Medicines are both instruments of survival and commodities. This programme examines how the 1982 policy addressed that tension and who benefited. Dr…",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "মুনাফা বনাম জনস্বাস্থ্য: ডা. জাফরুল্লাহ চৌধুরী ও ১৯৮২ সালের জাতীয় ঔষধনীতি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/zafrullah-drug-policy-1982.html",
+    "description": "ওষুধ জীবন রক্ষার উপকরণ, আবার বাজারে বিক্রিত পণ্যও। এই দ্বন্দ্বের মধ্যে ১৯৮২ সালের জাতীয় ঔষধনীতি কী পরিবর্তন এনেছিল এবং কারা তার সুফল পেয়েছিলেন, তা…",
     "date": "2026-12-15"
   },
   {
@@ -926,24 +986,6 @@
     "date": "2026-12-09"
   },
   {
-    "title": "Before Plassey: How the East India Company Began Taking Land in Bengal",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/before-plassey-company-land-bengal-en.html",
-    "description": "An English summary of John Marriott's essay on the Company's zamindari rights in Sutanuti, Calcutta and Govindapur, with East Bengal Renaissance's own reading of what they meant for the people of the delta.",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "Cultural History of East Bengal",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/cultural-history-east-bengal-en.html",
-    "description": "A developing East Bengal Renaissance archive on language, knowledge, art, religion, memory, everyday life and changing livelihoods.",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "পূর্ববঙ্গের সাংস্কৃতিক ইতিহাস",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/cultural-history-east-bengal.html",
-    "description": "ভাষা, জ্ঞান, শিল্প, ধর্ম, স্মৃতি, দৈনন্দিন জীবন ও জীবিকার পরিবর্তন নিয়ে পূর্ববঙ্গ নবজাগরণের বিকাশমান সাংস্কৃতিক ইতিহাস-আর্কাইভ।",
-    "date": "2026-12-09"
-  },
-  {
     "title": "Editorial Policy",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/editorial-policy-en.html",
     "description": "How East Bengal Renaissance and its sister publications commission, review, source, correct and label their work, based on COPE’s core practices.",
@@ -953,18 +995,6 @@
     "title": "সম্পাদকীয় নীতিমালা",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/editorial-policy.html",
     "description": "পূর্ববঙ্গ নবজাগরণ ও এর সহযোগী প্রকাশনাগুলো কীভাবে লেখা নির্বাচন, পর্যালোচনা, সূত্র যাচাই, সংশোধন ও শ্রেণিচিহ্নিত করে: COPE-এর মূলনীতির ভিত্তিতে।",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "History of Indigenous Peoples in East Bengal",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-peoples-east-bengal-en.html",
-    "description": "A developing research archive on Indigenous peoples’ land, work, society, culture, political relations and historical change in East Bengal.",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "পূর্ববঙ্গের আদিবাসী জনগোষ্ঠীর ইতিহাস",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-peoples-east-bengal.html",
-    "description": "পূর্ববঙ্গের আদিবাসী জনগোষ্ঠীর ভূমি, শ্রম, সমাজ, সংস্কৃতি, রাজনৈতিক সম্পর্ক ও ঐতিহাসিক পরিবর্তন নিয়ে একটি বিকাশমান গবেষণা-আর্কাইভ।",
     "date": "2026-12-09"
   },
   {
@@ -989,18 +1019,6 @@
     "title": "আমাদের পদ্ধতি: নিচ থেকে বাংলা ব-দ্বীপের ইতিহাস পড়া",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/method.html",
     "description": "পূর্ববঙ্গ নবজাগরণের গবেষণার পেছনের চিন্তাধারা এবং বাংলা ব-দ্বীপের ইতিহাসে আমরা কীভাবে সেগুলো প্রয়োগ করি: উপনিবেশবিরোধী চিন্তা, ঐতিহাসিক বস্তুবাদ, নিচ থেকে ইতিহাস এবং আধিপত্যের পাঠ।",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "Military History of the Indian Subcontinent",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/military-history-subcontinent-en.html",
-    "description": "A developing East Bengal Renaissance archive on military institutions, war, states, economies, labour, resistance and ordinary people’s experiences.",
-    "date": "2026-12-09"
-  },
-  {
-    "title": "ভারতীয় উপমহাদেশের সামরিক ইতিহাস",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/military-history-subcontinent.html",
-    "description": "সামরিক প্রতিষ্ঠান, যুদ্ধ, রাষ্ট্র, অর্থনীতি, শ্রম, প্রতিরোধ ও সাধারণ মানুষের অভিজ্ঞতা নিয়ে পূর্ববঙ্গ নবজাগরণের বিকাশমান গবেষণা-আর্কাইভ।",
     "date": "2026-12-09"
   },
   {
@@ -1134,6 +1152,18 @@
     "date": "2026-12-05"
   },
   {
+    "title": "Public Health in East Bengal: Colonial Rule, Social Change and Bangladesh Today",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/health-history-east-bengal-en.html",
+    "description": "Evidence on East Bengal’s public health history, changing institutions, community action and present-day inequalities.",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "পূর্ববঙ্গের জনস্বাস্থ্য: ঔপনিবেশিক শাসন থেকে আজকের বাংলাদেশ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/health-history-east-bengal.html",
+    "description": "পূর্ববঙ্গের জনস্বাস্থ্য-ইতিহাস: রোগ, স্যানিটেশন, দুর্ভিক্ষ, রাষ্ট্রীয় সেবা, কমিউনিটি উদ্যোগ এবং আজকের বাংলাদেশ।",
+    "date": "2026-12-05"
+  },
+  {
     "title": "The Crisis of Indigenous Peoples in Bangladesh: Land, State and the History of Identity",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-crisis-bangladesh-en.html",
     "description": "From colonial rule to the present: a research-based analysis of land, the state, ethnic identity and rights.",
@@ -1218,6 +1248,18 @@
     "date": "2026-12-05",
     "collection": "news",
     "original_url": "https://thecommonswire.com/editorial/hatichhara-attack-justice-self-determination-en.html"
+  },
+  {
+    "title": "Alms, Subsistence and Stigma: Spiritual Mendicancy and the Politics of Poverty in Bengal",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/begging-alms-subsistence-stigma-en.html",
+    "description": "The religious meanings of alms, the realities of livelihood, and the colonial classification of poverty.",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "ভিক্ষা, জীবিকা ও কলঙ্ক: বাংলায় আধ্যাত্মিক ভিক্ষা থেকে দারিদ্র্যের রাজনীতি",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/begging-alms-subsistence-stigma.html",
+    "description": "ভিক্ষার ধর্মীয় অর্থ, জীবিকার বাস্তবতা এবং ঔপনিবেশিক আইনে দারিদ্র্যকে শ্রেণিবদ্ধ করার ইতিহাস।",
+    "date": "2026-12-04"
   },
   {
     "title": "Culture, Power and Class: Bangladesh’s Divisions, 1971–2026",
@@ -1364,6 +1406,18 @@
     "date": "2026-12-02"
   },
   {
+    "title": "Jamaat-e-Islami in 1971: Documents, Leadership, and Historical Accountability",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/jamaat-1971-leadership-and-memory-en.html",
+    "description": "A source-led study of Jamaat-e-Islami’s leadership, Ghulam Azam’s statements, the Peace Committee, the 2013 tribunal judgment, and contemporary memory politics.",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "১৯৭১-এ জামায়াতের অবস্থান: দলিল, নেতৃত্ব ও ইতিহাসের দায়",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/jamaat-1971-leadership-and-memory.html",
+    "description": "সমকালীন সংবাদপত্র, শান্তি কমিটির নথি, গবেষণা ও ট্রাইব্যুনালের রায় মিলিয়ে ১৯৭১-এ জামায়াতে ইসলামীর নেতৃত্ব ও গোলাম আযমের ভূমিকার প্রমাণভিত্তিক পাঠ।",
+    "date": "2026-12-02"
+  },
+  {
     "title": "Shalutikar: Testimony on the walls of a military detention camp",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-shalutikar-en.html",
     "description": "On the first day of Bangladesh’s Victory Month, our special series begins with the historical memory of Shalutikar in Sylhet. The Liberation War is…",
@@ -1385,6 +1439,18 @@
     "title": "যে ক্ষমাপ্রার্থনা রাষ্ট্রের নয়: ১৯৯৬-এর চিঠি, ১৯৭১-এর স্মৃতি ও জবাবদিহি",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/1971-waf-apology-accountability.html",
     "description": "একটি নারী সংগঠনের ঐতিহাসিক স্বীকারোক্তি কেন গুরুত্বপূর্ণ—এবং কেন তা রাষ্ট্রীয় দায়স্বীকার, ন্যায়বিচার ও বেঁচে থাকা মানুষের অধিকারের বিকল্প নয়।",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Cash Assistance for Chip-Design Exports: Opportunity, Conditions and What Comes Next",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-semiconductor-design-export-incentive-en.html",
+    "description": "Bangladesh Bank has brought semiconductor design services within the existing ITES export-assistance framework. What the circular changes, what conditions remain, and what policy must do next.",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "চিপ ডিজাইন রপ্তানিতে নগদ সহায়তা: সম্ভাবনা, শর্ত ও নীতির পরের ধাপ",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-semiconductor-design-export-incentive.html",
+    "description": "বাংলাদেশ ব্যাংকের নতুন সার্কুলারে সেমিকন্ডাক্টর ডিজাইন সেবা আইটিইএস রপ্তানি-সহায়তা কাঠামোয় যুক্ত হয়েছে। কারা সুবিধা পাবেন, কী শর্ত বহাল, আর নীতির পরের কাজ কী—একটি বিশ্লেষণ।",
     "date": "2026-12-01"
   },
   {
@@ -1446,13 +1512,13 @@
     "date": "2026-11-30"
   },
   {
-    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "title": "Poisoning the Knowledge Ecosystem: Could AI Lose Its Way in Its Own Data?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/knowledge-ecosystem-ai-en.html",
     "description": "Pollution in a river can travel through an ecosystem. A related question arises in our digital knowledge ecosystem: what happens when unreliable…",
     "date": "2026-11-30"
   },
   {
-    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "title": "জ্ঞানের বাস্তুতন্ত্রে বিষ: এআই কি নিজের তৈরি তথ্যেই একদিন পথ হারাবে?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/knowledge-ecosystem-ai.html",
     "description": "নদীর পানি দূষিত হলে তার প্রভাব শুধু নদীতে সীমাবদ্ধ থাকে না। মাছ, কৃষি ও মানুষের জীবনেও তা পৌঁছাতে পারে। ইন্টারনেটের জ্ঞানভান্ডারেও একটি অনুরূপ প্রশ্ন…",
     "date": "2026-11-30"
@@ -1486,13 +1552,13 @@
     "original_url": "https://hkikramul.github.io/bijnan-parishad/first-laboratory-play-based-learning.html"
   },
   {
-    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "title": "Is the Internet Becoming an Echo of Itself?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-content-feedback-loop-en.html",
     "description": "How the flood of AI-generated content could affect future training data, scientific reliability and human creativity—and what readers, publishers and AI developers can do.",
     "date": "2026-11-29"
   },
   {
-    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "title": "ইন্টারনেট কি নিজেরই প্রতিধ্বনি হয়ে উঠছে?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-content-feedback-loop.html",
     "description": "এআই-তৈরি কনটেন্টের ভিড়, ভবিষ্যৎ মডেলের প্রশিক্ষণ, বিজ্ঞানের নির্ভরযোগ্যতা এবং মানবিক সৃজনশীলতা রক্ষায় কী করা যায়—সহজ ভাষায় ব্যাখ্যা।",
     "date": "2026-11-29"
@@ -1510,13 +1576,13 @@
     "date": "2026-11-29"
   },
   {
-    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "title": "How Do We Measure Income Inequality?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/gini-coefficient-en.html",
     "description": "A clear guide to the Lorenz curve and Gini coefficient: how they summarize the distribution of income, and what their limits are.",
     "date": "2026-11-29"
   },
   {
-    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "title": "আয়ের বৈষম্য কীভাবে মাপা হয়?",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/gini-coefficient.html",
     "description": "লরেঞ্জ বক্ররেখা ও জিনি সহগ দিয়ে আয়-বণ্টনের বৈষম্য কীভাবে বোঝা যায়—সহজ ভাষায়, উদাহরণ ও সীমাবদ্ধতাসহ।",
     "date": "2026-11-29"
@@ -1558,15 +1624,27 @@
     "original_url": "https://thecommonswire.com/reporting/dubai-generation-shaper-en.html"
   },
   {
-    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "title": "Is AI Taking Over Mathematics? Faster Discovery and the Human Question",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-future-en.html",
     "description": "What do AI mathematics claims mean for proof checking, research culture, education and human understanding? An accessible adaptation of a Nature feature for Bangla and English readers.",
     "date": "2026-11-24"
   },
   {
-    "title": "পূর্ববঙ্গ নবজাগরণ",
+    "title": "গণিতের ভবিষ্যৎ কি এআইয়ের হাতে? আবিষ্কারের গতি ও মানুষের বোঝার প্রশ্ন",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/ai-mathematics-future.html",
     "description": "এআইয়ের গণিত-সমাধানের দাবিগুলো কীভাবে যাচাই হচ্ছে, আর এই দ্রুত পরিবর্তন গবেষণা, গণিতশিক্ষা ও মানুষের বোঝার জন্য কী প্রশ্ন তুলছে? Nature-এর প্রতিবেদন অবলম্বনে বাংলা ভাবানুবাদ।",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "AI Policy for Bangladesh: Public Benefit, Workers’ Rights and Accountability",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-ai-policy-social-democratic-perspective-en.html",
+    "description": "A public-interest AI policy discussion draft on worker participation, public services, appeals and independent testing in Bangladesh.",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "AI Policy for Bangladesh: Public Benefit, Workers’ Rights and Accountability",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-ai-policy-social-democratic-perspective.html",
+    "description": "বাংলাদেশে জনস্বার্থে এআই ব্যবহার, শ্রমিকের অধিকার, নাগরিক আপিল ও উচ্চঝুঁকির ব্যবস্থা পরীক্ষার বিস্তারিত নীতিখসড়া।",
     "date": "2026-11-24"
   },
   {
@@ -1712,18 +1790,6 @@
     "date": "2026-11-13"
   },
   {
-    "title": "Bangladesh’s International Crimes Tribunal: History and Controversy",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-crimes-tribunal-bangladesh-en.html",
-    "description": "A balanced account of accountability for 1971 atrocities, fair-trial debates, political polarization, and the Tribunal’s evolving jurisdiction.",
-    "date": "2026-11-12"
-  },
-  {
-    "title": "বাংলাদেশের আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল: ইতিহাস ও বিতর্ক",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-crimes-tribunal-bangladesh.html",
-    "description": "১৯৭১-এর অপরাধের বিচার, ন্যায্য বিচার, রাজনৈতিক স্বাধীনতা, পশ্চাৎপ্রযোজ্য আইন ও নির্বাচিত বিচারের বিতর্ক নিয়ে ভারসাম্যপূর্ণ আলোচনা।",
-    "date": "2026-11-12"
-  },
-  {
     "title": "A Social Democratic AI Policy for Bangladesh",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/social-democratic-ai-policy-bangladesh-en.html",
     "description": "Artificial intelligence can raise output, improve access to services, and help workers perform unfamiliar tasks. Its deployment can also change hiring…",
@@ -1734,6 +1800,36 @@
     "url": "https://hkikramul.github.io/east-bengal-renaissance/social-democratic-ai-policy-bangladesh.html",
     "description": "কৃত্রিম বুদ্ধিমত্তা কাজে লাগিয়ে বাংলাদেশ কীভাবে উৎপাদনশীলতা ও সরকারি সেবার মান বাড়াতে পারে, সেই সঙ্গে চাকরি, আয় ও জরুরি সেবা নিয়ে স্বয়ংক্রিয় সিদ্ধান্তের…",
     "date": "2026-11-09"
+  },
+  {
+    "title": "Can the Subaltern Woman Speak?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/can-the-subaltern-woman-speak-en.html",
+    "description": "An original philosophical essay on labour, representation and listening, engaging Spivak, Marx, Vogel, Fraser, Fricker and Mohanty.",
+    "date": "2026-11-08"
+  },
+  {
+    "title": "প্রান্তিক নারী কি কথা বলতে পারেন?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/can-the-subaltern-woman-speak.html",
+    "description": "স্পিভাক, মার্কসবাদী নারীবাদ ও নারীবাদী জ্ঞানতত্ত্বের আলোকে শ্রম, প্রতিনিধিত্ব ও শোনার রাজনীতি।",
+    "date": "2026-11-08"
+  },
+  {
+    "title": "“She doesn’t work”? The economic value of unpaid household labour in Bangladesh",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/unpaid-household-care-work-bangladesh-en.html",
+    "description": "Cooking, cleaning, washing clothes and caring for children or ill relatives produce essential services even when no wage is paid. Having no personal…",
+    "date": "2026-11-08"
+  },
+  {
+    "title": "গৃহিণী কি “কোনো কাজ করেন না”? বাংলাদেশের অবৈতনিক শ্রমের অর্থনৈতিক মূল্য",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/unpaid-household-care-work-bangladesh.html",
+    "description": "রান্না, ঘর পরিষ্কার, কাপড় ধোয়া, শিশু ও অসুস্থ মানুষের যত্ন—এসব কাজের জন্য বেতন না পেলেও কাজগুলো প্রয়োজনীয় সেবা তৈরি করে। তাই “গৃহিণীর আয় নেই” এবং “তাঁর…",
+    "date": "2026-11-08"
+  },
+  {
+    "title": "Do women feel safer at work under a female boss?",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/women-leadership-workplace-safety-en.html",
+    "description": "How women’s workplace experiences change when more women enter leadership is a question about representation, power and institutional accountability.…",
+    "date": "2026-11-08"
   },
   {
     "title": "A Tk 30,000 Minimum Wage for Bangladesh’s Garment Workers",
@@ -1865,26 +1961,6 @@
     "description": "অরুন্ধতী রায়ের প্রবন্ধের ভাবনা অবলম্বনে কৃত্রিম বুদ্ধিমত্তা, করপোরেট ক্ষমতা, শ্রম, পরিবেশ ও গণতান্ত্রিক জবাবদিহি নিয়ে পূর্ববঙ্গের পাঠকের জন্য সম্পাদিত ভাবানুবাদ।"
   },
   {
-    "title": "AI Policy for Bangladesh: Public Benefit, Workers’ Rights and Accountability",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-ai-policy-social-democratic-perspective-en.html",
-    "description": "A public-interest AI policy discussion draft on worker participation, public services, appeals and independent testing in Bangladesh."
-  },
-  {
-    "title": "AI Policy for Bangladesh: Public Benefit, Workers’ Rights and Accountability",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-ai-policy-social-democratic-perspective.html",
-    "description": "বাংলাদেশে জনস্বার্থে এআই ব্যবহার, শ্রমিকের অধিকার, নাগরিক আপিল ও উচ্চঝুঁকির ব্যবস্থা পরীক্ষার বিস্তারিত নীতিখসড়া।"
-  },
-  {
-    "title": "Cash Assistance for Chip-Design Exports: Opportunity, Conditions and What Comes Next",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-semiconductor-design-export-incentive-en.html",
-    "description": "Bangladesh Bank has brought semiconductor design services within the existing ITES export-assistance framework. What the circular changes, what conditions remain, and what policy must do next."
-  },
-  {
-    "title": "চিপ ডিজাইন রপ্তানিতে নগদ সহায়তা: সম্ভাবনা, শর্ত ও নীতির পরের ধাপ",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-semiconductor-design-export-incentive.html",
-    "description": "বাংলাদেশ ব্যাংকের নতুন সার্কুলারে সেমিকন্ডাক্টর ডিজাইন সেবা আইটিইএস রপ্তানি-সহায়তা কাঠামোয় যুক্ত হয়েছে। কারা সুবিধা পাবেন, কী শর্ত বহাল, আর নীতির পরের কাজ কী—একটি বিশ্লেষণ।"
-  },
-  {
     "title": "UNESCO বিশ্ব ঐতিহ্যে বাংলাদেশ: তিনটি স্থান, তিন রকম ইতিহাস",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/bangladesh-unesco-world-heritage.html",
     "description": "বাগেরহাটের ঐতিহাসিক মসজিদনগরী, পাহাড়পুরের সোমপুর মহাবিহার ও সুন্দরবন: UNESCO-র বিশ্ব ঐতিহ্য তালিকায় বাংলাদেশের তিনটি স্থান।"
@@ -1895,29 +1971,14 @@
     "description": "বাংলাদেশের নিবন্ধিত জিআই মিষ্টি ও মিষ্টান্নের সঠিক তালিকা, আঞ্চলিক পরিচয় এবং কারিগরদের জীবিকার প্রশ্ন।"
   },
   {
+    "title": "Before Plassey: How the East India Company Began Taking Land in Bengal",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/before-plassey-company-land-bengal-en.html",
+    "description": "An English summary of John Marriott's essay on the Company's zamindari rights in Sutanuti, Calcutta and Govindapur, with East Bengal Renaissance's own reading of what they meant for the people of the delta."
+  },
+  {
     "title": "পলাশীর আগেই: বাংলায় ইস্ট ইন্ডিয়া কোম্পানির জমি দখলের শুরু",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/before-plassey-company-land-bengal.html",
     "description": "জন ম্যারিয়টের প্রবন্ধের ভাবানুবাদ: সুতানুটি, কলকাতা ও গোবিন্দপুরে কোম্পানির জমিদারি অধিকার কীভাবে বাণিজ্যিক উপস্থিতিকে ঔপনিবেশিক ভূখণ্ড ক্ষমতার দিকে এগিয়ে দেয়।"
-  },
-  {
-    "title": "Alms, Subsistence and Stigma: Spiritual Mendicancy and the Politics of Poverty in Bengal",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/begging-alms-subsistence-stigma-en.html",
-    "description": "The religious meanings of alms, the realities of livelihood, and the colonial classification of poverty."
-  },
-  {
-    "title": "ভিক্ষা, জীবিকা ও কলঙ্ক: বাংলায় আধ্যাত্মিক ভিক্ষা থেকে দারিদ্র্যের রাজনীতি",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/begging-alms-subsistence-stigma.html",
-    "description": "ভিক্ষার ধর্মীয় অর্থ, জীবিকার বাস্তবতা এবং ঔপনিবেশিক আইনে দারিদ্র্যকে শ্রেণিবদ্ধ করার ইতিহাস।"
-  },
-  {
-    "title": "Can the Subaltern Woman Speak?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/can-the-subaltern-woman-speak-en.html",
-    "description": "An original philosophical essay on labour, representation and listening, engaging Spivak, Marx, Vogel, Fraser, Fricker and Mohanty."
-  },
-  {
-    "title": "প্রান্তিক নারী কি কথা বলতে পারেন?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/can-the-subaltern-woman-speak.html",
-    "description": "স্পিভাক, মার্কসবাদী নারীবাদ ও নারীবাদী জ্ঞানতত্ত্বের আলোকে শ্রম, প্রতিনিধিত্ব ও শোনার রাজনীতি।"
   },
   {
     "title": "জাতীয় সংগীত ও সংবিধান",
@@ -1932,6 +1993,16 @@
     "title": "উপনিবেশিক সংবিধান থেকে বাংলাদেশ",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/constitutional-history-book.html",
     "description": "ক্ষমতা, প্রতিনিধিত্ব ও রাষ্ট্রগঠনের ইতিহাস নিয়ে একটি প্রস্তাবিত গবেষণাধর্মী বই।"
+  },
+  {
+    "title": "Cultural History of East Bengal",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/cultural-history-east-bengal-en.html",
+    "description": "A developing East Bengal Renaissance archive on language, knowledge, art, religion, memory, everyday life and changing livelihoods."
+  },
+  {
+    "title": "পূর্ববঙ্গের সাংস্কৃতিক ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/cultural-history-east-bengal.html",
+    "description": "ভাষা, জ্ঞান, শিল্প, ধর্ম, স্মৃতি, দৈনন্দিন জীবন ও জীবিকার পরিবর্তন নিয়ে পূর্ববঙ্গ নবজাগরণের বিকাশমান সাংস্কৃতিক ইতিহাস-আর্কাইভ।"
   },
   {
     "title": "Development Loans, Policy Space and Bangladesh’s AI Proposal",
@@ -1959,29 +2030,9 @@
     "description": "The editorial desk of an independent, volunteer-run publication."
   },
   {
-    "title": "Alleged extrajudicial killings by state security forces in Bangladesh: Data tracker",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/extrajudicial-killings-tracker-en.html",
-    "description": "Annual documented allegations of extrajudicial killings since 2001 and a separate series of recent deaths involving law enforcement."
-  },
-  {
-    "title": "বাংলাদেশে রাষ্ট্রীয় বাহিনীর বিরুদ্ধে বিচারবহির্ভূত হত্যার অভিযোগ: ডেটা ট্র্যাকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/extrajudicial-killings-tracker.html",
-    "description": "২০০১ থেকে বিচারবহির্ভূত হত্যার নথিভুক্ত অভিযোগ ও সাম্প্রতিক রাষ্ট্রীয় বাহিনী-সংশ্লিষ্ট মৃত্যু: পৃথক উৎসের ইন্টার‌্যাক্টিভ গ্রাফ।"
-  },
-  {
     "title": "চলচ্চিত্র ও তথ্যচিত্র",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/films.html",
     "description": "সহজ বাংলায় পরিসংখ্যান, গবেষণা, ইতিহাস, সমাজ ও বই নিয়ে শিখুন। সঙ্গে থাকছে গ্রাফ, উদাহরণ ও বিনামূল্যের গবেষণার টুল।"
-  },
-  {
-    "title": "Public Health in East Bengal: Colonial Rule, Social Change and Bangladesh Today",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/health-history-east-bengal-en.html",
-    "description": "Evidence on East Bengal’s public health history, changing institutions, community action and present-day inequalities."
-  },
-  {
-    "title": "পূর্ববঙ্গের জনস্বাস্থ্য: ঔপনিবেশিক শাসন থেকে আজকের বাংলাদেশ",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/health-history-east-bengal.html",
-    "description": "পূর্ববঙ্গের জনস্বাস্থ্য-ইতিহাস: রোগ, স্যানিটেশন, দুর্ভিক্ষ, রাষ্ট্রীয় সেবা, কমিউনিটি উদ্যোগ এবং আজকের বাংলাদেশ।"
   },
   {
     "title": "The Evolution of East Asian Mathematics",
@@ -2014,16 +2065,6 @@
     "description": "ইউক্লিডের প্রমাণ, বণিকের অঙ্ক, ক্যালকুলাস ও আধুনিক বিমূর্ত গণিতের ইতিহাস।"
   },
   {
-    "title": "Bangladesh Human Rights Data Tracker",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/human-rights-tracker-en.html",
-    "description": "One dashboard for documented mob lynching deaths and allegations of extrajudicial killings involving state security forces, with separate series and sources."
-  },
-  {
-    "title": "বাংলাদেশ মানবাধিকার ডেটা ট্র্যাকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/human-rights-tracker.html",
-    "description": "গণপিটুনিতে মৃত্যু ও রাষ্ট্রীয় বাহিনীর বিরুদ্ধে বিচারবহির্ভূত হত্যার অভিযোগের পৃথক বছরভিত্তিক তথ্য, গ্রাফ ও উৎস।"
-  },
-  {
     "title": "Land, Labour and State: A History of Indigenous Peoples in Present-Day Bangladesh",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-history-book-project-en.html",
     "description": "A research proposal from precolonial societies to the present."
@@ -2034,14 +2075,24 @@
     "description": "প্রাক্‌-ঔপনিবেশিক সমাজ থেকে বর্তমান পর্যন্ত একটি গবেষণা-প্রস্তাব।"
   },
   {
-    "title": "Jamaat-e-Islami in 1971: Documents, Leadership, and Historical Accountability",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/jamaat-1971-leadership-and-memory-en.html",
-    "description": "A source-led study of Jamaat-e-Islami’s leadership, Ghulam Azam’s statements, the Peace Committee, the 2013 tribunal judgment, and contemporary memory politics."
+    "title": "History of Indigenous Peoples in East Bengal",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-peoples-east-bengal-en.html",
+    "description": "A developing research archive on Indigenous peoples’ land, work, society, culture, political relations and historical change in East Bengal."
   },
   {
-    "title": "১৯৭১-এ জামায়াতের অবস্থান: দলিল, নেতৃত্ব ও ইতিহাসের দায়",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/jamaat-1971-leadership-and-memory.html",
-    "description": "সমকালীন সংবাদপত্র, শান্তি কমিটির নথি, গবেষণা ও ট্রাইব্যুনালের রায় মিলিয়ে ১৯৭১-এ জামায়াতে ইসলামীর নেতৃত্ব ও গোলাম আযমের ভূমিকার প্রমাণভিত্তিক পাঠ।"
+    "title": "পূর্ববঙ্গের আদিবাসী জনগোষ্ঠীর ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/indigenous-peoples-east-bengal.html",
+    "description": "পূর্ববঙ্গের আদিবাসী জনগোষ্ঠীর ভূমি, শ্রম, সমাজ, সংস্কৃতি, রাজনৈতিক সম্পর্ক ও ঐতিহাসিক পরিবর্তন নিয়ে একটি বিকাশমান গবেষণা-আর্কাইভ।"
+  },
+  {
+    "title": "Bangladesh’s International Crimes Tribunal: History and Controversy",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-crimes-tribunal-bangladesh-en.html",
+    "description": "A balanced account of accountability for 1971 atrocities, fair-trial debates, political polarization, and the Tribunal’s evolving jurisdiction."
+  },
+  {
+    "title": "বাংলাদেশের আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল: ইতিহাস ও বিতর্ক",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/international-crimes-tribunal-bangladesh.html",
+    "description": "১৯৭১-এর অপরাধের বিচার, ন্যায্য বিচার, রাজনৈতিক স্বাধীনতা, পশ্চাৎপ্রযোজ্য আইন ও নির্বাচিত বিচারের বিতর্ক নিয়ে ভারসাম্যপূর্ণ আলোচনা।"
   },
   {
     "title": "Ghulam Azam and 1971: Photocard Archive",
@@ -2104,24 +2155,14 @@
     "description": "পলাশী থেকে মুক্তিযুদ্ধ: ভারতীয় উপমহাদেশের সামরিক ইতিহাস, ১৭৫৭–১৯৭১ — proposed historical research and book project"
   },
   {
-    "title": "Philosophy & Mindful Living",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/mindful-living-en.html",
-    "description": "Philosophy and reflective living for a balance between family, wellbeing, meaningful work and a humane society."
+    "title": "Military History of the Indian Subcontinent",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/military-history-subcontinent-en.html",
+    "description": "A developing East Bengal Renaissance archive on military institutions, war, states, economies, labour, resistance and ordinary people’s experiences."
   },
   {
-    "title": "দর্শন ও মননচর্চা",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/mindful-living.html",
-    "description": "পরিবার, সুস্থতা, অর্থপূর্ণ কাজ ও মানবিক সমাজের মধ্যে ভারসাম্য নিয়ে দর্শন ও সচেতন জীবনচর্চা।"
-  },
-  {
-    "title": "Mob lynching deaths in Bangladesh: Data tracker",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/mob-lynching-tracker-en.html",
-    "description": "Interactive annual tracker of documented deaths from mob lynching in Bangladesh since 2009, with sources and methods."
-  },
-  {
-    "title": "বাংলাদেশে গণপিটুনিতে মৃত্যু: ডেটা ট্র্যাকার",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/mob-lynching-tracker.html",
-    "description": "২০০৯ সাল থেকে বাংলাদেশে গণপিটুনিতে নথিভুক্ত মৃত্যুর বছরভিত্তিক তথ্য, ইন্টার‌্যাক্টিভ গ্রাফ ও উৎস।"
+    "title": "ভারতীয় উপমহাদেশের সামরিক ইতিহাস",
+    "url": "https://hkikramul.github.io/east-bengal-renaissance/military-history-subcontinent.html",
+    "description": "সামরিক প্রতিষ্ঠান, যুদ্ধ, রাষ্ট্র, অর্থনীতি, শ্রম, প্রতিরোধ ও সাধারণ মানুষের অভিজ্ঞতা নিয়ে পূর্ববঙ্গ নবজাগরণের বিকাশমান গবেষণা-আর্কাইভ।"
   },
   {
     "title": "Our Commitments",
@@ -2199,16 +2240,6 @@
     "description": "সুইডেনের বই ও কাগজে ফেরার নীতি থেকে বাংলাদেশের জন্য শিক্ষা: ভিত্তিমূলক দক্ষতা, দক্ষ শিক্ষক, সমতা, প্রযুক্তি ও জলবায়ু সহনশীল শিক্ষাব্যবস্থা।"
   },
   {
-    "title": "“She doesn’t work”? The economic value of unpaid household labour in Bangladesh",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/unpaid-household-care-work-bangladesh-en.html",
-    "description": "Cooking, cleaning, washing clothes and caring for children or ill relatives produce essential services even when no wage is paid. Having no personal…"
-  },
-  {
-    "title": "গৃহিণী কি “কোনো কাজ করেন না”? বাংলাদেশের অবৈতনিক শ্রমের অর্থনৈতিক মূল্য",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/unpaid-household-care-work-bangladesh.html",
-    "description": "রান্না, ঘর পরিষ্কার, কাপড় ধোয়া, শিশু ও অসুস্থ মানুষের যত্ন—এসব কাজের জন্য বেতন না পেলেও কাজগুলো প্রয়োজনীয় সেবা তৈরি করে। তাই “গৃহিণীর আয় নেই” এবং “তাঁর…"
-  },
-  {
     "title": "Domestic Workers, Fatwas, and the Right to Knowledge",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/women-domestic-workers-fatwa-knowledge-en.html",
     "description": "Qur’anic ethics, scholarly qualifications, women’s religious learning, and class-based dismissal of domestic workers’ voices."
@@ -2219,23 +2250,8 @@
     "description": "কুরআনের ন্যায়নীতি, ফতোয়ার যোগ্যতা, নারী আলেমদের ইতিহাস এবং শ্রেণিগত অবজ্ঞা নিয়ে বাংলা একাডেমিক আলোচনা।"
   },
   {
-    "title": "Do women feel safer at work under a female boss?",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/women-leadership-workplace-safety-en.html",
-    "description": "How women’s workplace experiences change when more women enter leadership is a question about representation, power and institutional accountability.…"
-  },
-  {
     "title": "শ্রমিকেরাই যখন মালিক",
     "url": "https://hkikramul.github.io/east-bengal-renaissance/worker-cooperatives.html"
-  },
-  {
-    "title": "Profit versus Public Health: Dr Zafrullah Chowdhury and Bangladesh’s 1982 National Drug Policy",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/zafrullah-drug-policy-1982-en.html",
-    "description": "Medicines are both instruments of survival and commodities. This programme examines how the 1982 policy addressed that tension and who benefited. Dr…"
-  },
-  {
-    "title": "মুনাফা বনাম জনস্বাস্থ্য: ডা. জাফরুল্লাহ চৌধুরী ও ১৯৮২ সালের জাতীয় ঔষধনীতি",
-    "url": "https://hkikramul.github.io/east-bengal-renaissance/zafrullah-drug-policy-1982.html",
-    "description": "ওষুধ জীবন রক্ষার উপকরণ, আবার বাজারে বিক্রিত পণ্যও। এই দ্বন্দ্বের মধ্যে ১৯৮২ সালের জাতীয় ঔষধনীতি কী পরিবর্তন এনেছিল এবং কারা তার সুফল পেয়েছিলেন, তা…"
   },
   {
     "title": "Is AI Discovering Drugs, or Shortlisting Molecules to Test?",
