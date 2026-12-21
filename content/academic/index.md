@@ -45,4 +45,5 @@ My interests center on statistical methodology, reliable scientific evidence and
   <span>A long-term founding vision.</span>
 - [East Bengal Renaissance](/east-bengal-renaissance/index-en.html)
   <span>History, society, public science and personal essays, published separately.</span>
+- [LinkedIn](https://www.linkedin.com/in/md-ikramul-h-khan-ms-gstat-94a182268)
 - [GitHub](https://github.com/hkikramul)

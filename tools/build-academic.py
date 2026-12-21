@@ -35,7 +35,7 @@ PERSON = {"@context": "https://schema.org", "@type": "Person", "name": "Md. Ikra
           "url": ORIGIN + "/", "jobTitle": "Statistician and graduate teaching assistant",
           "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Nevada, Las Vegas"},
           "knowsAbout": ["Statistics", "Biostatistics", "Statistical methodology", "Science communication"],
-          "sameAs": ["https://github.com/hkikramul"]}
+          "sameAs": ["https://www.linkedin.com/in/md-ikramul-h-khan-ms-gstat-94a182268", "https://github.com/hkikramul"]}
 esc = lambda s: html.escape(str(s), quote=True)
 
 
