@@ -552,7 +552,7 @@ def restyle_all():
             twin = f"{stem[:-3]}-bn.html" if stem.endswith("-en") else (f"{stem[:-3]}-en.html" if stem.endswith("-bn") else "")
         n += restyle(OUT / name, twin if twin in files and not is_forward(OUT / twin) else "", listed=name in listed)
     # Articles that came from the two earlier sites: same bar, with the first publication named.
-    names = {"commons-wire": ("The Commons Wire", "The Commons Wire"), "personal": ("ব্যক্তিগত লেখা, ইকরামুল হক খান", "Personal writing, Md Ikramul Haq Khan"),
+    names = {"commons-wire": ("The Commons Wire", "The Commons Wire"), "personal": ("ব্যক্তিগত লেখা", "Personal writing"),
              "science": ("পূর্ববঙ্গ বিজ্ঞান পরিষদ", "East Bengal Bijnan Parishad")}
     origin = {r["url"].split(BASE, 1)[1]: r["original_url"] for r in json.loads((OUT / "archive" / "manifest.json").read_text(encoding="utf-8"))}
     for row in rows:
