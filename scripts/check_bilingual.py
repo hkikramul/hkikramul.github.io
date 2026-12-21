@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate paired Bangla/English editions of changed editorial HTML files."""
 import os
+import json
 import re
 import subprocess
 import sys
@@ -45,7 +46,9 @@ class Page(HTMLParser):
                 self.alternate[a["hreflang"]] = a.get("href", "")
 
 def scoped(p):
-    return not p.startswith(("docs/", "assets/", "scripts/", ".github/")) and any(s == "." or p.startswith(s.rstrip("/") + "/") for s in SCOPES)
+    # Frozen archival copies retain their original canonical URLs and language editions.
+    # They are not new editorial publications. Original article checks remain unchanged.
+    return not p.startswith(("docs/", "assets/", "scripts/", ".github/", "east-bengal-renaissance/archive/")) and any(s == "." or p.startswith(s.rstrip("/") + "/") for s in SCOPES)
 
 def points_to(href, page, target):
     if not href:
@@ -120,6 +123,19 @@ for stem in sorted(pairs):
                 errors.append(f"{path}: missing or incorrect hreflang={code}")
         if not any(points_to(href,path,other) for href in page.links):
             errors.append(f"{path}: missing reciprocal edition link to {other}")
+# Verify every consolidated archive entry resolves to an existing preserved file.
+manifest = ROOT / "east-bengal-renaissance" / "archive" / "manifest.json"
+if manifest.exists():
+    seen = set()
+    for row in json.loads(manifest.read_text(encoding="utf-8")):
+        u = urlsplit(row["url"])
+        rel = unquote(u.path).lstrip("/")
+        if u.netloc != "hkikramul.github.io" or not rel.startswith("east-bengal-renaissance/archive/") or ".." in Path(rel).parts or not (ROOT / rel).is_file():
+            errors.append(f"Invalid archived article destination: {row['url']}")
+        if row["url"] in seen or not row.get("original_url") or not row.get("title"):
+            errors.append(f"Incomplete or duplicate archive record: {row['url']}")
+        seen.add(row["url"])
+    print(f"Archive integrity: checked {len(seen)} preserved entries (no new translation implied).")
 if errors:
     print("\n".join(errors))
     sys.exit(1)
