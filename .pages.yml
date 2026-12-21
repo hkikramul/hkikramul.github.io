@@ -121,7 +121,7 @@ content:
     options:
       values:
       - value: '1971'
-        label: 1971
+        label: '1971'
       - value: 'history'
         label: History and culture
       - value: 'labour'
