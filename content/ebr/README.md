@@ -23,7 +23,7 @@ The same thing works from a form at https://app.pagescms.org ("EBR লেখা 
 | `title`, `summary` | yes | Shown on the home page, in search and when shared |
 | `date` | yes | `2026-12-31` |
 | `category` | yes | One key from `categories` in `site.json` |
-| `author` | no | Your name on your own articles. Left out, the page says Editorial desk |
+| `author` | no | Left out, the page says Editorial desk. The site's safety policy (`editor.html`): name a person only with their consent |
 | `image`, `image_alt`, `image_credit` | no | Picture under the title, also the share picture |
 | `updated` | no | Date of a substantive correction |
 
