@@ -68,6 +68,11 @@ suffix = lambda lang: "-en" if lang == "en" else ""
 other = lambda lang: "en" if lang == "bn" else "bn"
 
 
+def on_home(item):
+    """Archive-only articles and hidden topics stay in the archive and search, off the home list."""
+    return not item.get("archive_only") and item["category"] not in HOME_HIDDEN
+
+
 def nice_date(iso, lang):
     d = dt.date.fromisoformat(iso)
     return f"{num(d.day, lang)} {MONTHS[lang][d.month - 1]}{',' if lang == 'bn' else ''} {num(d.year, lang)}"
@@ -159,7 +164,8 @@ def load_legacy(taken):
     for row in json.loads((SRC / "legacy-articles.json").read_text(encoding="utf-8")):
         if any(row.get(l) in taken for l in LANGS):
             continue  # the article has moved to Markdown
-        item = {"category": row["category"], "date": row.get("date"), "md": False}
+        item = {"category": row["category"], "date": row.get("date"), "md": False,
+                "archive_only": row.get("archive_only", False)}
         if row["category"] not in CATS:
             errors.append(f"legacy-articles.json: unknown category {row['category']}")
         for lang in LANGS:
@@ -256,12 +262,12 @@ def build_lists(items):
     for lang in LANGS:
         t, c = T[lang], SITE[lang]
         mine = [i for i in items if lang in i]
-        front = [i for i in mine if i["category"] not in HOME_HIDDEN]
+        front = [i for i in mine if on_home(i)]
         dated = [i for i in mine if i.get("date")]
         # home, page by page
         size = SITE["posts_per_page"]
         pages = [front[i:i + size] for i in range(0, len(front), size)]
-        counts = {l: -(-sum(l in i and i["category"] not in HOME_HIDDEN for i in items) // size) for l in LANGS}
+        counts = {l: -(-sum(l in i and on_home(i) for i in items) // size) for l in LANGS}
         for n, chunk in enumerate(pages, 1):
             newer = f'<a rel="prev" href="{href(page_path(n - 1, lang)) if n > 2 else href(c["nav"][0][1])}">{t["newer"]}</a>' if n > 1 else "<span></span>"
             older = f'<a rel="next" href="{href(page_path(n + 1, lang))}">{t["older"]}</a>' if n < len(pages) else "<span></span>"
@@ -311,7 +317,7 @@ def build_lists(items):
         keep.add(write(name, shell(lang, title=t["archive"], desc=t["archive_d"], path=name, main=main,
                                    alt=f"archive{suffix(other(lang))}.html", current=name, script=script)))
         # topics
-        groups = {k: [i for i in mine if i["category"] == k] for k in CATS}
+        groups = {k: [i for i in mine if i["category"] == k and not i.get("archive_only")] for k in CATS}
         main = (f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{t["topics"]}</h1><p>{t["topics_d"]}</p></div>'
                 + "".join(f'<section class="ebr-topic"><h2><a href="{href(topic_path(k, lang))}">{esc(CATS[k][LANGS.index(lang)])}</a></h2>'
                           f'<p>{esc(CATS[k][2 + LANGS.index(lang)])}</p><ul>'
@@ -327,7 +333,7 @@ def build_lists(items):
             label = CATS[k][LANGS.index(lang)]
             main = (f'<main id="main" class="ebr-in"><div class="ebr-head"><h1>{esc(label)}</h1><p>{esc(CATS[k][2 + LANGS.index(lang)])} {t["count"].format(num(len(v), lang))}</p></div>'
                     f'<ul class="ebr-list">' + "".join(entry(i, lang) for i in v) + "</ul></main>")
-            both = any(other(lang) in i and i["category"] == k for i in items)
+            both = any(other(lang) in i and i["category"] == k and not i.get("archive_only") for i in items)
             keep.add(write(topic_path(k, lang), shell(lang, title=label, desc=f'{label}: {c["description"]}', path=topic_path(k, lang),
                                                       main=main, alt=topic_path(k, other(lang)) if both else None)))
         # search

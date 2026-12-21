@@ -153,6 +153,8 @@ Land, livelihoods, labour, culture, political relations and the distinct experie
 
 [Explore the archive](indigenous-peoples-east-bengal-en.html)
 
+[Proposed book: Land, Labour and State](indigenous-history-book-project-en.html)
+
 ### Military History of the Indian Subcontinent
 
 Military institutions, war, states, economies, resistance and ordinary people’s experiences.
