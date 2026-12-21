@@ -1,0 +1,40 @@
+{
+  "name": "Md. Ikramul Haq Khan, GStat",
+  "menu": [
+    ["Research", "/research.html"],
+    ["Talks", "/presentations.html"],
+    ["Teaching", "/teaching.html"],
+    ["Notes", "/statistics/"],
+    ["CV", "/assets/CV_Khan_MIH_Updated.pdf"]
+  ],
+  "footer": [
+    ["Focus tools", "/focus.html"],
+    ["Reuse and privacy", "/reuse-privacy.html"],
+    ["Accessibility", "/accessibility.html"]
+  ],
+  "note": "Independent academic website; not an official UNLV website.",
+  "older_pages": {
+    "accessibility.html": "",
+    "applications.html": "",
+    "cannabis-research.html": "/research.html",
+    "emergency-documents.html": "",
+    "focus.html": "",
+    "rebel-grad-slam-2026.html": "/presentations.html",
+    "research/1971-mortality.html": "/research.html",
+    "reuse-privacy.html": "",
+    "statistics/advanced.html": "/statistics/",
+    "statistics/biopharma-clinical-research.html": "/statistics/",
+    "statistics/bkmr-dynamic-threshold-en.html": "/statistics/",
+    "statistics/bkmr-dynamic-threshold.html": "/statistics/",
+    "statistics/dependent-data-statistics-en.html": "/statistics/",
+    "statistics/dependent-data-statistics.html": "/statistics/",
+    "statistics/educators.html": "/statistics/",
+    "statistics/galton-board.html": "/statistics/",
+    "statistics/notes.html": "/statistics/",
+    "statistics/pca.html": "/statistics/",
+    "statistics/reading.html": "/statistics/",
+    "statistics/regression-protocol.html": "/statistics/",
+    "statistics/research-explained.html": "/statistics/",
+    "statistics/statistics.html": "/statistics/"
+  }
+}

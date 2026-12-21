@@ -4,7 +4,7 @@ The one active professional site is https://hkikramul.github.io/. It is for biog
 
 # Academic website maintenance
 
-Public pages: index.html, research.html, teaching.html, presentations.html, notes.html. Edit these files directly; these pages no longer load the legacy content-loader.js, so stale CMS JSON cannot overwrite the revised layout. The legacy editor continues to serve other existing content; its old academic fields do not control these pages.
+From 21 December 2026 the profile, research, talks, teaching and statistics index pages are written in Markdown in content/academic/ and built by tools/build-academic.py; do not hand-edit those five HTML files (see content/academic/README.md). They no longer load the legacy content-loader.js, so stale CMS JSON cannot overwrite the revised layout. The legacy editor continues to serve other existing content; its old academic fields do not control these pages.
 
 Keep homepage updates limited to meaningful research/teaching milestones. Update accepted versus delivered status after events. Keep working schedules, tentative conference targets and unpublished protocols in private planning files; Google Calendar holds scheduled commitments. Review links and dates each semester. General public science is now an EBR section; specialist professional learning resources belong to the academic site.
 
@@ -16,7 +16,7 @@ Legacy learning archive (maintenance goes through the academic site): introducto
 পূর্ববঙ্গ বিজ্ঞান পরিষদ static page layout/text is edited in HTML; lessons and searchable resources still load from content/learning/lessons.json and resources.json via app.js. Legacy CMS text fields do not control revised static pages.
 
 ## Resource discovery
-Use the same six primary links plus Focus & Goals on all academic pages. Presentations remain linked under Research. notes.html is the searchable Study Resources entry point; পূর্ববঙ্গ বিজ্ঞান পরিষদ keeps the full graduate tutorial content, linked directly from the index. When adding a resource, add a matching resource-item to the index with a descriptive title, topic, data-search keywords and direct file/reference links. Keep individual expert links accessible. Preserve existing URLs and anchors. Do not label dated seminars upcoming after their date without checking their status; a seminar record does not imply attendance.
+The menu and footer of every academic page come from content/academic/site.json; Focus tools is linked in the footer. notes.html is the searchable Study Resources entry point; পূর্ববঙ্গ বিজ্ঞান পরিষদ keeps the full graduate tutorial content, linked directly from the index. When adding a resource, add a matching resource-item to the index with a descriptive title, topic, data-search keywords and direct file/reference links. Keep individual expert links accessible. Preserve existing URLs and anchors. Do not label dated seminars upcoming after their date without checking their status; a seminar record does not imply attendance.
 
 
 ## Consolidated publishing structure

@@ -1,9 +1,9 @@
 name: Build East Bengal Renaissance
-# Turns the Markdown in content/ebr/ into the published pages. See content/ebr/README.md.
+# Turns the Markdown in content/ebr/ and content/academic/ into the published pages. See the README.md in each.
 on:
   push:
     branches: [main]
-    paths: ["content/ebr/**", "tools/build-ebr.py"]
+    paths: ["content/ebr/**", "tools/build-ebr.py", "content/academic/**", "tools/build-academic.py"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,7 +25,8 @@ jobs:
       - name: Build
         run: |
           set -o pipefail
-          python3 tools/build-ebr.py | tee build.log
+          python3 tools/build-academic.py | tee build.log
+          python3 tools/build-ebr.py | tee -a build.log
           { echo '```'; cat build.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           rm build.log
       - name: Save the built pages
