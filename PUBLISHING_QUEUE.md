@@ -51,6 +51,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | The Wars of Identity and the Displacement of Class Politics: Ideological Tribalism and the Political Economy of Oligarchic Domination in Bangladesh | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired live deployment; test hypotheses against political speech, labour and financing evidence. |
 
+| Why Are We So Angry? Human Behavior, Alienation, and the Crisis of Modern Society in East Bengal | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired live deployment; review local evidence and retain distinctions between illustrations and measured results. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
