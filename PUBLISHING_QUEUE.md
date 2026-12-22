@@ -47,6 +47,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 | The Hidden Biases of the Human Mind: Are We Really Free of Bias? | East Bengal Renaissance | Bangla + English | Published | Recheck primary studies; retain evidence/illustration distinctions and accessible visuals. |
 | Beyond the D-Score: A Statistical Framework for Measuring Implicit Social Cognition Using Hierarchical Stochastic Models | East Bengal Renaissance | Bangla + English | Published (research proposal) | Audit trial-level data, then benchmark proposed models and preregister a validation pilot. |
 
+| The Social and Political Significance of Profanity: Language of Resistance or Reproduction of Domination? | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired live deployment and revisit if Bengali-language empirical evidence becomes available. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
