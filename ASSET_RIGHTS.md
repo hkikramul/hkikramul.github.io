@@ -46,3 +46,6 @@ Public notices and source links: /reuse-privacy.html and /east-bengal-renaissanc
 - `east-bengal-renaissance/images/editorial/sultan-art-academy.webp` — Jubair1985, https://commons.wikimedia.org/wiki/File:House_of_SM_Sultan.jpg, CC BY-SA 4.0. Resized and converted to WebP; no implication of study participation or endorsement.
 
 - `assets/vendor/katex/`: KaTeX 0.19.1, upstream npm tarball https://registry.npmjs.org/katex/-/katex-0.19.1.tgz (SHA-512 integrity verified). MIT license in vendor directory; supplied mathematical WOFF2 fonts retained unmodified from the upstream package. Distribution CSS trimmed to bundled WOFF2 sources only; JS unchanged. No CDN dependency.
+
+- `east-bengal-renaissance/images/editorial/jatra-theatre-class-politics.jpg` — Shel KhanZen, Jatra theatre.jpg, 24 Oct 2015, https://commons.wikimedia.org/wiki/File:Jatra_theatre.jpg ; CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/. Unmodified photograph, contextual illustration; no claim about the depicted artists or endorsement.
+- `east-bengal-renaissance/images/editorial/binodini-class-politics.jpg` — Unknown photographer, portrait of Binodini Dasi, https://commons.wikimedia.org/wiki/File:Binodini_dasi.jpg ; public domain (India and US per source). Resized and re-encoded for web delivery; no claim of new rights.

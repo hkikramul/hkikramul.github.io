@@ -67,6 +67,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | ভালোবাসার অর্থ কি নিজের স্বাধীনতা হারিয়ে ফেলা? | East Bengal Renaissance | Bangla | Published (source) | Verify live deployment; retain the fictional examples and philosophical interpretation. |
 
+| ভদ্রলোকের সংস্কৃতি, গরিবের অশ্লীলতা: রুচির শ্রেণী রাজনীতি, সাংস্কৃতিক আধিপত্য ও মানুষের মুক্তি | East Bengal Renaissance | Bangla | Published (source) | Verify live deployment; retain the proposed experimental design and methodological caveats. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
