@@ -26,6 +26,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import markdown
 import yaml
 from ebr_visuals import expand_visuals
+from ebr_assets import asset_url, visual_assets
 from markdown.extensions import Extension
 from markdown.inlinepatterns import InlineProcessor
 from markdown.util import AtomicString
@@ -331,6 +332,7 @@ def foot(lang, related="", extra=""):
 
 
 def shell(lang, *, title, desc, path, main, alt=None, current="", kind="website", head="", script="", robots=""):
+    head += visual_assets(ROOT, main)
     if 'data-ebr-math=' in main:
         head = (head or f'<meta property="og:image" content="{ORIGIN}{CARD}">') + '<link rel="stylesheet" href="/assets/vendor/katex/katex.min.css"><link rel="stylesheet" href="/assets/ebr-math.css?v=1"><script defer src="/assets/vendor/katex/katex.min.js"></script><script defer src="/assets/vendor/katex/contrib/auto-render.min.js"></script><script defer src="/assets/ebr-math.js?v=1"></script>'
     url = ORIGIN + BASE + path
@@ -347,7 +349,7 @@ def shell(lang, *, title, desc, path, main, alt=None, current="", kind="website"
 <link rel="canonical" href="{esc(url)}">{alts}
 <meta property="og:type" content="{kind}"><meta property="og:site_name" content="{esc(names)}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(clip(desc, 300))}"><meta property="og:url" content="{esc(url)}"><meta property="og:locale" content="{'bn_BD' if lang == 'bn' else 'en_US'}">
 {head or f'<meta property="og:image" content="{ORIGIN}{CARD}">'}<meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="{BASE}site.css?v={VERSION}"><link rel="alternate" type="application/rss+xml" title="RSS" href="{BASE}feed.xml"><link rel="manifest" href="{BASE}manifest.webmanifest"><link rel="icon" href="{BASE}app-icon-192.png"><link rel="apple-touch-icon" href="{BASE}app-icon-192.png"></head>
+<link rel="stylesheet" href="{asset_url(ROOT, BASE.strip("/") + "/site.css")}"><link rel="alternate" type="application/rss+xml" title="RSS" href="{BASE}feed.xml"><link rel="manifest" href="{BASE}manifest.webmanifest"><link rel="icon" href="{BASE}app-icon-192.png"><link rel="apple-touch-icon" href="{BASE}app-icon-192.png"></head>
 <body class="ebr"><a class="ebr-skip" href="#main">{T[lang]['skip']}</a>
 {bar(lang, alt, current)}
 {main}
@@ -553,10 +555,6 @@ def build_posts(items):
                   "publisher": {"@type": "Organization", "name": SITE["en"]["name"], "url": ORIGIN + BASE}}
             head = (f'<meta property="og:image" content="{esc(share)}"><meta property="article:published_time" content="{esc(published)}">'
                     f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
-            if 'data-editorial-visual=' in p["body"]:
-                head += '<link rel="stylesheet" href="/assets/editorial-visuals.css?v=story3">'
-            if 'data-ev-calculator=' in p["body"]:
-                head += '<script defer src="/assets/editorial-visuals.js?v=story3"></script>'
             figure = ""
             if image:
                 cap = f'<figcaption>{esc(p["image_credit"])}</figcaption>' if p.get("image_credit") else ""
@@ -745,3 +743,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
