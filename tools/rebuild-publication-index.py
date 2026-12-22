@@ -4,6 +4,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
+from zoneinfo import ZoneInfo
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -33,6 +34,15 @@ class Meta(HTMLParser):
 def date_value(value):
     try:return date.fromisoformat(value[:10]).isoformat()
     except (ValueError,TypeError):return ""
+DHAKA=ZoneInfo("Asia/Dhaka")
+def recorded_instant(value):
+    try:
+        moment=datetime.fromisoformat(value.replace("Z","+00:00"))
+        return moment if moment.tzinfo is not None and moment.utcoffset() is not None else None
+    except (ValueError,TypeError,AttributeError):return None
+def index_sort_key(row):
+    stamp=recorded_instant(row.get("published_at"))
+    return (row.get("date") or "", stamp.timestamp() if stamp is not None else float("-inf"))
 def write_index(site, name, description):
     folder=ROOT/site
     # Dates checked by hand for older EBR articles; a correction date is not a publication date.
@@ -49,7 +59,15 @@ def write_index(site, name, description):
         row={"title":title,"url":f"{ORIGIN}/{site}/{f.name}"}
         summary=p.meta.get("og:description") or p.meta.get("description")
         if summary:row["description"]=summary
-        day=known_dates[f.name] if f.name in known_dates else date_value(p.meta.get("article:published_time") or p.date)
+        publication=p.meta.get("article:published_time") or p.date
+        # Older manually dated pages retain their dates; no inferred historical times.
+        instant=recorded_instant(publication) if f.name not in known_dates else None
+        if instant is not None:
+            local=instant.astimezone(DHAKA)
+            row["published_at"]=local.isoformat()
+            day=local.date().isoformat()
+        else:
+            day=known_dates[f.name] if f.name in known_dates else date_value(publication)
         if day:row["date"]=day
         articles.append(row)
     # Legacy writing is a frozen archive; the only active editorial index is EBR.
@@ -57,7 +75,7 @@ def write_index(site, name, description):
     if site == "east-bengal-renaissance" and manifest.exists():
         known = {row["url"] for row in articles}
         articles.extend(row for row in json.loads(manifest.read_text(encoding="utf-8")) if row["url"] not in known)
-    articles.sort(key=lambda x:x.get("date",""),reverse=True)
+    articles.sort(key=index_sort_key,reverse=True)
     (folder/"article-index.json").write_text(json.dumps(articles,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     ET.register_namespace("atom","http://www.w3.org/2005/Atom")
     rss=ET.Element("rss",version="2.0");channel=ET.SubElement(rss,"channel")
@@ -70,7 +88,8 @@ def write_index(site, name, description):
             if tag=="guid":node.set("isPermaLink","true")
         if row.get("description"):ET.SubElement(item,"description").text=row["description"]
         if row.get("date"):
-            day=datetime.fromisoformat(row["date"]).replace(tzinfo=timezone.utc)
+            instant=recorded_instant(row.get("published_at"))
+            day=instant.astimezone(timezone.utc) if instant is not None else datetime.fromisoformat(row["date"]).replace(tzinfo=timezone.utc)
             ET.SubElement(item,"pubDate").text=format_datetime(day,usegmt=True)
     ET.indent(rss)
     ET.ElementTree(rss).write(folder/"feed.xml",encoding="utf-8",xml_declaration=True)

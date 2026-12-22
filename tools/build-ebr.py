@@ -21,6 +21,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import markdown
 import yaml
@@ -34,6 +35,7 @@ CATS = SITE["categories"]
 LANGS = ("bn", "en")
 VERSION = "20261224"
 CARD = BASE + "share-card.jpg"
+DHAKA = ZoneInfo("Asia/Dhaka")
 BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
 MONTHS = {
     "bn": "জানুয়ারি ফেব্রুয়ারি মার্চ এপ্রিল মে জুন জুলাই আগস্ট সেপ্টেম্বর অক্টোবর নভেম্বর ডিসেম্বর".split(),
@@ -78,6 +80,58 @@ def on_home(item):
 def nice_date(iso, lang):
     d = dt.date.fromisoformat(iso)
     return f"{num(d.day, lang)} {MONTHS[lang][d.month - 1]}{',' if lang == 'bn' else ''} {num(d.year, lang)}"
+
+
+def parse_instant(value):
+    """A recorded instant needs an offset; never guess a missing time zone."""
+    moment = dt.datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    if moment.tzinfo is None or moment.utcoffset() is None:
+        raise ValueError("timestamp needs an explicit UTC offset")
+    return moment
+
+
+def sort_key(item):
+    # Date-only entries have no defensible time within the day.
+    return (item.get("date") or "", parse_instant(item["published_at"]).timestamp() if item.get("published_at") else float("-inf"))
+
+
+def local_time_label(moment, lang, zone_label):
+    clock = f"{moment.hour:02d}:{moment.minute:02d}"
+    return f"{nice_date(moment.date().isoformat(), lang)}, {num(clock, lang)} {zone_label}"
+
+
+def bd_time_label(moment, lang):
+    label = "বাংলাদেশ সময় (UTC+০৬:০০)" if lang == "bn" else "Bangladesh time (UTC+06:00)"
+    return local_time_label(moment.astimezone(DHAKA), lang, label)
+
+
+def publication_label(item, lang):
+    if item.get("published_at"):
+        return bd_time_label(parse_instant(item["published_at"]), lang)
+    return nice_date(item["date"], lang) if item.get("date") else ""
+
+
+def publication_time(item, lang):
+    value = item.get("published_at") or item.get("date")
+    return f'<time datetime="{esc(value)}">{esc(publication_label(item, lang))}</time>' if value else ""
+
+
+def writing_note(item, lang):
+    p = item[lang]
+    if not p.get("written_at"):
+        return ""
+    local = parse_instant(p["written_at"]).astimezone(ZoneInfo(p["writing_timezone"]))
+    dhaka = local.astimezone(DHAKA)
+    offset = local.strftime("%z")
+    zone_label = f"{local.tzname()} (UTC{offset[:3]}:{offset[3:]})"
+    if lang == "bn":
+        zone_label = num(zone_label, lang)
+    place = (esc(p["writing_location"]) + " · ") if p.get("writing_location") else ""
+    label = "লেখা সম্পন্ন: " if lang == "bn" else "Writing completed: "
+    local_text = f'<time datetime="{esc(local.isoformat())}">{esc(local_time_label(local, lang, zone_label))}</time>'
+    bd_text = f'<time datetime="{esc(dhaka.isoformat())}">{esc(bd_time_label(dhaka, lang))}</time>'
+    times = bd_text if p["writing_timezone"] == "Asia/Dhaka" else f"{local_text} · {bd_text}"
+    return f'<div class="ebr-meta">{label}{place}{times}</div>'
 
 
 def clean_title(t):
@@ -132,6 +186,24 @@ def load_posts():
                 meta["date"] = dt.date.fromisoformat(str(meta.get("date", ""))[:10]).isoformat()
             except ValueError:
                 errors.append(f"{path.relative_to(ROOT)}: write the date as 2026-12-31")
+            try:
+                if meta.get("published_at"):
+                    published = parse_instant(meta["published_at"]).astimezone(DHAKA)
+                    if meta.get("date") != published.date().isoformat():
+                        raise ValueError("date must match the Bangladesh calendar date of published_at")
+                    meta["published_at"] = published.isoformat()
+                if meta.get("written_at"):
+                    if not meta.get("writing_timezone"):
+                        raise ValueError("written_at requires an IANA writing_timezone")
+                    written = parse_instant(meta["written_at"])
+                    zone = ZoneInfo(str(meta["writing_timezone"]))
+                    meta["written_at"] = written.astimezone(zone).isoformat()
+                    if meta.get("published_at") and written > parse_instant(meta["published_at"]):
+                        raise ValueError("written_at cannot be after published_at")
+                elif meta.get("writing_timezone") or meta.get("writing_location"):
+                    raise ValueError("writing_timezone/location require a recorded written_at")
+            except (ValueError, TypeError, ZoneInfoNotFoundError) as e:
+                errors.append(f"{path.relative_to(ROOT)}: invalid publication/writing time: {e}")
             if meta.get("category") is not None and str(meta["category"]) not in CATS:
                 errors.append(f"{path.relative_to(ROOT)}: category must be one of {', '.join(CATS)}")
             meta["category"] = str(meta.get("category"))
@@ -146,7 +218,14 @@ def load_posts():
             continue
         if item["bn"].get("date") != item["en"].get("date") or item["bn"]["category"] != item["en"]["category"]:
             errors.append(f"{slug}: date and category must be the same in both editions")
+        for field in ("published_at", "written_at", "writing_timezone"):
+            if item["bn"].get(field) != item["en"].get(field):
+                errors.append(f"{slug}: {field} must match in both editions")
+        if bool(item["bn"].get("writing_location")) != bool(item["en"].get("writing_location")):
+            errors.append(f"{slug}: writing_location must be supplied in both editions or neither")
         item["date"], item["category"] = item["bn"].get("date"), item["bn"]["category"]
+        if item["bn"].get("published_at"):
+            item["published_at"] = item["bn"]["published_at"]
         posts.append(item)
     return posts, errors, waiting
 
@@ -240,7 +319,8 @@ def shell(lang, *, title, desc, path, main, alt=None, current="", kind="website"
 def line(item, lang):
     """date · topic"""
     cat = f'<a href="{href(topic_path(item["category"], lang))}">{esc(CATS[item["category"]][LANGS.index(lang)])}</a>'
-    when = f'<time datetime="{item["date"]}">{nice_date(item["date"], lang)}</time> · ' if item.get("date") else ""
+    when = publication_time(item, lang)
+    when = (when + " · ") if when else ""
     return f'<div class="ebr-meta">{when}{cat}</div>'
 
 
@@ -322,7 +402,14 @@ def build_lists(items):
             if m != month:
                 rows.append(("</ul>" if month else "") + f'<h3>{MONTHS[lang][m - 1]}</h3><ul class="ebr-rows">')
                 month = m
-            rows.append(f'<li><time datetime="{i["date"]}">{num(int(i["date"][8:]), lang)}</time><a href="{href(i[lang]["url"])}">{esc(i[lang]["title"])}</a></li>')
+            if i.get("published_at"):
+                stamp = parse_instant(i["published_at"]).astimezone(DHAKA)
+                label = "বাংলাদেশ সময়" if lang == "bn" else "Bangladesh time"
+                clock = num(f"{stamp.hour:02d}:{stamp.minute:02d}", lang)
+                archive_time = f' <span class="ebr-meta">· {clock} {label}</span>'
+                rows.append(f'<li><time datetime="{esc(i["published_at"])}">{num(int(i["date"][8:]), lang)}</time><div><a href="{href(i[lang]["url"])}">{esc(i[lang]["title"])}</a>{archive_time}</div></li>')
+            else:
+                rows.append(f'<li><time datetime="{i["date"]}">{num(int(i["date"][8:]), lang)}</time><a href="{href(i[lang]["url"])}">{esc(i[lang]["title"])}</a></li>')
         rows.append("</ul>")
         rest = [i for i in mine if not i.get("date")]
         if rest:
@@ -356,7 +443,7 @@ def build_lists(items):
             keep.add(write(topic_path(k, lang), shell(lang, title=label, desc=f'{label}: {c["description"]}', path=topic_path(k, lang),
                                                       main=main, alt=topic_path(k, other(lang)) if both else None)))
         # search
-        index = [[i[lang]["title"], href(i[lang]["url"]), nice_date(i["date"], lang) if i.get("date") else "",
+        index = [[i[lang]["title"], href(i[lang]["url"]), publication_label(i, lang),
                   CATS[i["category"]][LANGS.index(lang)], clip(i[lang].get("summary", ""))] for i in mine]
         write(f"search-index-{lang}.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n")
         name = f"search{suffix(lang)}.html"
@@ -419,11 +506,12 @@ def build_posts(items):
             url = ORIGIN + BASE + p["url"]
             image = p.get("image")
             share = image if image and image.startswith("http") else ORIGIN + (href(image) if image else CARD)
+            published = i.get("published_at") or i["date"]
             ld = {"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["summary"],
-                  "datePublished": i["date"], "dateModified": str(p.get("updated", i["date"]))[:10], "inLanguage": lang, "image": share,
+                  "datePublished": published, "dateModified": str(p["updated"])[:10] if p.get("updated") else published, "inLanguage": lang, "image": share,
                   "mainEntityOfPage": url, "author": {"@type": "Person" if p.get("author") else "Organization", "name": p.get("author") or SITE[lang]["name"]},
                   "publisher": {"@type": "Organization", "name": SITE["en"]["name"], "url": ORIGIN + BASE}}
-            head = (f'<meta property="og:image" content="{esc(share)}"><meta property="article:published_time" content="{i["date"]}">'
+            head = (f'<meta property="og:image" content="{esc(share)}"><meta property="article:published_time" content="{esc(published)}">'
                     f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
             if 'data-editorial-visual=' in p["body"]:
                 head += '<link rel="stylesheet" href="/assets/editorial-visuals.css">'
@@ -441,7 +529,7 @@ def build_posts(items):
                 near += f'<a rel="next" href="{href(mine[at - 1][lang]["url"])}"><span>{t["next"]}</span>{esc(mine[at - 1][lang]["title"])}</a>'
             fb = "https://www.facebook.com/sharer/sharer.php?u=" + url
             main = (f'<main id="main" class="ebr-in"><article class="ebr-post"><header><h1>{esc(p["title"])}</h1>{line(i, lang)}'
-                    f'<div class="ebr-meta">{esc(p.get("author") or t["desk"])}{upd}</div><p class="ebr-deck">{esc(p["summary"])}</p></header>{figure}'
+                    f'<div class="ebr-meta">{esc(p.get("author") or t["desk"])}{upd}</div>{writing_note(i, lang)}<p class="ebr-deck">{esc(p["summary"])}</p></header>{figure}'
                     f'<div class="ebr-body">{render_md(p["body"], lang)}</div>'
                     f'<div class="ebr-share"><a href="{esc(fb)}" rel="noopener">{"ফেসবুকে " if lang == "bn" else ""}{t["share"]}{" on Facebook" if lang == "en" else ""}</a>'
                     f'<button type="button" class="ebr-copylink" data-done="{t["copied"]}">{t["copy"]}</button>'
@@ -583,7 +671,7 @@ def main():
     if errors:
         print("Please fix:\n  " + "\n  ".join(errors))
         return 1
-    items = sorted(posts + legacy, key=lambda i: i.get("date") or "", reverse=True)
+    items = sorted(posts + legacy, key=sort_key, reverse=True)
     if "--check" in sys.argv:
         print(f"Sources are fine: {len(posts)} Markdown article(s), {len(legacy)} older article(s)")
         return 0

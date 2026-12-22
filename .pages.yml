@@ -12,6 +12,7 @@ content:
     fields:
     - title
     - date
+    - published_at
     - category
     sort:
     - date
@@ -34,6 +35,18 @@ content:
     label: তারিখ
     type: date
     required: true
+  - name: published_at
+    label: প্রকাশের সময় (ISO 8601, UTC offset সহ)
+    type: string
+  - name: written_at
+    label: লেখা সম্পন্নের সময় (ISO 8601, UTC offset সহ)
+    type: string
+  - name: writing_timezone
+    label: লেখার স্থানীয় টাইম জোন (IANA)
+    type: string
+  - name: writing_location
+    label: লেখার স্থান (নিশ্চিত হলে শহর ও দেশ)
+    type: string
   - name: category
     label: বিষয়
     type: select
@@ -94,6 +107,7 @@ content:
     fields:
     - title
     - date
+    - published_at
     - category
     sort:
     - date
@@ -116,6 +130,18 @@ content:
     label: Date
     type: date
     required: true
+  - name: published_at
+    label: Publication time (ISO 8601 with UTC offset)
+    type: string
+  - name: written_at
+    label: Writing completion time (ISO 8601 with UTC offset)
+    type: string
+  - name: writing_timezone
+    label: Local writing time zone (IANA)
+    type: string
+  - name: writing_location
+    label: Writing location (confirmed city and country)
+    type: string
   - name: category
     label: Topic
     type: select

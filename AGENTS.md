@@ -12,6 +12,13 @@ The ordinary owner instruction “Upload koro”, “আপলোড করো�
 - Use Research Publishing Mode for new evidence reviews, material factual revisions, complex graphics, datasets and observatories. Complete the appropriate substantive research and validation before publishing. No new schedules or automatic articles.
 - Aim for roughly 1–3 minutes for a prepared, approved article under normal conditions, not a deadline or promise. Translation, unresolved evidence and GitHub deployment may take longer. Protect quality and the owner's time; do not start unrelated maintenance.
 
+## Publication timestamp and dateline — owner decision, 21 December 2026
+
+- EBR's primary audience is in Bangladesh. Record every newly approved publication's editorial release/submission instant as `published_at` (ISO 8601 with UTC offset) and its corresponding **Asia/Dhaka** calendar date as `date`. Display Bangladesh time (UTC+06:00) first in article/list metadata; distinguish it from the live deployment time when that is not known.
+- When completing a draft, record its actual completion instant as `written_at` and the author's confirmed local IANA `writing_timezone`; show the corresponding local date/time (including PST/PDT or another appropriate zone and UTC offset) and Bangladesh date/time in both article editions. If the writing city/country is explicitly confirmed for publication, add localized `writing_location`; never claim an inferred or precise residential location. If the completion instant was not recorded, omit it or clearly mark it unknown rather than inventing it. Record times when the writing/publication work actually happens, not on later rebuilds. The two editions share the same instants.
+- Use reverse chronological publication order (newest above oldest) across the latest-article list, archive, topic pages, search index and RSS feed. Keep curated start-here links separate. Preserve original publication dates and existing URLs; when historical times are unavailable, retain date-only metadata and stable within-day order rather than reconstructing false precision. Corrections do not reset the original publication timestamp.
+- Maintain these fields in both Markdown editions and the shared builder; no new automatic publishing or tracking.
+
 # Mandatory bilingual editorial publishing
 
 Applies to all editorial content for The Commons Wire, East Bengal Renaissance and East Bengal Bijnan Parishad. This is an ongoing owner requirement, regardless of the language of the input or request.
