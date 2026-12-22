@@ -20,3 +20,30 @@
     update();
   });
 })();
+
+/* Illustrative citizen-burden calculator; no data is collected or transmitted. */
+(() => {
+  document.querySelectorAll('[data-ev-calculator="burden"]').forEach(el => {
+    const q = s => el.querySelector(s);
+    const inputs = Array.from(el.querySelectorAll('input[data-burden]'));
+    const fmt = n => '৳' + n.toLocaleString(el.lang === 'bn' ? 'bn-BD' : 'en-US', {maximumFractionDigits: 2});
+    const update = () => {
+      const v = {};
+      inputs.forEach(input => {
+        const n = Number(input.value);
+        v[input.dataset.burden] = Number.isFinite(n) ? Math.max(0, n) : 0;
+        q('[data-burden-out="' + input.dataset.burden + '"]').textContent = v[input.dataset.burden].toLocaleString(el.lang === 'bn' ? 'bn-BD' : 'en-US');
+      });
+      const amounts = {travel:v.visits*v.fare, lost:v.visits*v.income, other:v.fees};
+      const total = Object.values(amounts).reduce((a,b)=>a+b,0);
+      q('[data-burden-total]').textContent = fmt(total);
+      Object.entries(amounts).forEach(([key, value]) => {
+        q('[data-burden-amount="' + key + '"]').textContent = fmt(value);
+        q('[data-burden-bar="' + key + '"]').style.width = (total ? 100*value/total : 0) + '%';
+      });
+    };
+    inputs.forEach(input => input.addEventListener('input', update));
+    q('.ev-controls').hidden = false;
+    update();
+  });
+})();

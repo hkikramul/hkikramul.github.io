@@ -61,6 +61,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | Heinrich Böll: From the Ruins of War to a Literature of Human Dignity and Civil Liberty | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired deployment and revisit literary interpretations if substantive corrections arise. |
 
+| Technology for Whom? Four CHI 2027 Studies on Human Experience, Knowledge, Labour and Culture in Bangladesh | East Bengal Renaissance | Bangla + English | Published (source) | Review original papers when PDFs become available; retain reported/illustrative distinctions and check live deployment. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
