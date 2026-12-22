@@ -113,3 +113,16 @@ editions; human review must verify translated meaning, units and sources.
 ## Mathematical typesetting (KaTeX)
 
 Write inline TeX as `\(x_i\)` and display TeX on its own paragraph as `\[ \frac{a}{b} \]` (or `$$ ... $$`). Use explicit math delimiters rather than single dollar signs, which can indicate currency. Do not include blank lines inside one equation. The Markdown builder protects TeX from Markdown punctuation and loads locally hosted KaTeX only when there is math. In custom HTML figures, use a span with `class="ebr-math"` and `data-ebr-math="TeX"`; add `class="ebr-math ebr-math-display"`, `data-ebr-display="true"` and `tabindex="0"` for display equations. Keep a readable text fallback and explain symbols in prose. Never introduce equations merely for decoration or change the model when reformatting. The page paper remains visible behind the equation; wide displays scroll horizontally and KaTeX supplies MathML.
+
+## Shared visual styles
+
+Generated pages load the site stylesheet before the visual stylesheet. Figures
+with the `editorial-visual` class or `data-editorial-visual` attribute receive
+the shared visual CSS. Calculators marked with `data-ev-calculator` also receive
+the shared script. The builder fingerprints these files and the site CSS so
+updated assets get new URLs on rebuild.
+
+Changes to the builder, shared visual assets or site CSS trigger the EBR build
+on main. The workflow runs the visual publishing tests before regenerating
+pages. Edit Markdown and shared assets at their source paths. Routine builds
+leave legacy article HTML untouched.

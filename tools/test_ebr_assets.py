@@ -30,6 +30,13 @@ class AssetTests(unittest.TestCase):
         self.assertIn("editorial-visuals.css?v=", both)
         self.assertIn("editorial-visuals.js?v=", both)
 
+    def test_class_only_figures_and_escaped_examples(self):
+        self.assertIn("editorial-visuals.css?v=", visual_assets(
+            self.root, '<figure class="editorial-visual ev-story"><figcaption>Caption</figcaption></figure>'))
+        self.assertEqual(visual_assets(self.root, '&lt;figure data-editorial-visual="chart"&gt;'), "")
+        self.assertIn("editorial-visuals.js?v=", visual_assets(
+            self.root, '<div data-ev-calculator="burden"></div>'))
+
     def test_missing_asset_fails_build(self):
         (self.root / "assets/editorial-visuals.css").unlink()
         with self.assertRaises(FileNotFoundError):

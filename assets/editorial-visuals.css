@@ -174,7 +174,9 @@ figure.editorial-visual:is([data-editorial-visual="photograph"],[data-editorial-
 .ebr-body figure.editorial-visual .ev-title{color:var(--e-brand);font-family:var(--e-serif);font-size:clamp(1.15rem,2vw,1.45rem);margin-bottom:1.15rem}
 .ebr-body figure.editorial-visual figcaption{color:var(--e-soft)!important;border-top:1px solid var(--e-rule);padding-top:.65rem;border-bottom:0}
 .ebr-body figure.editorial-visual:is([data-editorial-visual="photograph"],[data-editorial-visual="photographs"],[data-editorial-visual="map"]){border:0;padding:0;background:none}
-.ebr-body figure.editorial-visual :is(.ev-cell,.ev-flow>li,.ev-trends>div,.ev-compact-process>li,.ev-compact-comparison>li,.ev-focus,.ev-equation,.ev-ribbon,.ev-gen-icon,.ev-message,.ev-stat){background:transparent!important;color:var(--e-ink);border-radius:0;box-shadow:none}
+/* Keep structural surfaces on the page paper. Individual figure types and
+   authored inline styles can still set their own colors and backgrounds. */
+.ebr-body figure.editorial-visual :is(.ev-cell,.ev-flow>li,.ev-trends>div,.ev-compact-process>li,.ev-compact-comparison>li,.ev-focus,.ev-equation,.ev-ribbon){background:transparent;color:var(--e-ink);border-radius:0;box-shadow:none}
 .ebr-body figure.editorial-visual :is(.ev-cell strong,.ev-stat strong,.ev-label strong,.ev-compact-timeline strong,.ev-compact-process strong,.ev-compact-comparison strong,.ev-focus,.ev-ribbon,.ev-gen-icon){color:var(--e-brand)}
 .ebr-body figure.editorial-visual :is(.ev-cell span,.ev-unit,.ev-node span,.ev-generation-list span){color:var(--e-soft)}
 .ebr-body figure.editorial-visual :is(.ev-track,.ev-stack){background:color-mix(in srgb,var(--e-brand) 12%,transparent)}

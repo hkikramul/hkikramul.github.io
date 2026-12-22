@@ -3,7 +3,7 @@ name: Build East Bengal Renaissance
 on:
   push:
     branches: [main]
-    paths: ["content/ebr/**", "tools/build-ebr.py", "tools/ebr_visuals.py", "tools/test_ebr_visuals.py", "tools/ebr_assets.py", "tools/test_ebr_assets.py", "assets/editorial-visuals.css", "assets/editorial-visuals.js", "east-bengal-renaissance/site.css", ".github/workflows/ebr-build.yml", "content/academic/**", "tools/build-academic.py"]
+    paths: ["content/ebr/**", "tools/build-ebr.py", "tools/ebr_visuals.py", "tools/test_ebr_visuals.py", "tools/ebr_assets.py", "tools/test_ebr_assets.py", "tools/test_ebr_publishing.py", "assets/editorial-visuals.css", "assets/editorial-visuals.js", "east-bengal-renaissance/site.css", ".github/workflows/ebr-build.yml", "content/academic/**", "tools/build-academic.py"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -28,6 +28,7 @@ jobs:
         run: |
           python3 tools/test_ebr_visuals.py
           python3 tools/test_ebr_assets.py
+          python3 tools/test_ebr_publishing.py
       - name: Build
         run: |
           set -o pipefail

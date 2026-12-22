@@ -332,7 +332,7 @@ def foot(lang, related="", extra=""):
 
 
 def shell(lang, *, title, desc, path, main, alt=None, current="", kind="website", head="", script="", robots=""):
-    head += visual_assets(ROOT, main)
+    visual_head = visual_assets(ROOT, main)
     if 'data-ebr-math=' in main:
         head = (head or f'<meta property="og:image" content="{ORIGIN}{CARD}">') + '<link rel="stylesheet" href="/assets/vendor/katex/katex.min.css"><link rel="stylesheet" href="/assets/ebr-math.css?v=1"><script defer src="/assets/vendor/katex/katex.min.js"></script><script defer src="/assets/vendor/katex/contrib/auto-render.min.js"></script><script defer src="/assets/ebr-math.js?v=1"></script>'
     url = ORIGIN + BASE + path
@@ -349,7 +349,7 @@ def shell(lang, *, title, desc, path, main, alt=None, current="", kind="website"
 <link rel="canonical" href="{esc(url)}">{alts}
 <meta property="og:type" content="{kind}"><meta property="og:site_name" content="{esc(names)}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(clip(desc, 300))}"><meta property="og:url" content="{esc(url)}"><meta property="og:locale" content="{'bn_BD' if lang == 'bn' else 'en_US'}">
 {head or f'<meta property="og:image" content="{ORIGIN}{CARD}">'}<meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="{asset_url(ROOT, BASE.strip("/") + "/site.css")}"><link rel="alternate" type="application/rss+xml" title="RSS" href="{BASE}feed.xml"><link rel="manifest" href="{BASE}manifest.webmanifest"><link rel="icon" href="{BASE}app-icon-192.png"><link rel="apple-touch-icon" href="{BASE}app-icon-192.png"></head>
+<link rel="stylesheet" href="{asset_url(ROOT, BASE.strip("/") + "/site.css")}">{visual_head}<link rel="alternate" type="application/rss+xml" title="RSS" href="{BASE}feed.xml"><link rel="manifest" href="{BASE}manifest.webmanifest"><link rel="icon" href="{BASE}app-icon-192.png"><link rel="apple-touch-icon" href="{BASE}app-icon-192.png"></head>
 <body class="ebr"><a class="ebr-skip" href="#main">{T[lang]['skip']}</a>
 {bar(lang, alt, current)}
 {main}
