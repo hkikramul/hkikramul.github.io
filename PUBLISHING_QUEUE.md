@@ -77,3 +77,5 @@ Archive review is a continuing editorial task: published work is reviewed in top
 | A Simple Way to Work with Claude | East Bengal Bijnan Parishad | Bangla + English | Retired | Removed 9 Dec 2026: fits no brand role; old URL forwards to the East Bengal Bijnan Parishad home |
 
 | Development, Displacement and Democracy: Political Economy and Human Rights in East Bengal | East Bengal Renaissance — Integrated Research Observatory | Bangla (bilingual title) | Published (source) | Verify live build; start with documentary review and a feasible case study. |
+
+| The Origins of Racism: From Primitive Group Identity to Colonial Capitalism and the Political Economy of Human Inequality | East Bengal Renaissance — Integrated Research Observatory | Bangla (bilingual title) | Approved for publication | Verify build and live article; proposed research only. |
