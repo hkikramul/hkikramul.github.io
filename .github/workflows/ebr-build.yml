@@ -3,7 +3,7 @@ name: Build East Bengal Renaissance
 on:
   push:
     branches: [main]
-    paths: ["content/ebr/**", "tools/build-ebr.py", "content/academic/**", "tools/build-academic.py"]
+    paths: ["content/ebr/**", "tools/build-ebr.py", "tools/ebr_visuals.py", "tools/test_ebr_visuals.py", "content/academic/**", "tools/build-academic.py"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,6 +22,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install markdown==3.11.4 pyyaml==6.0.3
+      - name: Validate compact editorial figures
+        run: python3 tools/test_ebr_visuals.py
       - name: Build
         run: |
           set -o pipefail

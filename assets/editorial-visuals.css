@@ -149,3 +149,19 @@ figure.editorial-visual[data-editorial-visual="matrix"] td strong{display:block;
 figure.editorial-visual:is([data-editorial-visual="photograph"],[data-editorial-visual="photographs"],[data-editorial-visual="map"]){padding:0;border:0;background:transparent;color:inherit}
 figure.editorial-visual:is([data-editorial-visual="photograph"],[data-editorial-visual="photographs"],[data-editorial-visual="map"]) figcaption{color:inherit!important;border-bottom:1px solid currentColor;padding-bottom:.5rem;font-size:.85rem}
 @media(max-width:480px){figure.ev-science:not(.ev-story)[data-editorial-visual="timeline"] .ev-trends>div{grid-template-columns:1fr;gap:.2rem}}
+
+/* Compact figures: opt-in only; editorial HTML figures remain unchanged. */
+.ev-compact .ev-unit{font-size:.85em;margin:0 0 .6rem;color:#354d43}
+.ebr-body .ev-compact ul,.ebr-body .ev-compact ol{padding:0;margin:0;list-style:none}
+.ebr-body .ev-compact li{min-width:0;margin:0;overflow-wrap:anywhere}
+.ev-compact .ev-compact-bars{display:grid;gap:.85rem}
+.ev-compact .ev-track{height:.8rem}
+.ebr-body .ev-compact .ev-compact-timeline{border-inline-start:2px solid #718d80;margin-inline-start:.5rem;padding-inline-start:1.15rem;display:grid;gap:1rem}
+.ev-compact-timeline li{position:relative}
+.ev-compact-timeline li::before{content:"";position:absolute;inset-inline-start:-1.55rem;top:.4em;width:.6rem;height:.6rem;border-radius:50%;background:#386c55}
+.ev-compact-timeline strong,.ev-compact-process strong,.ev-compact-comparison strong{display:block;color:#234a3d;margin-bottom:.2rem}
+.ev-compact .ev-compact-process{display:grid;gap:1.5rem}
+.ev-compact-process li{position:relative;text-align:center;background:#fff;border:1px solid #9aafa3;padding:.75rem;border-radius:5px}
+.ev-compact-process li:not(:last-child)::after{content:"↓";position:absolute;inset-inline-start:calc(50% - .4em);bottom:-1.5rem;color:#386c55;font-weight:bold}
+.ev-compact .ev-compact-comparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.65rem}
+.ev-compact-comparison li{border-block-start:3px solid #718d80;background:#fff;padding:.7rem .85rem}

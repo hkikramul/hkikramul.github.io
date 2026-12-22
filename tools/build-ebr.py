@@ -12,7 +12,7 @@ Sources (edit these):
     content/ebr/legacy-articles.json                     topic and date of older HTML articles
 
 Output goes to east-bengal-renaissance/. Older HTML articles keep their address and
-text; only the site bar at the top and the footer are replaced. See content/ebr/README.md.
+text; update their shared bar/footer explicitly with --restyle-legacy. See content/ebr/README.md.
 """
 import datetime as dt
 import html
@@ -25,6 +25,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import markdown
 import yaml
+from ebr_visuals import expand_visuals
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "content" / "ebr"
@@ -162,10 +163,10 @@ def render_md(text, lang):
                .replace("</ol>\n</div>", "</ol>\n</section>") if 'class="footnote"' in body else body
 
 
-def load_posts():
+def load_posts(only=None):
     posts, errors, waiting = [], [], []
     slugs = {lang: {p.stem: p for p in (SRC / lang).glob("*.md") if not p.name.startswith("_")} for lang in LANGS}
-    for slug in sorted(set(slugs["bn"]) | set(slugs["en"])):
+    for slug in sorted((set(slugs["bn"]) | set(slugs["en"])) if only is None else only):
         if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug) or slug.endswith("-en"):
             errors.append(f"{slug}: use only small English letters, digits and hyphens in the file name, without -en")
             continue
@@ -207,7 +208,12 @@ def load_posts():
             if meta.get("category") is not None and str(meta["category"]) not in CATS:
                 errors.append(f"{path.relative_to(ROOT)}: category must be one of {', '.join(CATS)}")
             meta["category"] = str(meta.get("category"))
-            item[lang] = {**meta, "body": body, "url": f"{slug}{suffix(lang)}.html"}
+            try:
+                body, visuals = expand_visuals(body, lang)
+            except ValueError as e:
+                errors.append(f"{path.relative_to(ROOT)}: {e}")
+                continue
+            item[lang] = {**meta, "visuals": visuals, "body": body, "url": f"{slug}{suffix(lang)}.html"}
         if any(item.get(l, {}).get("draft") for l in LANGS):
             waiting.append(f"{slug}: marked as draft")
             continue
@@ -223,6 +229,8 @@ def load_posts():
                 errors.append(f"{slug}: {field} must match in both editions")
         if bool(item["bn"].get("writing_location")) != bool(item["en"].get("writing_location")):
             errors.append(f"{slug}: writing_location must be supplied in both editions or neither")
+        if item["bn"]["visuals"] != item["en"]["visuals"]:
+            errors.append(f"{slug}: compact visual types, row counts and bar values must match in both editions")
         item["date"], item["category"] = item["bn"].get("date"), item["bn"]["category"]
         if item["bn"].get("published_at"):
             item["published_at"] = item["bn"]["published_at"]
@@ -663,6 +671,21 @@ def is_forward(path):
 
 
 def main():
+    if "--check-pair" in sys.argv:
+        slugs = sys.argv[sys.argv.index("--check-pair") + 1:]
+        if not slugs or any(s.startswith("-") for s in slugs):
+            print("Usage: python3 tools/build-ebr.py --check-pair SLUG [SLUG ...]")
+            return 1
+        posts, errors, waiting = load_posts(set(slugs))
+        errors += waiting
+        for post in posts:
+            if not post.get("published_at") and "--allow-date-only" not in sys.argv:
+                errors.append(f"{post['slug']}: record the actual publication timestamp")
+        if errors:
+            print("Please fix:\n  " + "\n  ".join(errors))
+            return 1
+        print(f"{len(posts)} complete bilingual pair(s) validated; no pages written.")
+        return 0
     posts, errors, waiting = load_posts()
     legacy, more = load_legacy({p[l]["url"] for p in posts for l in LANGS})
     errors += more
@@ -678,7 +701,9 @@ def main():
     build_lists(items)
     build_posts(items)
     build_pages()
-    n = restyle_all()
+    # Routine publishing never rewrites legacy HTML. Shared navigation changes
+    # can be deliberately propagated with --restyle-legacy.
+    n = restyle_all() if "--restyle-legacy" in sys.argv else 0
     for tool in ("rebuild-publication-index.py", "build-sitemap.py"):
         subprocess.run([sys.executable, str(ROOT / "tools" / tool)], check=True)
     print(f"{len(items)} articles listed; {len(written)} page(s) written, of which {n} older article(s)")

@@ -64,3 +64,50 @@ To move one to Markdown, create `bn/<slug>.md` and `en/<slug>.md` with the same 
     pip install markdown pyyaml
     python3 tools/build-ebr.py --check
     python3 tools/build-ebr.py
+
+## Fast route (approved article only)
+
+Copy `_template.md` for Bangla and `_template-en.md` for English. Both are
+source templates, not publishable drafts. Place the approved full text in both
+files, using the same slug and real publication timestamp. Use
+`python3 tools/build-ebr.py --check-pair SLUG [SLUG ...]` to validate only the
+selected pairs (metadata, completeness of the pair, compact visuals and
+timestamps), without reading the legacy archive or writing any page. It is not
+a factual or translation-quality check. For a correction to a previously published date-only article, put `--allow-date-only` before `--check-pair`; never invent a historical timestamp. Review citations, rights, editorial
+classification, caption/source and uncertainty manually. Commit both editions
+and any necessary queue entry together. The existing main-branch build handles
+listings and deployment; do not regenerate or commit the whole site manually.
+Routine builds leave legacy HTML alone. For an intentional shared-masthead/footer
+maintenance operation, explicitly run `python3 tools/build-ebr.py --restyle-legacy`
+and inspect its diff. No scheduled or unapproved publishing.
+
+## Compact figures
+
+Optional `ebr-visual` fenced JSON blocks render as responsive static HTML with
+the existing visual stylesheet. Use one only where it clarifies evidence.
+Provide a localized title and caption (including source, scope, unit, uncertainty
+or illustrative status as applicable). Keep both language editions equivalent.
+Example values below are **fictional demonstrations**, never evidence.
+
+```ebr-visual
+{"type":"bars","title":"Illustrative comparison","unit":"Hypothetical hours","items":[["A",2],["B",5]],"caption":"Fictional example, not measured data."}
+```
+
+Other types use two-string rows:
+
+- `timeline`: date/period and documented event; order rows chronologically.
+- `process`: step and explanation, in actual sequence.
+- `comparison`: comparable label and detail; use when juxtaposition aids understanding.
+- `bars`: label and nonnegative number with a common unit (zero baseline).
+- `burden`: illustrative calculator with shared local controls and static fallback.
+
+```ebr-visual
+{"type":"burden","title":"Administrative costs","visits":3,"fare":150,"income":600,"fees":200,"caption":"Hypothetical example in taka; not a study estimate. Excludes unmeasured losses."}
+```
+
+Existing handwritten figures, SVG charts and custom interactions remain
+supported and untouched. Use them when compact components cannot communicate
+the evidence faithfully. No forced visual quotas, invented data or generic
+decorative diagrams. Preview charts and interactive controls when used.
+The compact checker verifies types, row counts and numeric values across
+editions; human review must verify translated meaning, units and sources.
