@@ -55,6 +55,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | S. M. Sultan’s Imagined World: Bengal’s Agrarian Civilization, Human Emancipation and an Unfinished Artistic Philosophy | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired live deployment; confirm artwork rights before adding reproductions. |
 
+| Thomas Sankara: The Dream of Decolonial Emancipation and the Democratic Contradictions of Revolution | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired deployment; revisit the full 2026 vaccination study and evidence on land reform if substantive corrections arise. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
