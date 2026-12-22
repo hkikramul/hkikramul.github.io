@@ -3,7 +3,7 @@ name: Build East Bengal Renaissance
 on:
   push:
     branches: [main]
-    paths: ["content/ebr/**", "tools/build-ebr.py", "tools/ebr_visuals.py", "tools/test_ebr_visuals.py", "content/academic/**", "tools/build-academic.py"]
+    paths: ["content/ebr/**", "tools/build-ebr.py", "tools/ebr_visuals.py", "tools/test_ebr_visuals.py", "tools/ebr_assets.py", "tools/test_ebr_assets.py", "assets/editorial-visuals.css", "assets/editorial-visuals.js", "east-bengal-renaissance/site.css", ".github/workflows/ebr-build.yml", "content/academic/**", "tools/build-academic.py"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,7 +25,9 @@ jobs:
           python-version: "3.12"
       - run: pip install markdown==3.11.4 pyyaml==6.0.3
       - name: Validate compact editorial figures
-        run: python3 tools/test_ebr_visuals.py
+        run: |
+          python3 tools/test_ebr_visuals.py
+          python3 tools/test_ebr_assets.py
       - name: Build
         run: |
           set -o pipefail
@@ -38,11 +40,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git add -A
-          if git diff --cached --quiet; then echo "Nothing to publish"; exit 0; fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Build East Bengal Renaissance pages"
-          git pull --rebase origin main
-          git push
+          if git diff --cached --quiet; then
+            echo "No generated changes; publish updated assets"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Build East Bengal Renaissance pages"
+            git pull --rebase origin main
+            git push
+          fi
           # A push made by a workflow does not start a Pages build on its own.
           gh api -X POST "repos/${{ github.repository }}/pages/builds"
