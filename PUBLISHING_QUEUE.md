@@ -44,6 +44,9 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | Reimagining University Admissions in Bangladesh: From Rote Learning and Speed-Based Competition to Evidence-Based Academic Assessment | East Bengal Renaissance | Bangla + English | Published | Audit recent question papers and validate proposed scoring and equity reforms with local data. |
 
+| The Hidden Biases of the Human Mind: Are We Really Free of Bias? | East Bengal Renaissance | Bangla + English | Published | Recheck primary studies; retain evidence/illustration distinctions and accessible visuals. |
+| Beyond the D-Score: A Statistical Framework for Measuring Implicit Social Cognition Using Hierarchical Stochastic Models | East Bengal Renaissance | Bangla + English | Published (research proposal) | Audit trial-level data, then benchmark proposed models and preregister a validation pilot. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.

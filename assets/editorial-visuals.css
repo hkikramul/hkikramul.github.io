@@ -10,3 +10,36 @@ figure.editorial-visual *{box-sizing:border-box}
 @media(max-width:700px){.editorial-visual .ev-flow{grid-template-columns:1fr;gap:1.4rem}.editorial-visual .ev-flow>li:not(:last-child)::after{content:"↓";right:50%;top:auto;bottom:-1.45rem;transform:translateX(50%)}}
 @media(min-width:701px){.editorial-visual .ev-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.editorial-visual .ev-flow>li:not(:last-child)::after{content:none}.editorial-visual .ev-flow>li{counter-increment:ev}.editorial-visual .ev-flow{counter-reset:ev}.editorial-visual .ev-flow>li::before{content:counter(ev,decimal-leading-zero);font-size:.8em;color:#426959}}
 @media print{figure.editorial-visual{break-inside:avoid;background:white;color:black}}
+
+/* Science explainers: legible, responsive figures and static fallbacks. */
+.ebr-body figure.editorial-visual.ev-science{color-scheme:light;background:#f5f7f3;color:#22352f;margin:1.8rem 0;padding:clamp(.85rem,3vw,1.4rem);border:1px solid #9ca9a4;max-width:100%;font-family:inherit;line-height:1.5}
+.ev-science figcaption{color:#354d43!important;text-align:left}
+.ev-science .ev-pair,.ev-science .ev-three,.ev-science .ev-mechanism{display:grid;gap:.65rem;align-items:stretch}
+.ev-science .ev-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ev-science .ev-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ev-science .ev-mechanism{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.ev-science .ev-cell{background:#fff;border:1px solid #9aafa3;border-radius:5px;padding:.8rem;display:flex;flex-direction:column;gap:.32rem;text-align:center;justify-content:center;min-width:0}
+.ev-science .ev-cell strong{font-size:.98em;color:#234a3d}
+.ev-science .ev-cell span{font-size:.86em;color:#344e44}
+.ev-science .ev-join,.ev-science .ev-inlinearrow{color:#3e6b58;font-size:1.4rem;font-weight:700;text-align:center;padding:.2rem 0}
+.ev-science .ev-center{max-width:65%;margin:auto}
+.ev-science .ev-barrow{margin:.75rem 0}
+.ev-science .ev-label{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;flex-wrap:wrap;font-size:.9em}
+.ev-science .ev-label strong{color:#234a3d;font-variant-numeric:tabular-nums}
+.ev-science .ev-track{height:1.18rem;border-radius:.18rem;background:#dfe8e1;margin-top:.35rem;overflow:hidden}
+.ev-science .ev-bar{height:100%;background:#386c55;border-radius:.15rem}
+.ev-science .ev-bar-alt{background:#4776a8}
+.ev-science .ev-result{margin-top:1rem;padding-top:.7rem;border-top:1px solid #9bb2a5}
+.ev-science .ev-trends{display:grid;gap:.35rem;font-size:.92em}
+.ev-science .ev-trends>div{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.2rem .8rem;padding:.55rem .65rem;background:white;border:1px solid #d3dfd6;border-radius:4px}
+.ev-science .ev-toward{color:#28603e}.ev-science .ev-stable{color:#485964}.ev-science .ev-away{color:#924a24}
+.ev-science .ev-stat{display:grid;gap:.2rem;text-align:center;margin:.5rem auto;color:#234a3d}.ev-science .ev-stat strong{font-size:1.65em}.ev-science .ev-stat span{font-size:.87em}
+.ev-science .ev-equation{padding:.75rem .45rem;text-align:center;font-size:clamp(.92rem,2.5vw,1.15rem);font-weight:650;background:#e0ebe4;border:1px solid #a4b8ac;border-radius:5px;overflow-wrap:anywhere;color:#22352f}
+.ev-science svg{display:block;width:100%;height:auto;max-width:100%;margin:.55rem auto}
+.ev-science .ev-legend{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;font-size:.8em}
+.ev-science .ev-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:.5rem 0 1rem}
+.ev-science .ev-controls[hidden]{display:none}
+.ev-science .ev-controls label{display:grid;grid-template-columns:1fr auto;gap:.35rem;font-size:.88em}
+.ev-science .ev-controls input{grid-column:1/-1;min-width:0;width:100%;accent-color:#386c55}
+.ev-science .ev-controls output{font-variant-numeric:tabular-nums;font-weight:700}
+@media(max-width:480px){.ev-science .ev-three,.ev-science .ev-controls{grid-template-columns:1fr}.ev-science .ev-cell{padding:.6rem .45rem}.ev-science .ev-center{max-width:100%}.ev-science .ev-mechanism{grid-template-columns:1fr}.ev-science .ev-inlinearrow{transform:rotate(90deg)}}

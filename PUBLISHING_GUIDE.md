@@ -17,6 +17,9 @@ For an already prepared article that the owner asks to upload, use Fast Publishi
 
 Use Research Publishing Mode when new research, substantive revisions, complex figures or datasets require deeper verification. All evidence, bilingual, editorial review, privacy and source requirements still apply. Do not redesign, re-research approved content without cause, add decorative visuals, or undertake unrelated maintenance for a routine upload. A 1–3 minute turnaround is a target for prepared articles, not a guarantee.
 
+## Visual-first complex explainers
+Retain meaningful diagrams, flowcharts, data graphics and useful interactive explanations from the draft inside both published editions. Shorten prose where the figure communicates better. Use the shared editorial visual system, mark hypothetical numbers and proposed models clearly, preserve sources and uncertainty, and retain a static fallback. Check rendered figures and mobile readability, not merely the presence of links. Simple news and opinion need no forced visuals.
+
 ## One home per article
 Choose the destination before drafting. Link from other sites with a title and short introduction. Preserve original publication dates and sources. Record a substantive revision date only when the content changes. Keep existing reader controls and accessible layouts.
 

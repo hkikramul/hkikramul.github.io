@@ -31,6 +31,10 @@ Long articles (1,500 words and four sections or more) get a contents list by the
 
 Sources are footnotes: `claim.[^1]` in the text and `[^1]: Author, Title…` at the end.
 
+## Visual-first explainers
+
+Write informative figures directly in the Markdown with `<figure class="editorial-visual" data-editorial-visual="chart">` and a localized `figcaption`. Use the shared `/assets/editorial-visuals.css`; the builder loads it automatically when needed. Accessible inline diagrams and charts can use SVG or HTML/CSS. Label observed data, hypothetical examples and proposed designs distinctly. Both languages need equivalent visuals and meaningful labels. For the supported reliability calculator, the builder loads `/assets/editorial-visuals.js`; the static default remains understandable without JavaScript.
+
 ## Changing the site
 
 - Menu, tagline, footer, topics, posts per page: `site.json`

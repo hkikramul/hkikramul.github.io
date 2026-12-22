@@ -425,6 +425,10 @@ def build_posts(items):
                   "publisher": {"@type": "Organization", "name": SITE["en"]["name"], "url": ORIGIN + BASE}}
             head = (f'<meta property="og:image" content="{esc(share)}"><meta property="article:published_time" content="{i["date"]}">'
                     f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
+            if 'data-editorial-visual=' in p["body"]:
+                head += '<link rel="stylesheet" href="/assets/editorial-visuals.css">'
+            if 'data-ev-calculator=' in p["body"]:
+                head += '<script defer src="/assets/editorial-visuals.js"></script>'
             figure = ""
             if image:
                 cap = f'<figcaption>{esc(p["image_credit"])}</figcaption>' if p.get("image_credit") else ""
