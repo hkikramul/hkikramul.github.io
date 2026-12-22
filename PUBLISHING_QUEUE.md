@@ -49,6 +49,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | The Social and Political Significance of Profanity: Language of Resistance or Reproduction of Domination? | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired live deployment and revisit if Bengali-language empirical evidence becomes available. |
 
+| The Wars of Identity and the Displacement of Class Politics: Ideological Tribalism and the Political Economy of Oligarchic Domination in Bangladesh | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired live deployment; test hypotheses against political speech, labour and financing evidence. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
