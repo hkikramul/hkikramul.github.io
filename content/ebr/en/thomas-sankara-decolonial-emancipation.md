@@ -3,9 +3,9 @@ title: "Thomas Sankara: The Dream of Decolonial Emancipation and the Democratic 
 date: 2026-12-21
 category: politics
 summary: "A birthday feature examining Thomas Sankara's thought on agriculture, land reform, public health, women's emancipation and economic self-determination, and the contradictions of his government concerning workers' rights and democracy."
-image: "https://upload.wikimedia.org/wikipedia/commons/6/66/CIA_photo_of_Thomas_Sankara.png"
-image_alt: "Archival portrait of Thomas Sankara from 1984"
-image_credit: "Thomas Isidore Noël Sankara (21 December 1949 – 15 October 1987). Photo: U.S. Central Intelligence Agency, 6 September 1984; Wikimedia Commons, public domain in the United States."
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Thomas_Sankara_photo.png"
+image_alt: "Historical portrait of Thomas Sankara by Sam Manuel"
+image_credit: "Thomas Sankara (1949–1987). Photo: Sam Manuel / The Militant, published 30 October 1987; Wikimedia Commons, public domain in the United States."
 ---
 
 *Political economy and history · Birthday feature and critical analysis*
@@ -163,7 +163,7 @@ People become truly free when they have not only security in food, health, educa
 
 On Sankara's birthday, the most meaningful tribute is not to turn him into an infallible hero, but to examine his aspirations, achievements and contradictions with equal honesty.
 
-*Editorial note:* This is a critical intellectual biography based on selected sources, not a quantitative evaluation of the entire government or its development programme. Some widely circulated figures for increases in agricultural output and literacy have been excluded because they were not sufficiently verified. The public abstract and accessible preview of the 2026 vaccination study have been used; the full paper has not been independently audited. Artificial intelligence assisted preparation and translation; publication is subject to editorial approval. [Archive image source and licence](https://commons.wikimedia.org/wiki/File:CIA_photo_of_Thomas_Sankara.png).
+*Editorial note:* This is a critical intellectual biography based on selected sources, not a quantitative evaluation of the entire government or its development programme. Some widely circulated figures for increases in agricultural output and literacy have been excluded because they were not sufficiently verified. The public abstract and accessible preview of the 2026 vaccination study have been used; the full paper has not been independently audited. Artificial intelligence assisted preparation and translation; publication is subject to editorial approval. [Archive image source and licence](https://commons.wikimedia.org/wiki/File:Thomas_Sankara_photo.png).
 
 [^1]: United Nations General Assembly, 4 October 1984, [Thomas Sankara, official meeting record A/39/PV.20](https://digitallibrary.un.org/record/69548/files/A_39_PV.20-EN.pdf).
 [^2]: Burkina Faso Presidency, [Thomas Sankara](https://www.presidencedufaso.bf/thomas-sankara/); Ernest Harsch (2014), [Thomas Sankara: An African Revolutionary](https://www.ohioswallow.com/9780821421260/thomas-sankara/), Ohio University Press; Patrick Royer (2021), [The Colonial History of Burkina Faso](https://doi.org/10.1093/acrefore/9780190277734.013.614), Oxford Research Encyclopedia of African History.
