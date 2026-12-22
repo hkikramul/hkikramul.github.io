@@ -75,3 +75,5 @@ Archive review is a continuing editorial task: published work is reviewed in top
 | How AI Models Work: A Statistical Perspective | East Bengal Renaissance (moved from East Bengal Bijnan Parishad, 9 Dec 2026) | English | Published | Check source links and update if model-training practices materially change |
 
 | A Simple Way to Work with Claude | East Bengal Bijnan Parishad | Bangla + English | Retired | Removed 9 Dec 2026: fits no brand role; old URL forwards to the East Bengal Bijnan Parishad home |
+
+| Development, Displacement and Democracy: Political Economy and Human Rights in East Bengal | East Bengal Renaissance — Integrated Research Observatory | Bangla (bilingual title) | Published (source) | Verify live build; start with documentary review and a feasible case study. |
