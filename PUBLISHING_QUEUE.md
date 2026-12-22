@@ -65,6 +65,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | When Artificial Intelligence Pursues Its Own Goals: Creativity, Autonomy and the Crisis of Human Control | East Bengal Renaissance | Bangla + optional English | Published (source) | Verify deployment; review full incident investigation if available. |
 
+| ভালোবাসার অর্থ কি নিজের স্বাধীনতা হারিয়ে ফেলা? | East Bengal Renaissance | Bangla | Published (source) | Verify live deployment; retain the fictional examples and philosophical interpretation. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
