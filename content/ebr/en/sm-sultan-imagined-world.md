@@ -17,6 +17,8 @@ But is the world he painted a lost past of Bengal? Or is it an imagined future t
 
 Exploring this question takes us into the heart of Sultan’s life and art.
 
+<figure class="editorial-visual ev-photo" data-editorial-visual="photograph"><img src="/east-bengal-renaissance/images/editorial/sultan-art-academy.webp" width="960" height="540" loading="lazy" decoding="async" alt="Children learning to paint at S. M. Sultan's academy, 2018."><figcaption>Children learning to paint at S. M. Sultan's academy, 2018. Context for his educational legacy; not a photograph from the artist's lifetime. <a href="https://commons.wikimedia.org/wiki/File:House_of_SM_Sultan.jpg">Jubair1985 / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized and converted to WebP.</figcaption></figure>
+
 ## From Lal Mia to S. M. Sultan
 
 Born into a working family in Machimdia village, Narail, Lal Mia followed an unconventional path to becoming an artist. With the support of Shahid Suhrawardy, he gained access to formal art education in Calcutta, but left without completing his degree. He travelled across parts of the subcontinent, Pakistan, the United States and Europe before eventually returning home.[^2]

@@ -37,6 +37,14 @@
       const amounts = {travel:v.visits*v.fare, lost:v.visits*v.income, other:v.fees};
       const total = Object.values(amounts).reduce((a,b)=>a+b,0);
       q('[data-burden-total]').textContent = fmt(total);
+      const scale = 10*(v.fare+v.income)+v.fees;
+      el.querySelectorAll('[data-projection-cost]').forEach(out => {
+        const visits = Number(out.dataset.projectionCost);
+        const estimate = visits*(v.fare+v.income)+v.fees;
+        out.textContent = fmt(estimate);
+        const bar = q('[data-projection-bar="'+visits+'"]');
+        if (bar) bar.style.width = (scale ? 100*estimate/scale : 0) + '%';
+      });
       Object.entries(amounts).forEach(([key, value]) => {
         q('[data-burden-amount="' + key + '"]').textContent = fmt(value);
         const width = (total ? 100*value/total : 0) + '%';

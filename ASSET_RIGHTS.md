@@ -38,3 +38,9 @@ Public notices and source links: /reuse-privacy.html and /east-bengal-renaissanc
 - `east-bengal-renaissance/images/census-series-ep1-card-bn.jpg` — original East Bengal Renaissance social card for episode 1 of the census and survey history series; drawn in code with no photographs or third-party images (JPEG export of the 1080 × 1350 PNG). Default original-content terms.
 
 - `east-bengal-renaissance/images/1971-women-protest.jpg` — archival black-and-white photograph of a women's protest with placards ("বাংলাদেশ মুক্ত কর"), supplied by the site owner for the Birangona testimony feature. Photographer, date, place and license have not been verified; no open license is claimed. Re-encoded only.
+
+## Inline editorial photographs (Storytelling 3)
+- `east-bengal-renaissance/images/editorial/chi-cadet-lab.webp` — A junaid alam khan, https://commons.wikimedia.org/wiki/File:Cadet_computer_lab.JPG, Public domain. Resized and converted to WebP; no implication of study participation or endorsement.
+- `east-bengal-renaissance/images/editorial/chi-language-day.webp` — Frameofashik, https://commons.wikimedia.org/wiki/File:International_Mother_Language_Day_431.jpg, CC BY-SA 4.0. Resized and converted to WebP; no implication of study participation or endorsement.
+- `east-bengal-renaissance/images/editorial/admissions-curzon-hall.webp` — Tanvir Rahat, https://commons.wikimedia.org/wiki/File:Curzon_Hall,_University_of_Dhaka,_Dhaka.jpg, CC BY-SA 4.0. Resized and converted to WebP; no implication of study participation or endorsement.
+- `east-bengal-renaissance/images/editorial/sultan-art-academy.webp` — Jubair1985, https://commons.wikimedia.org/wiki/File:House_of_SM_Sultan.jpg, CC BY-SA 4.0. Resized and converted to WebP; no implication of study participation or endorsement.

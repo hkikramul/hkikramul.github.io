@@ -11,6 +11,8 @@ Bangladesh debates university admissions every year. Yet much of the discussion 
 
 How quickly a student answers, how many isolated facts they remember and how well they have mastered test-taking strategies are not identical to their capacity for university-level learning, research and problem-solving. Admissions should therefore be considered a problem of educational measurement and educational philosophy, not merely administration.
 
+<figure class="editorial-visual ev-photo" data-editorial-visual="photograph"><img src="/east-bengal-renaissance/images/editorial/admissions-curzon-hall.webp" width="960" height="540" loading="lazy" decoding="async" alt="Curzon Hall, University of Dhaka, 2022."><figcaption>Curzon Hall, University of Dhaka, 2022. Context for higher education; not an admission examination scene. <a href="https://commons.wikimedia.org/wiki/File:Curzon_Hall,_University_of_Dhaka,_Dhaka.jpg">Tanvir Rahat / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized and converted to WebP.</figcaption></figure>
+
 ## What should an admissions test measure?
 
 Readiness for higher education has at least five dimensions: foundational subject knowledge, logical reasoning, analytical and problem-solving skills, reading comprehension and communication, and application of knowledge in unfamiliar situations. Their relative importance varies by field. An admissions test cannot determine an individual's overall intelligence or human worth. A score is an imperfect measurement of particular competencies under specified conditions.
@@ -29,6 +31,8 @@ Under the published GST cluster admission instructions for 2026–27, candidates
 | SAT Math | 44 questions | 70 minutes | About 95 seconds |
 
 *Source: published admission instructions and College Board. Calculated by dividing allotted time by question count. Question length, difficulty and assessment purpose differ; this is not a direct comparison of test quality.*
+
+<figure class="editorial-visual ev-science ev-time" data-editorial-visual="bar-chart"><strong class="ev-title">Average allotted seconds per question</strong><div class="ev-time-row"><span>GST MCQ</span><div class="ev-track" aria-hidden="true"><div class="ev-bar" style="width:36%"></div></div><strong>36 s</strong></div><div class="ev-time-row"><span>Dhaka University MCQ</span><div class="ev-track" aria-hidden="true"><div class="ev-bar" style="width:45%"></div></div><strong>45 s</strong></div><div class="ev-time-row"><span>SAT Reading & Writing</span><div class="ev-track" aria-hidden="true"><div class="ev-bar" style="width:71%"></div></div><strong>71 s</strong></div><div class="ev-time-row"><span>SAT Math</span><div class="ev-track" aria-hidden="true"><div class="ev-bar" style="width:95%"></div></div><strong>95 s</strong></div><figcaption>Calculated from the preceding table; GST assumes one mark per question, SAT values are rounded. Question difficulty and exam purpose vary; not a comparison of test quality.</figcaption></figure>
 
 In psychometrics, *test speededness* concerns situations in which a time limit may prevent candidates from demonstrating the competence the test is intended to measure. Rapid decisions matter in some professions, but depth of reasoning often matters more in research, mathematics, literature or philosophy. Appropriate timing should be evaluated empirically through item response times, rates of unfinished questions and assessment outcomes.
 

@@ -17,6 +17,8 @@ summary: "প্রথম বৃক্ষরোপণ, চর দখল এব�
 
 এই প্রশ্নের উত্তর অনুসন্ধানের মধ্য দিয়েই সুলতানের জীবন ও শিল্পের গভীরে প্রবেশ করা সম্ভব।
 
+<figure class="editorial-visual ev-photo" data-editorial-visual="photograph"><img src="/east-bengal-renaissance/images/editorial/sultan-art-academy.webp" width="960" height="540" loading="lazy" decoding="async" alt="এস এম সুলতানের শিল্প একাডেমিতে শিশুরা ছবি আঁকা শিখছে, ২০১৮।"><figcaption>এস এম সুলতানের শিল্প একাডেমিতে শিশুরা ছবি আঁকা শিখছে, ২০১৮। তাঁর শিল্পশিক্ষার উত্তরাধিকারের প্রাসঙ্গিক আলোকচিত্র; শিল্পীর জীবদ্দশার ছবি নয়। <a href="https://commons.wikimedia.org/wiki/File:House_of_SM_Sultan.jpg">Jubair1985 / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · আকার পরিবর্তন ও WebP রূপান্তর.</figcaption></figure>
+
 ## লাল মিয়া থেকে এস এম সুলতান
 
 নড়াইলের মাছিমদিয়া গ্রামের একটি শ্রমজীবী পরিবারে জন্ম নেওয়া লাল মিয়ার শিল্পী হয়ে ওঠার পথটি প্রচলিত ছিল না। কলকাতায় শাহেদ সোহরাওয়ার্দীর সান্নিধ্যে তিনি প্রাতিষ্ঠানিক শিল্পশিক্ষার সুযোগ পেয়েছিলেন। কিন্তু ডিগ্রি সম্পন্ন না করেই বেরিয়ে পড়েন। ভারতবর্ষের বিভিন্ন অঞ্চল, পাকিস্তান, যুক্তরাষ্ট্র ও ইউরোপ ভ্রমণ করেন। পরবর্তী সময়ে ফিরে আসেন নিজের জন্মভূমিতে।[^2]

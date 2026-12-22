@@ -27,3 +27,7 @@ Review date: 21 December 2026 (Las Vegas local date). Scope: EBR's consolidated 
 ## Review boundary
 
 This is a source-level inventory, not an individual rendered design audit of all 396 pages. A shared CSS rollout is not equivalent to a bespoke redesign of each archived article. Prioritise complex science, policy and research articles for further subject-specific review; do not force diagrams onto short opinion, satire or straightforward news. Inspect individual figures and check data provenance, localised captions, responsiveness and interactive controls before making substantive revisions. Do not create invented quantitative charts or add images with unverified rights. No additional publication schedule has been created.
+
+
+## Storytelling 3
+Shared paper and wider embedded figure measure across generated articles; new contextual photographs in paired CHI, university admission and S. M. Sultan editions. CHI scenario comparator is illustrative, admission bar chart uses existing table only. Other articles inherit shared presentation; bespoke image/graphic review of the rest remains outstanding.

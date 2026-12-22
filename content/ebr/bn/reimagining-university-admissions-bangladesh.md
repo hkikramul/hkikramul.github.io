@@ -11,6 +11,8 @@ summary: 'ভর্তি পরীক্ষার প্রশ্নের ম�
 
 একজন শিক্ষার্থী কত দ্রুত উত্তর দিতে পারেন, কত বিচিত্র তথ্য মুখস্থ রাখতে পারেন এবং পরীক্ষার কৌশল কতটা রপ্ত করেছেন—এসবের সঙ্গে তাঁর বিশ্ববিদ্যালয় পর্যায়ে জ্ঞান অর্জন, গবেষণা ও সমস্যা সমাধানের সক্ষমতার পার্থক্য রয়েছে। ভর্তি পরীক্ষাকে তাই শুধু প্রশাসনিক নয়, পরিমাপবিজ্ঞান ও শিক্ষাদর্শনের প্রশ্ন হিসেবেও দেখতে হবে।
 
+<figure class="editorial-visual ev-photo" data-editorial-visual="photograph"><img src="/east-bengal-renaissance/images/editorial/admissions-curzon-hall.webp" width="960" height="540" loading="lazy" decoding="async" alt="ঢাকা বিশ্ববিদ্যালয়ের কার্জন হল, ২০২২।"><figcaption>ঢাকা বিশ্ববিদ্যালয়ের কার্জন হল, ২০২২। উচ্চশিক্ষার প্রাতিষ্ঠানিক প্রেক্ষাপট; ভর্তি পরীক্ষার দৃশ্য নয়। <a href="https://commons.wikimedia.org/wiki/File:Curzon_Hall,_University_of_Dhaka,_Dhaka.jpg">Tanvir Rahat / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · আকার পরিবর্তন ও WebP রূপান্তর.</figcaption></figure>
+
 ## কী পরিমাপ করার জন্য ভর্তি পরীক্ষা?
 
 উচ্চশিক্ষার প্রস্তুতির অন্তত পাঁচটি মাত্রা আছে: বিষয়ভিত্তিক মৌলিক জ্ঞান, যৌক্তিক চিন্তা, বিশ্লেষণ ও সমস্যা সমাধান, পাঠ অনুধাবন ও যোগাযোগ, এবং নতুন পরিস্থিতিতে জ্ঞানের প্রয়োগ। বিষয়ভেদে এসবের গুরুত্ব ভিন্ন। একজন শিক্ষার্থীর সামগ্রিক বুদ্ধিমত্তা বা মানবিক মূল্য নির্ধারণ ভর্তি পরীক্ষার কাজ নয়। একজনের স্কোর কেবল নির্ধারিত পরিস্থিতিতে কিছু নির্দিষ্ট দক্ষতার অসম্পূর্ণ পরিমাপ।
@@ -29,6 +31,8 @@ summary: 'ভর্তি পরীক্ষার প্রশ্নের ম�
 | SAT Math | ৪৪ প্রশ্ন | ৭০ মিনিট | প্রায় ৯৫ সেকেন্ড |
 
 *উৎস: প্রকাশিত ভর্তি নির্দেশিকা ও College Board। সময় ভাগ করে হিসাব করা হয়েছে। প্রশ্নের দৈর্ঘ্য, জটিলতা ও পরীক্ষার উদ্দেশ্য ভিন্ন; এটি পরীক্ষার গুণগত মানের সরাসরি তুলনা নয়।*
+
+<figure class="editorial-visual ev-science ev-time" data-editorial-visual="bar-chart"><strong class="ev-title">গড় সময়: প্রতি প্রশ্নে কত সেকেন্ড?</strong><div class="ev-time-row"><span>গুচ্ছ MCQ</span><div class="ev-track" aria-hidden="true"><div class="ev-bar" style="width:36%"></div></div><strong>৩৬ সেকেন্ড</strong></div><div class="ev-time-row"><span>ঢাবি MCQ</span><div class="ev-track" aria-hidden="true"><div class="ev-bar" style="width:45%"></div></div><strong>৪৫ সেকেন্ড</strong></div><div class="ev-time-row"><span>SAT Reading & Writing</span><div class="ev-track" aria-hidden="true"><div class="ev-bar" style="width:71%"></div></div><strong>৭১ সেকেন্ড</strong></div><div class="ev-time-row"><span>SAT Math</span><div class="ev-track" aria-hidden="true"><div class="ev-bar" style="width:95%"></div></div><strong>৯৫ সেকেন্ড</strong></div><figcaption>উপরের সারণির হিসাব; গুচ্ছে প্রশ্নপ্রতি এক নম্বর ধরে, SAT-এর মান আনুমানিক। প্রশ্নের কঠিনতা ও পরীক্ষার উদ্দেশ্য ভিন্ন; পরীক্ষার মানের তুলনা নয়।</figcaption></figure>
 
 মনোমিতির ভাষায় *test speededness* এমন পরিস্থিতি বোঝায়, যেখানে সময়ের সীমাবদ্ধতা পরীক্ষার্থীর লক্ষ্যভুক্ত দক্ষতা প্রদর্শনের পথে বাধা হয়ে দাঁড়াতে পারে। দ্রুত সিদ্ধান্ত কিছু পেশায় গুরুত্বপূর্ণ হলেও গবেষণা, গণিত, সাহিত্য বা দর্শনে যুক্তির গভীরতা অনেক ক্ষেত্রে বেশি গুরুত্বপূর্ণ। কতটা সময় যথাযথ, তা প্রশ্নভিত্তিক উত্তর দেওয়ার সময়, অসমাপ্ত প্রশ্নের হার ও ফলাফলের ওপর পরীক্ষামূলক গবেষণা করে নির্ধারণ করা উচিত।
 

@@ -34,7 +34,7 @@ OUT = ROOT / SITE["base"].strip("/")
 ORIGIN, BASE = SITE["origin"], SITE["base"]
 CATS = SITE["categories"]
 LANGS = ("bn", "en")
-VERSION = "20261224-v2"
+VERSION = "20261224-v3"
 CARD = BASE + "share-card.jpg"
 DHAKA = ZoneInfo("Asia/Dhaka")
 BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
@@ -522,9 +522,9 @@ def build_posts(items):
             head = (f'<meta property="og:image" content="{esc(share)}"><meta property="article:published_time" content="{esc(published)}">'
                     f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
             if 'data-editorial-visual=' in p["body"]:
-                head += '<link rel="stylesheet" href="/assets/editorial-visuals.css?v=story2">'
+                head += '<link rel="stylesheet" href="/assets/editorial-visuals.css?v=story3">'
             if 'data-ev-calculator=' in p["body"]:
-                head += '<script defer src="/assets/editorial-visuals.js?v=story2"></script>'
+                head += '<script defer src="/assets/editorial-visuals.js?v=story3"></script>'
             figure = ""
             if image:
                 cap = f'<figcaption>{esc(p["image_credit"])}</figcaption>' if p.get("image_credit") else ""
@@ -536,7 +536,7 @@ def build_posts(items):
             if at:
                 near += f'<a rel="next" href="{href(mine[at - 1][lang]["url"])}"><span>{t["next"]}</span>{esc(mine[at - 1][lang]["title"])}</a>'
             fb = "https://www.facebook.com/sharer/sharer.php?u=" + url
-            main = (f'<main id="main" class="ebr-in"><article class="ebr-post"><header><h1>{esc(p["title"])}</h1>{line(i, lang)}'
+            main = (f'<main id="main" class="ebr-in ebr-feature"><article class="ebr-post"><header><h1>{esc(p["title"])}</h1>{line(i, lang)}'
                     f'<div class="ebr-meta">{esc(p.get("author") or t["desk"])}{upd}</div>{writing_note(i, lang)}<p class="ebr-deck">{esc(p["summary"])}</p></header>{figure}'
                     f'<div class="ebr-body">{render_md(p["body"], lang)}</div>'
                     f'<div class="ebr-share"><a href="{esc(fb)}" rel="noopener">{"ফেসবুকে " if lang == "bn" else ""}{t["share"]}{" on Facebook" if lang == "en" else ""}</a>'
