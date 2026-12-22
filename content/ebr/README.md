@@ -108,3 +108,8 @@ the evidence faithfully. No forced visual quotas, invented data or generic
 decorative diagrams. Preview charts and interactive controls when used.
 The compact checker verifies types, row counts and numeric values across
 editions; human review must verify translated meaning, units and sources.
+
+
+## Mathematical typesetting (KaTeX)
+
+Write inline TeX as `\(x_i\)` and display TeX on its own paragraph as `\[ \frac{a}{b} \]` (or `$$ ... $$`). Use explicit math delimiters rather than single dollar signs, which can indicate currency. Do not include blank lines inside one equation. The Markdown builder protects TeX from Markdown punctuation and loads locally hosted KaTeX only when there is math. In custom HTML figures, use a span with `class="ebr-math"` and `data-ebr-math="TeX"`; add `class="ebr-math ebr-math-display"`, `data-ebr-display="true"` and `tabindex="0"` for display equations. Keep a readable text fallback and explain symbols in prose. Never introduce equations merely for decoration or change the model when reformatting. The page paper remains visible behind the equation; wide displays scroll horizontally and KaTeX supplies MathML.

@@ -131,3 +131,6 @@ Adopt an explicitly people-centred, evidence-led, theory-pluralist, multi-method
 
 ### Integrated magazine visuals
 Use the shared warm-paper magazine layout. Place relevant photographs, custom diagrams and sourced charts within the article at the point of discussion, not in detached white panels. Verify photo subject and license, credit visibly in both editions, distinguish contextual images from study material, and preserve original prose, methodological caveats, accessibility and responsive behavior. Do not invent data or add filler images; choose an appropriate visual form for each article and distinguish a site-wide style change from individual visual review.
+
+### Mathematical typesetting
+Use locally hosted KaTeX on math-bearing EBR articles only. Use explicit TeX delimiters in Markdown per content/ebr/README.md; preserve meaningful formula fallbacks, mathematical definitions, assumptions and equation semantics, and keep both existing language editions equivalent. Do not put math on a separate white card, invent equations for nontechnical writing or add missing historic translations. Review existing legacy articles individually before editing.

@@ -157,7 +157,7 @@ The following model illustrates how AI's functional autonomy, external capabilit
 
 The simple mathematical structure is:
 
-**R = 100 × A × C × (1 − H)**
+<span class="ebr-math ebr-math-display" data-ebr-math="R=100\times A\times C\times(1-H)" data-ebr-display="true" tabindex="0">R = 100 × A × C × (1 − H)</span>
 
 Here A denotes autonomy, C external capability and H effectiveness of human oversight. Each ranges from zero to one.
 

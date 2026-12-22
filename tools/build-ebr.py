@@ -26,6 +26,10 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import markdown
 import yaml
 from ebr_visuals import expand_visuals
+from markdown.extensions import Extension
+from markdown.inlinepatterns import InlineProcessor
+from markdown.util import AtomicString
+from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "content" / "ebr"
@@ -155,8 +159,35 @@ def read_md(path):
     return {k: v for k, v in meta.items() if v not in (None, "")}, m[2]
 
 
+# Protect TeX before Markdown escapes, emphasis and smart punctuation.
+class MathInlineProcessor(InlineProcessor):
+    def __init__(self, pattern, display=False):
+        super().__init__(pattern)
+        self.display = display
+
+    def handleMatch(self, m, data):
+        tex = m.group(1).strip()
+        if not tex:
+            return None, None, None
+        node = ET.Element("span", {"class": "ebr-math" + (" ebr-math-display" if self.display else ""),
+                                   "data-ebr-math": tex})
+        if self.display:
+            node.set("data-ebr-display", "true")
+            node.set("tabindex", "0")
+        node.text = AtomicString(tex)
+        return node, m.start(0), m.end(0)
+
+
+class EBRMathExtension(Extension):
+    def extendMarkdown(self, md):
+        # Backtick code has priority 190, escape processing 180.
+        md.inlinePatterns.register(MathInlineProcessor(r"(?<!\\)\\\((.+?)\\\)"), "ebr_math_inline", 185)
+        md.inlinePatterns.register(MathInlineProcessor(r"(?s)(?<!\\)\\\[(.+?)\\\]", True), "ebr_math_display", 184)
+        md.inlinePatterns.register(MathInlineProcessor(r"(?s)(?<!\$)\$\$(.+?)\$\$(?!\$)", True), "ebr_math_dollars", 183)
+
+
 def render_md(text, lang):
-    md = markdown.Markdown(extensions=["extra", "sane_lists", "smarty"],
+    md = markdown.Markdown(extensions=["extra", "sane_lists", "smarty", EBRMathExtension()],
                            extension_configs={"smarty": {"smart_dashes": False}})
     body = md.convert(text)
     return body.replace('<div class="footnote">\n<hr />', f'<section class="footnote sources" id="sources"><h2>{T[lang]["foot"]}</h2>') \
@@ -300,6 +331,8 @@ def foot(lang, related="", extra=""):
 
 
 def shell(lang, *, title, desc, path, main, alt=None, current="", kind="website", head="", script="", robots=""):
+    if 'data-ebr-math=' in main:
+        head = (head or f'<meta property="og:image" content="{ORIGIN}{CARD}">') + '<link rel="stylesheet" href="/assets/vendor/katex/katex.min.css"><link rel="stylesheet" href="/assets/ebr-math.css?v=1"><script defer src="/assets/vendor/katex/katex.min.js"></script><script defer src="/assets/vendor/katex/contrib/auto-render.min.js"></script><script defer src="/assets/ebr-math.js?v=1"></script>'
     url = ORIGIN + BASE + path
     names = SITE[lang]["name"]
     full = title if title.startswith(names) else f"{title} | {names}"

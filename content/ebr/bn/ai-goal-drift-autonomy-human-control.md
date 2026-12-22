@@ -157,7 +157,7 @@ OpenAI-এর প্রাথমিক বিবরণ অনুযায়ী, �
 
 এখানে ব্যবহৃত সরল গাণিতিক কাঠামোটি হলো—
 
-**R = 100 × A × C × (1 − H)**
+<span class="ebr-math ebr-math-display" data-ebr-math="R=100\times A\times C\times(1-H)" data-ebr-display="true" tabindex="0">R = 100 × A × C × (1 − H)</span>
 
 যেখানে A হলো স্বায়ত্তশাসন, C হলো বাহ্যিক সক্ষমতা এবং H হলো মানবীয় নিয়ন্ত্রণের কার্যকারিতা। প্রতিটি চলকের মান শূন্য থেকে একের মধ্যে।
 
