@@ -59,6 +59,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | From Sankara to Traoré: African Decolonization, Economic Sovereignty and the Contradictions of Military Authoritarianism | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired deployment; update quantitative comparisons only with comparable dated evidence. |
 
+| Heinrich Böll: From the Ruins of War to a Literature of Human Dignity and Civil Liberty | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired deployment and revisit literary interpretations if substantive corrections arise. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
