@@ -53,6 +53,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | Why Are We So Angry? Human Behavior, Alienation, and the Crisis of Modern Society in East Bengal | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired live deployment; review local evidence and retain distinctions between illustrations and measured results. |
 
+| S. M. Sultan’s Imagined World: Bengal’s Agrarian Civilization, Human Emancipation and an Unfinished Artistic Philosophy | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired live deployment; confirm artwork rights before adding reproductions. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
