@@ -57,6 +57,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | Thomas Sankara: The Dream of Decolonial Emancipation and the Democratic Contradictions of Revolution | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired deployment; revisit the full 2026 vaccination study and evidence on land reform if substantive corrections arise. |
 
+| From Sankara to Traoré: African Decolonization, Economic Sovereignty and the Contradictions of Military Authoritarianism | East Bengal Renaissance | Bangla + English | Published (source) | Verify paired deployment; update quantitative comparisons only with comparable dated evidence. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
