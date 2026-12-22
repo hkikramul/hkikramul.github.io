@@ -5,15 +5,14 @@ page, archive, topics, search, RSS, sitemap and share tags are made for you.
 
 ## New article
 
-1. Copy `_template.md` to `bn/<slug>.md` and `en/<slug>.md`. The slug is the web address:
+1. Copy `_template.md` to `bn/<slug>.md`. English is optional: use `_template-en.md` in `en/<slug>.md` only if requested. The slug is the web address:
    small English letters, digits and hyphens, for example `river-rights`.
 2. Fill in the block at the top and write the text below it. Use the same `date`, `category`, `published_at`, `written_at` and
    `writing_timezone` in both files (when applicable).
 3. Commit to `main`. The "Build East Bengal Renaissance" workflow publishes
    `/east-bengal-renaissance/<slug>.html` and `<slug>-en.html`.
 
-Nothing appears until both editions exist (owner rule: Bangla and English together).
-`draft: true` also holds an article back. The repository is public, so drafts can be read there.
+The approved Bangla edition publishes without an English translation. If supplied, a published English edition is linked reciprocally; an English draft does not hold back Bangla. `draft: true` in Bangla holds the article back. The repository is public, so drafts can be read there.
 
 The same thing works from a form at https://app.pagescms.org ("EBR লেখা · বাংলা" and
 "EBR article · English"): type the same slug in both.
@@ -67,14 +66,12 @@ To move one to Markdown, create `bn/<slug>.md` and `en/<slug>.md` with the same 
 
 ## Fast route (approved article only)
 
-Copy `_template.md` for Bangla and `_template-en.md` for English. Both are
-source templates, not publishable drafts. Place the approved full text in both
-files, using the same slug and real publication timestamp. Use
-`python3 tools/build-ebr.py --check-pair SLUG [SLUG ...]` to validate only the
-selected pairs (metadata, completeness of the pair, compact visuals and
-timestamps), without reading the legacy archive or writing any page. It is not
+Copy `_template.md` for Bangla and, optionally, `_template-en.md` for English. Both are
+source templates, not publishable drafts. Use the same slug and real publication timestamp for editions that exist. Use
+`python3 tools/build-ebr.py --check-article SLUG [SLUG ...]` to validate only the
+selected articles (metadata, parity when translated, compact visuals and timestamps), without reading the legacy archive or writing any page. It is not
 a factual or translation-quality check. For a correction to a previously published date-only article, put `--allow-date-only` before `--check-pair`; never invent a historical timestamp. Review citations, rights, editorial
-classification, caption/source and uncertainty manually. Commit both editions
+classification, caption/source and uncertainty manually. Commit approved edition(s)
 and any necessary queue entry together. The existing main-branch build handles
 listings and deployment; do not regenerate or commit the whole site manually.
 Routine builds leave legacy HTML alone. For an intentional shared-masthead/footer

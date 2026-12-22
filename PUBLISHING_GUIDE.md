@@ -1,3 +1,7 @@
+## EBR language policy (owner decision, 21 December 2026)
+
+Bangla is the primary edition. English translation is optional, never a publishing prerequisite. Existing English editions remain available. Paired metadata, links and parity apply only where both editions exist. This supersedes any EBR mandatory-translation instructions below.
+
 # Two active websites: one editorial home, one academic home
 
 ## Permanent homes (21 December 2026)

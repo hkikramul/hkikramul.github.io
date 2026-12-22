@@ -214,23 +214,22 @@ def load_posts(only=None):
                 errors.append(f"{path.relative_to(ROOT)}: {e}")
                 continue
             item[lang] = {**meta, "visuals": visuals, "body": body, "url": f"{slug}{suffix(lang)}.html"}
-        if any(item.get(l, {}).get("draft") for l in LANGS):
-            waiting.append(f"{slug}: marked as draft")
+        # Bangla is the primary edition; an English translation is optional.
+        if "bn" not in item or item["bn"].get("draft"):
+            waiting.append(f"{slug}: waiting for approved Bangla edition")
             continue
-        missing = [l for l in LANGS if l not in item]
-        if missing:
-            # Owner rule: Bangla and English are published together.
-            waiting.append(f"{slug}: waiting for its {'Bangla' if missing[0] == 'bn' else 'English'} edition")
-            continue
-        if item["bn"].get("date") != item["en"].get("date") or item["bn"]["category"] != item["en"]["category"]:
-            errors.append(f"{slug}: date and category must be the same in both editions")
-        for field in ("published_at", "written_at", "writing_timezone"):
-            if item["bn"].get(field) != item["en"].get(field):
-                errors.append(f"{slug}: {field} must match in both editions")
-        if bool(item["bn"].get("writing_location")) != bool(item["en"].get("writing_location")):
-            errors.append(f"{slug}: writing_location must be supplied in both editions or neither")
-        if item["bn"]["visuals"] != item["en"]["visuals"]:
-            errors.append(f"{slug}: compact visual types, row counts and bar values must match in both editions")
+        if item.get("en", {}).get("draft"):
+            item.pop("en")
+        if "en" in item:
+            if item["bn"].get("date") != item["en"].get("date") or item["bn"]["category"] != item["en"]["category"]:
+                errors.append(f"{slug}: date and category must be the same in both editions")
+            for field in ("published_at", "written_at", "writing_timezone"):
+                if item["bn"].get(field) != item["en"].get(field):
+                    errors.append(f"{slug}: {field} must match in both editions")
+            if bool(item["bn"].get("writing_location")) != bool(item["en"].get("writing_location")):
+                errors.append(f"{slug}: writing_location must be supplied in both editions or neither")
+            if item["bn"]["visuals"] != item["en"]["visuals"]:
+                errors.append(f"{slug}: compact visual types, row counts and bar values must match in both editions")
         item["date"], item["category"] = item["bn"].get("date"), item["bn"]["category"]
         if item["bn"].get("published_at"):
             item["published_at"] = item["bn"]["published_at"]
@@ -510,7 +509,7 @@ def build_posts(items):
         for at, i in enumerate(mine):
             if not i["md"]:
                 continue
-            p, twin = i[lang], i[other(lang)]
+            p, twin = i[lang], i.get(other(lang))
             url = ORIGIN + BASE + p["url"]
             image = p.get("image")
             share = image if image and image.startswith("http") else ORIGIN + (href(image) if image else CARD)
@@ -543,7 +542,7 @@ def build_posts(items):
                     f'<button type="button" class="ebr-copylink" data-done="{t["copied"]}">{t["copy"]}</button>'
                     f'<a href="{href("editorial-policy" + suffix(lang) + ".html#corrections")}">{t["corr"]}</a></div></article>'
                     f'<nav class="ebr-near" aria-label="{t["related"]}">{near}</nav></main>')
-            write(p["url"], shell(lang, title=p["title"], desc=p["summary"], path=p["url"], main=main, alt=twin["url"], kind="article",
+            write(p["url"], shell(lang, title=p["title"], desc=p["summary"], path=p["url"], main=main, alt=twin["url"] if twin else None, kind="article",
                                   head=head, script=SHARE_JS + contents(main)))
 
 
@@ -671,10 +670,11 @@ def is_forward(path):
 
 
 def main():
-    if "--check-pair" in sys.argv:
-        slugs = sys.argv[sys.argv.index("--check-pair") + 1:]
+    if "--check-article" in sys.argv or "--check-pair" in sys.argv:
+        flag = "--check-article" if "--check-article" in sys.argv else "--check-pair"
+        slugs = sys.argv[sys.argv.index(flag) + 1:]
         if not slugs or any(s.startswith("-") for s in slugs):
-            print("Usage: python3 tools/build-ebr.py --check-pair SLUG [SLUG ...]")
+            print("Usage: python3 tools/build-ebr.py --check-article SLUG [SLUG ...]")
             return 1
         posts, errors, waiting = load_posts(set(slugs))
         errors += waiting
@@ -684,10 +684,10 @@ def main():
         if errors:
             print("Please fix:\n  " + "\n  ".join(errors))
             return 1
-        print(f"{len(posts)} complete bilingual pair(s) validated; no pages written.")
+        print(f"{len(posts)} article(s) validated (English optional); no pages written.")
         return 0
     posts, errors, waiting = load_posts()
-    legacy, more = load_legacy({p[l]["url"] for p in posts for l in LANGS})
+    legacy, more = load_legacy({p[l]["url"] for p in posts for l in LANGS if l in p})
     errors += more
     for w in waiting:
         print("Not published yet:", w)

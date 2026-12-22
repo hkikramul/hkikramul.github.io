@@ -97,10 +97,13 @@ errors = []
 for stem in sorted(pairs):
     bn = stem.with_name(stem.name + ".html")
     en = stem.with_name(stem.name + "-en.html")
-    single = (not bn.is_file() and legacy_single(bn, en)) or (not en.is_file() and legacy_single(en, bn))
+    optional_ebr = stem.parent == Path("east-bengal-renaissance") and bn.is_file() and not en.is_file()
+    single = optional_ebr or (not bn.is_file() and legacy_single(bn, en)) or (not en.is_file() and legacy_single(en, bn))
     for path, lang, other in [(bn,"bn",en),(en,"en",bn)]:
         if not path.is_file():
-            if legacy_single(path, other):
+            if optional_ebr and lang == "en":
+                print(f"Note: optional English edition not supplied: {path}")
+            elif legacy_single(path, other):
                 print(f"Note: legacy single-edition page, {lang} edition not required: {path}")
             else:
                 errors.append(f"Missing {lang} edition: {path}")
