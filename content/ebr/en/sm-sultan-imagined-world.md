@@ -49,6 +49,8 @@ The obstacle to emancipation is not merely the farmer’s weakened body; it is a
 
 The political meaning of Sultan’s art thus becomes richer when we investigate the social relations behind the figure rather than simply looking at it.
 
+<figure class="editorial-visual ev-science ev-story ev-methods" data-editorial-visual="interpretive-comparison"><strong class="ev-title">Reality, artistic imagination and emancipation</strong><div class="ev-method-inputs"><div class="ev-node"><div><strong>Material social position</strong><span>Productive labour alongside deprivation and powerlessness</span></div></div><div class="ev-node"><div><strong>Sultan’s aesthetic imagination</strong><span>The powerful farmer’s body conveys the dignity of collective labour</span></div></div></div><div class="ev-converge" aria-hidden="true"><i></i><i></i></div><div class="ev-direction" aria-hidden="true">↓</div><div class="ev-focus"><div class="ev-node"><div><strong>Political question</strong><span>Does the symbol of strength bring control over the fruits of labour?</span></div></div></div><figcaption>Interpretive diagram based on the article; not a reproduction of Sultan’s artwork.</figcaption></figure>
+
 ## Char Dakhal: when conflict enters Sultan’s dream
 
 Sultan’s works on the theme of *Char Dakhal*, or the occupation of newly formed riverine land, are especially important to understanding his artistic philosophy.

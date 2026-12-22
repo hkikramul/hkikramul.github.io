@@ -39,7 +39,10 @@
       q('[data-burden-total]').textContent = fmt(total);
       Object.entries(amounts).forEach(([key, value]) => {
         q('[data-burden-amount="' + key + '"]').textContent = fmt(value);
-        q('[data-burden-bar="' + key + '"]').style.width = (total ? 100*value/total : 0) + '%';
+        const width = (total ? 100*value/total : 0) + '%';
+        q('[data-burden-bar="' + key + '"]').style.width = width;
+        const stack = q('[data-burden-stack="' + key + '"]');
+        if (stack) stack.style.width = width;
       });
     };
     inputs.forEach(input => input.addEventListener('input', update));

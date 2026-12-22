@@ -49,6 +49,8 @@ summary: "প্রথম বৃক্ষরোপণ, চর দখল এব�
 
 তাই সুলতানের কৃষককে শুধু দেখলে নয়, তাঁর পেছনের সামাজিক সম্পর্কগুলো অনুসন্ধান করলেও চিত্রকর্মটির রাজনৈতিক তাৎপর্য আরও গভীর হয়।
 
+<figure class="editorial-visual ev-science ev-story ev-methods" data-editorial-visual="interpretive-comparison"><strong class="ev-title">বাস্তবতা, শিল্পকল্পনা ও মুক্তির প্রশ্ন</strong><div class="ev-method-inputs"><div class="ev-node"><div><strong>বাস্তব সামাজিক অবস্থান</strong><span>কৃষকের উৎপাদনশীল শ্রম, অথচ বঞ্চনা ও ক্ষমতাহীনতা</span></div></div><div class="ev-node"><div><strong>সুলতানের নান্দনিক কল্পনা</strong><span>কৃষকের শক্তিশালী দেহে সমষ্টিগত শ্রমের মর্যাদা</span></div></div></div><div class="ev-converge" aria-hidden="true"><i></i><i></i></div><div class="ev-direction" aria-hidden="true">↓</div><div class="ev-focus"><div class="ev-node"><div><strong>রাজনৈতিক প্রশ্ন</strong><span>শক্তির প্রতীক কি শ্রমের ফলের ওপর অধিকার প্রতিষ্ঠা করে?</span></div></div></div><figcaption>নিবন্ধের ব্যাখ্যামূলক ধারণাচিত্র; সুলতানের কোনো চিত্রকর্মের পুনরুৎপাদন নয়।</figcaption></figure>
+
 ## চর দখল: যেখানে সুলতানের স্বপ্নের মধ্যে সংঘাত প্রবেশ করে
 
 সুলতানের *চর দখল* বিষয়ক চিত্রকর্মগুলো তাঁর শিল্পদর্শন বোঝার জন্য বিশেষ গুরুত্বপূর্ণ।

@@ -39,6 +39,8 @@ Sources are footnotes: `claim.[^1]` in the text and `[^1]: Author, Title…` at 
 
 ## Visual-first explainers
 
+**Visual Storytelling 2.0:** Choose the format for the relationship being explained. Add `ev-story` plus a specific class such as `ev-compare`, `ev-causal`, `ev-bridge`, `ev-burden`, `ev-dialogue`, `ev-network`, `ev-generations`, `ev-labour`, `ev-methods` or `ev-evaluation` to intentional `editorial-visual ev-science` figures. See `bn/technology-for-whom-chi-2027.md` and its English pair for working structures. Use a genuine descriptive `data-editorial-visual` type. Avoid generic cards for their own sake; use accessible text, captions, accurate relationships and static fallbacks. For charts/maps that require other libraries, use vetted locally hosted versions, not remote dependencies. The shared EBR site stylesheet applies archival readability improvements without rewriting bespoke historical charts.
+
 Write informative figures directly in the Markdown with `<figure class="editorial-visual" data-editorial-visual="chart">` and a localized `figcaption`. Use the shared `/assets/editorial-visuals.css`; the builder loads it automatically when needed. Accessible inline diagrams and charts can use SVG or HTML/CSS. Label observed data, hypothetical examples and proposed designs distinctly. Both languages need equivalent visuals and meaningful labels. For the supported reliability calculator, the builder loads `/assets/editorial-visuals.js`; the static default remains understandable without JavaScript.
 
 ## Changing the site

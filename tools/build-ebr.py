@@ -33,7 +33,7 @@ OUT = ROOT / SITE["base"].strip("/")
 ORIGIN, BASE = SITE["origin"], SITE["base"]
 CATS = SITE["categories"]
 LANGS = ("bn", "en")
-VERSION = "20261224"
+VERSION = "20261224-v2"
 CARD = BASE + "share-card.jpg"
 DHAKA = ZoneInfo("Asia/Dhaka")
 BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
@@ -514,9 +514,9 @@ def build_posts(items):
             head = (f'<meta property="og:image" content="{esc(share)}"><meta property="article:published_time" content="{esc(published)}">'
                     f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>')
             if 'data-editorial-visual=' in p["body"]:
-                head += '<link rel="stylesheet" href="/assets/editorial-visuals.css">'
+                head += '<link rel="stylesheet" href="/assets/editorial-visuals.css?v=story2">'
             if 'data-ev-calculator=' in p["body"]:
-                head += '<script defer src="/assets/editorial-visuals.js"></script>'
+                head += '<script defer src="/assets/editorial-visuals.js?v=story2"></script>'
             figure = ""
             if image:
                 cap = f'<figcaption>{esc(p["image_credit"])}</figcaption>' if p.get("image_credit") else ""

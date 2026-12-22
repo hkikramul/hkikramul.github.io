@@ -132,3 +132,16 @@ body.ebr :is(.ebr-start,.ebr-topic) :is(h2,li) a:hover{color:var(--e-hot);text-d
 
 .ebr-start span a{font-weight:400!important}
 body.ebr .ebr-start span a{color:var(--e-link)}
+
+/* EBR archive-wide visual readability (all generated and legacy articles).
+   Keep bespoke editorial/chart geometry and data encodings unchanged. */
+main :where(figure){max-inline-size:100%;min-inline-size:0;box-sizing:border-box}
+main :where(figure img, figure svg, figure canvas, figure video){max-inline-size:100%}
+main :where(figure img){height:auto;vertical-align:middle}
+main :where(figcaption){text-align:start;overflow-wrap:anywhere;line-height:1.6}
+main :where(figure, .table-wrap, .table-responsive){scroll-margin-top:1rem}
+main :where(figure button, figure input, figure select, figure summary, figure a):focus-visible{outline:3px solid #477e91;outline-offset:3px}
+main :where(figure[data-editorial-visual="table"]){overflow-x:auto}
+main :where(figure.editorial-visual:not(.ev-science):not(.stat-figure)){border-radius:3px;border-top:2px solid #487b66}
+@media(max-width:560px){main :where(figure){margin-inline:0}main :where(figcaption){font-size:max(.84rem, .85em)}}
+@media(prefers-reduced-motion:reduce){main :where(figure, figure *){scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
