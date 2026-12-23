@@ -6,6 +6,7 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | Title | Destination | Language | Stage | Next action |
 | --- | --- | --- | --- | --- |
+| The Political Economy of Waz Mahfils in Bangladesh: Religious Commodification, Seasonal Employment, Digital Capitalism and Social Power | East Bengal Renaissance / Integrated Research Observatory (human rights and historical justice; cross-linked to labour and economy) | Bangla (bilingual title) | Submitted | Verify deployment and live calculators; proposed research only, no recurring schedule. |
 | Predatory Journals, Publication Incentives, Doctoral Education Quality and the Political Economy of Higher Education in Bangladesh | East Bengal Renaissance / Integrated Research Observatory (state, law and democracy) | Bangla (bilingual title) | Published | Live page and simulator verified; proposed 2017–2026 subproject, no recurring schedule. |
 | Why Are Fundamental Discoveries Becoming Harder in Theoretical Science? Knowledge Accumulation, Diminishing Research Productivity, Cognitive Limits, Academic Capitalism and Intellectual Alienation | East Bengal Renaissance | Bangla (bilingual title) | Submitted | Verify deployment; pilot optional, no automatic schedule. |
 | Historical Evolution of Faculty Recruitment and Research Productivity at the University of Dhaka, 1921–2026 | East Bengal Renaissance / Integrated Research Observatory | Bangla + English | Published | Proposed research; linked contemporary subproject; no recurring schedule. |
