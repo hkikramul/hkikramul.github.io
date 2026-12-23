@@ -14,6 +14,8 @@ summary: "Proposed historical and longitudinal research on recruitment rules, ac
 
 **Research proposal · Version 1.0 · Proposed, research not yet begun.** [Integrated Research Observatory](observatories-en.html#du-faculty-research). No funding, partnership, completed database or findings are claimed. The study covers 1921–2026; records for 2026 may be incomplete at publication.
 
+**Linked contemporary subproject (2017–2026):** [Predatory journals, publication incentives and the political economy of higher education in Bangladesh (Bangla)](predatory-journals-publication-incentives-bangladesh.html). Proposed research, not findings.
+
 ## 1. Abstract and purpose
 
 Universities teach existing knowledge, produce new knowledge and train researchers. How has the relative importance of examination performance, research training, disciplinary expertise and teaching ability in faculty recruitment changed? This study will examine Dhaka University's recruitment rules, actual appointments and research activity over a century. Its purpose is not to disparage individuals or generations, but to investigate relationships between recruitment criteria, working conditions and knowledge production. A decline caused by examination-centred recruitment is a hypothesis, not a predetermined conclusion.
