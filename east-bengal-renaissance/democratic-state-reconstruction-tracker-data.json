@@ -1,6 +1,6 @@
 {
-  "release": "2026-12-20",
-  "version": "1.0",
+  "release": "2026-12-22",
+  "version": "1.1",
   "update_mode": "editorial review; no automated collection",
   "domains": {
     "military": [
@@ -418,6 +418,96 @@
       "note_en": "Citing OECD/UCLG (2022). Urban subnational governments only; not a current-year estimate.",
       "type": "measurement",
       "reviewed": "2026-12-20"
+    },
+    {
+      "id": "lr-spending-protocol-2016",
+      "domain": "bureaucracy",
+      "period": "2014–2016",
+      "indicator_bn": "এলআর তহবিল: ভিআইপি প্রটোকল, ব্যক্তিগত ব্যয় ও রাজনৈতিক নেতা-কর্মীদের জন্য ব্যয়ের অংশ",
+      "indicator_en": "LR fund: share spent on VIP protocol, personal expenses and political leaders/workers",
+      "value": 31,
+      "unit": "percent",
+      "source": "TIB, LR fund policy brief (2016), p. 2",
+      "source_url": "https://www.ti-bangladesh.org/images/2016/pb_LR-fund_16_bn.pdf#page=2",
+      "note_bn": "টিআইবির নভেম্বর ২০১৪–ফেব্রুয়ারি ২০১৬ গবেষণায় পর্যবেক্ষিত এলআর তহবিলের মোট ব্যয়ের অংশ; দেশের সব জেলার বর্তমান নিরীক্ষিত হিসাব বা ব্যক্তিগত আয় নয়।",
+      "note_en": "Share of observed LR-fund expenditure in TIB's November 2014–February 2016 study; not current audited expenditure for all districts or individual income.",
+      "type": "measurement",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "lr-spending-observances-2016",
+      "domain": "bureaucracy",
+      "period": "2014–2016",
+      "indicator_bn": "এলআর তহবিল: জাতীয় ও আন্তর্জাতিক দিবস উদ্‌যাপনে ব্যয়ের অংশ",
+      "indicator_en": "LR fund: share spent on national and international observances",
+      "value": 32,
+      "unit": "percent",
+      "source": "TIB, LR fund policy brief (2016), p. 2",
+      "source_url": "https://www.ti-bangladesh.org/images/2016/pb_LR-fund_16_bn.pdf#page=2",
+      "note_bn": "টিআইবির নভেম্বর ২০১৪–ফেব্রুয়ারি ২০১৬ গবেষণায় পর্যবেক্ষিত এলআর তহবিলের মোট ব্যয়ের অংশ; দেশের সব জেলার বর্তমান নিরীক্ষিত হিসাব বা ব্যক্তিগত আয় নয়।",
+      "note_en": "Share of observed LR-fund expenditure in TIB's November 2014–February 2016 study; not current audited expenditure for all districts or individual income.",
+      "type": "measurement",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "lr-cabinet-circular-2016",
+      "domain": "bureaucracy",
+      "period": "2016-08-10",
+      "indicator_bn": "এলআর তহবিল সংগ্রহ, পরিচালনা ও ব্যবহার নিয়ে মন্ত্রিপরিষদ বিভাগের পরিপত্র",
+      "indicator_en": "Cabinet Division circular on LR fund collection, management and use",
+      "value": null,
+      "unit": "status",
+      "source": "Prothom Alo reporting TIB statement (2018)",
+      "source_url": "https://www.prothomalo.com/bangladesh/%E0%A6%8F%E0%A6%B2-%E0%A6%86%E0%A6%B0-%E0%A6%AB%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%86%E0%A6%B9%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A8-%E0%A6%9F%E0%A6%BF%E0%A6%86%E0%A6%87%E0%A6%AC%E0%A6%BF%E0%A6%B0",
+      "note_bn": "স্মারক ০৪.০০.০০০০.৫২১.০২.০৩৪.১৫.৪৮২; পরিপত্রের অস্তিত্ব প্রতিবেদনে নথিভুক্ত, মূল পাঠ ও বাস্তবায়ন আলাদা যাচাইযোগ্য।",
+      "note_en": "Memo 04.00.0000.521.02.034.15.482; secondary reporting establishes the circular's issuance, not implementation. Obtain original text.",
+      "type": "event",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "land-posting-lobby-circular-2026",
+      "domain": "bureaucracy",
+      "period": "2026-09-01",
+      "indicator_bn": "ভূমি মন্ত্রণালয়ের মাঠপর্যায়ের বদলিতে বিধিবহির্ভূত তদবির পরিহারের নির্দেশনা",
+      "indicator_en": "Land Ministry instruction against improper lobbying for field transfers",
+      "value": null,
+      "unit": "status",
+      "source": "Ministry of Land, official circular",
+      "source_url": "https://bhumipedia.land.gov.bd/ebook/pdf/view/825",
+      "note_bn": "নির্দেশনায় কিছু কর্মকর্তার তদবিরের কথা উল্লেখ আছে; কতজন বা কত টাকা লেনদেন করেছে, তার প্রমাণ নয়।",
+      "note_en": "The official instruction notes lobbying by some personnel; it does not establish its prevalence or monetary value.",
+      "type": "event",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "nhs-corruption-households-2025",
+      "domain": "bureaucracy",
+      "period": "2025",
+      "indicator_bn": "সেবা গ্রহণে দুর্নীতির অভিজ্ঞতা হওয়া পরিবার",
+      "indicator_en": "Households experiencing service-sector corruption",
+      "value": 81.6,
+      "unit": "percent",
+      "source": "TIB National Household Survey 2025 (released 25 June 2026)",
+      "source_url": "https://www.ti-bangladesh.org/en/articles/press-release/7504",
+      "note_bn": "টিআইবির ২০২৫ খানা জরিপে অন্তর্ভুক্ত সেবা খাতের অভিজ্ঞতা; কোনো কর্মকর্তার আয়, পদায়ন ঘুষ বা এলআর ফান্ডের পরিমাণ নয়।",
+      "note_en": "Household experience across service sectors covered by TIB's 2025 survey; not individual officials' income, posting bribes or LR-fund amounts.",
+      "type": "measurement",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "nhs-bribery-households-2025",
+      "domain": "bureaucracy",
+      "period": "2025",
+      "indicator_bn": "সেবা গ্রহণে ঘুষের শিকার পরিবার",
+      "indicator_en": "Households experiencing service-sector bribery",
+      "value": 63.6,
+      "unit": "percent",
+      "source": "TIB National Household Survey 2025 (released 25 June 2026)",
+      "source_url": "https://www.ti-bangladesh.org/en/articles/press-release/7504",
+      "note_bn": "টিআইবির ২০২৫ খানা জরিপে অন্তর্ভুক্ত সেবা খাতের অভিজ্ঞতা; কোনো কর্মকর্তার আয়, পদায়ন ঘুষ বা এলআর ফান্ডের পরিমাণ নয়।",
+      "note_en": "Household experience across service sectors covered by TIB's 2025 survey; not individual officials' income, posting bribes or LR-fund amounts.",
+      "type": "measurement",
+      "reviewed": "2026-12-22"
     }
   ],
   "data_gaps": {
@@ -430,8 +520,8 @@
       "Beneficial ownership, political donations, conflicts and verified assets"
     ],
     "bureaucracy": [
-      "ক্যাডারভিত্তিক নিয়োগ-পদোন্নতি, সিদ্ধান্তের ক্ষমতা, সেবা ও অভিযোগ নিষ্পত্তি",
-      "Cadre-level promotions, decision rights, service and grievance outcomes"
+      "ক্যাডারভিত্তিক নিয়োগ-পদোন্নতি, পদায়ন ও মেয়াদ, সিদ্ধান্তের ক্ষমতা, সেবা ও অভিযোগ নিষ্পত্তি; জেলা-বর্ষভিত্তিক এলআর তহবিলের আয়-ব্যয়, নিরীক্ষা ও নিষ্পত্তি; পদায়নে অবৈধ লেনদেনের যাচাইকৃত প্রমাণ",
+      "Cadre-level recruitment, promotions, postings and tenure, decision rights, services and grievance outcomes; district-year LR fund receipts, spending, audits and follow-up; verified evidence of improper posting transactions"
     ],
     "constitution": [
       "কার্যকর সংশোধনীর পূর্ণ আইনগত নথি ও জরুরি ক্ষমতা পর্যালোচনা",
