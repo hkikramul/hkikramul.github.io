@@ -79,3 +79,5 @@ Archive review is a continuing editorial task: published work is reviewed in top
 | Development, Displacement and Democracy: Political Economy and Human Rights in East Bengal | East Bengal Renaissance — Integrated Research Observatory | Bangla (bilingual title) | Published (source) | Verify live build; start with documentary review and a feasible case study. |
 
 | The Origins of Racism: From Primitive Group Identity to Colonial Capitalism and the Political Economy of Human Inequality | East Bengal Renaissance — Integrated Research Observatory | Bangla (bilingual title) | Approved for publication | Verify build and live article; proposed research only. |
+
+| জ্ঞানচর্চায় পিতৃতন্ত্র: নারীর বুদ্ধিবৃত্তিক শ্রম, একাডেমিক ক্ষমতা ও প্রাতিষ্ঠানিক জবাবদিহির সংকট | East Bengal Renaissance — Integrated Research Observatory | Bangla (bilingual title) | Published (source) | Verify build and live article; proposed research only; protect testimonial anonymity. |
