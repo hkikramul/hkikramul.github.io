@@ -6,6 +6,7 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | Title | Destination | Language | Stage | Next action |
 | --- | --- | --- | --- | --- |
+| Historical Evolution of Faculty Recruitment and Research Productivity at the University of Dhaka, 1921–2026 | East Bengal Renaissance — Integrated Research Observatory | Bangla + English | Submitted | Verify deployment; proposed pilot only, no automatic schedule. |
 | Why Are Fundamental Discoveries Becoming Harder in Theoretical Science? Knowledge Accumulation, Diminishing Research Productivity, Cognitive Limits, Academic Capitalism and Intellectual Alienation | East Bengal Renaissance | Bangla (bilingual title) | Submitted | Verify deployment; pilot optional, no automatic schedule. |
 | Reimagining the Bangladeshi Left: From Ideological Stagnation to Grassroots Democratic Transformation | East Bengal Renaissance | Bangla + English | Published | Review contemporary party documents and ILO estimates; assess proposed roadmap with local consultation. |
 | Cultural Work and Mass Organization: Where Working-Class Politics Builds Power | East Bengal Renaissance | Bangla + English | Published | Review worker-organization evidence and update if new research or organizing cases warrant it |
