@@ -1,0 +1,8 @@
+(()=>{"use strict";const el=id=>document.getElementById(id);const ready=()=>{
+const ids=["kp-r","kp-t","kp-g","kp-k"],cdids=["cd-i","cd-j","cd-k"];
+const inputs=ids.map(el),cinputs=cdids.map(el);
+const updateK=()=>{const [r,t,g,k]=inputs.map(e=>Number(e.value));const f=x=>r**.8*t**.5/x**g;const peak=f(1),rate=f(k),x=43+(k-1)*302/99,y=165-140*rate/peak;ids.forEach((id,i)=>el(id+"-value").textContent=inputs[i].value);el("kp-rate").textContent=rate.toFixed(2);el("kp-average").textContent=(rate/r).toFixed(3);el("kp-marginal").textContent=(.8*rate/r).toFixed(3);el("kp-top").textContent=peak.toFixed(2);el("kp-curve").setAttribute("d",Array.from({length:100},(_,i)=>(i?"L":"M")+(43+i*302/99)+" "+(165-140*f(i+1)/peak)).join(" "));el("kp-dot").setAttribute("cx",x);el("kp-dot").setAttribute("cy",y);el("kp-line").setAttribute("x1",x);el("kp-line").setAttribute("x2",x);};
+const updateCD=()=>{const [i,j,k]=cinputs.map(e=>Number(e.value)),d=i+j+k;cdids.forEach((id,n)=>el(id+"-value").textContent=cinputs[n].value);el("cd-result").textContent=d?((i-j)/d).toFixed(3):"অনির্ণেয়";el("cd-dot").style.display=d?"":"none";if(d)el("cd-dot").setAttribute("cx",180+160*(i-j)/d);};
+if(inputs.every(Boolean)){inputs.forEach(e=>e.addEventListener("input",updateK));el("kp-reset").addEventListener("click",()=>{inputs.forEach((e,i)=>e.value=[20,2,.7,25][i]);updateK()});updateK();}
+if(cinputs.every(Boolean)){cinputs.forEach(e=>e.addEventListener("input",updateCD));el("cd-reset").addEventListener("click",()=>{cinputs.forEach((e,i)=>e.value=[60,20,20][i]);updateCD()});updateCD();}
+};if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",ready);else ready();})();
