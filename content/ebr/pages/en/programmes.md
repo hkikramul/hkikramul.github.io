@@ -95,6 +95,8 @@ A proposed study of medicine access, multinational capital, domestic industry an
 
 [Read the detailed research plan](zafrullah-drug-policy-1982-en.html)
 
+Related historical analysis and proposed study: [From Colonial Pharmaceutical Markets to Domestic Pharmaceutical Capital: The Historical Evolution of Drug Policy, Public Health and the Political Economy of Human Emancipation in Bangladesh.](pharmaceutical-political-economy-bangladesh-1757-2026.html) (Bangla) · [Research methodology](pharmaceutical-political-economy-bangladesh-1757-2026.html#research-proposal). No new fieldwork findings.
+
 ### People Who Shaped the Land: A People’s History of Present-Day Bangladesh
 
 A long-term research agenda on people, work, power, culture, knowledge and ecology, from the earliest archaeological evidence to the present.
