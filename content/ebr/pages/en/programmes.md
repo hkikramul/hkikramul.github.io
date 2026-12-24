@@ -189,6 +189,7 @@ Evidence-led readings of published essays, interviews and official claims: what 
 
 The history of mathematics, how inequality is measured, and what artificial intelligence does to power, labour and knowledge, read in their social context.
 
+- [The End of Education or the End of Credentialism? Artificial Intelligence, Collective Human Knowledge, Educational Labour and the Political Economy of Human Emancipation](ai-education-credentialism.html) · Bangla · [Proposed research](ai-education-credentialism.html#research-proposal)
 - [Artificial Intelligence and the Alienation of Intellectual Labor: Liberation of Thought or Liberation from Thinking?](ai-alienation-intellectual-labor-en.html) · [বাংলা](ai-alienation-intellectual-labor.html)
 - [An Intellectual Accountable to History: A Tribute to Badruddin Umar on His 95th Birth Anniversary](badruddin-umar-tribute-en.html) · Tribute · [বাংলা](badruddin-umar-tribute.html)
 - [The Philosopher from the Soil: A Tribute to Aroj Ali Matubbar and Bengal’s Intellectual Awakening](arj-ali-matubbar-en.html) · [বাংলা](arj-ali-matubbar.html)
