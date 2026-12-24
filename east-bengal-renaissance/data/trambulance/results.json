@@ -1,0 +1,119 @@
+{
+  "runs": 20000,
+  "seed": 2026,
+  "layouts": {
+    "current_type": {
+      "tip_g": {
+        "p5": 0.38,
+        "median": 0.407,
+        "p95": 0.436
+      },
+      "tilt_deg": {
+        "p5": 20.8,
+        "median": 22.1,
+        "p95": 23.6
+      },
+      "tip_speed_kmh_median": {
+        "2 m": 10.2,
+        "6 m": 17.6,
+        "15 m": 27.9
+      },
+      "alley_90deg_m": 2.28,
+      "far_wall_from_turn_centre_m": 3.61
+    },
+    "low_wide_three_wheel": {
+      "tip_g": {
+        "p5": 0.537,
+        "median": 0.582,
+        "p95": 0.632
+      },
+      "tilt_deg": {
+        "p5": 28.2,
+        "median": 30.2,
+        "p95": 32.3
+      },
+      "tip_speed_kmh_median": {
+        "2 m": 12.2,
+        "6 m": 21.1,
+        "15 m": 33.3
+      },
+      "alley_90deg_m": 2.38,
+      "far_wall_from_turn_centre_m": 3.66
+    },
+    "tadpole": {
+      "tip_g": {
+        "p5": 0.293,
+        "median": 0.33,
+        "p95": 0.373
+      },
+      "tilt_deg": {
+        "p5": 16.3,
+        "median": 18.3,
+        "p95": 20.4
+      },
+      "tip_speed_kmh_median": {
+        "2 m": 9.2,
+        "6 m": 15.9,
+        "15 m": 25.1
+      },
+      "alley_90deg_m": 2.31,
+      "far_wall_from_turn_centre_m": 4.04
+    },
+    "narrow_four_wheel": {
+      "tip_g": {
+        "p5": 0.795,
+        "median": 0.85,
+        "p95": 0.919
+      },
+      "tilt_deg": {
+        "p5": 38.5,
+        "median": 40.4,
+        "p95": 42.6
+      },
+      "tip_speed_kmh_median": {
+        "2 m": 14.7,
+        "6 m": 25.5,
+        "15 m": 40.3
+      },
+      "alley_90deg_m": 2.31,
+      "far_wall_from_turn_centre_m": 4.04
+    }
+  },
+  "hiace_alley_90deg_m": 3.46,
+  "energy_kwh_per_km": {
+    "p5": 0.065,
+    "median": 0.086,
+    "p95": 0.111
+  },
+  "battery_kwh_for_150_km": {
+    "model": {
+      "p5": 9.8,
+      "median": 12.9,
+      "p95": 16.7
+    },
+    "at_brochure_use": [
+      22.5,
+      37.5
+    ]
+  },
+  "range_km_on_11_kwh": {
+    "model": {
+      "p5": 125,
+      "median": 95,
+      "p95": 73
+    },
+    "at_brochure_use": [
+      33,
+      54
+    ]
+  },
+  "motor_kw": {
+    "hill_8pct_at_15_kmh": 4.2,
+    "cruise_35_kmh": 2.8
+  },
+  "solar_kwh_per_day_300w": {
+    "p5": 0.91,
+    "median": 1.04,
+    "p95": 1.17
+  }
+}

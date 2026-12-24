@@ -88,6 +88,8 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | ভদ্রলোকের সংস্কৃতি, গরিবের অশ্লীলতা: রুচির শ্রেণী রাজনীতি, সাংস্কৃতিক আধিপত্য ও মানুষের মুক্তি | East Bengal Renaissance | Bangla | Published (source) | Verify live deployment; retain the proposed experimental design and methodological caveats. |
 
+| গলির অ্যাম্বুলেন্স: তিন চাকার ট্রাম্বুলেন্স নিয়ে অঙ্ক ও সিমুলেশন কী বলে | East Bengal Renaissance | Bangla | Published (source) | Verify live deployment; rerun the simulation if the makers publish measured dimensions; independent engineering review pending. |
+
 Stages: Idea → Draft → Review → Published. Pick one current priority; review weekly. No publishing quota per site.
 
 Archive review is a continuing editorial task: published work is reviewed in topic-based batches against the professional research standard. Do not describe the whole archive as audited until every item has been checked; log substantive changes on the relevant page and in this queue.
