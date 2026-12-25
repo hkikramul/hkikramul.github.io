@@ -1,7 +1,7 @@
 ---
 title: "AI Did the Analysis. Who Will Catch the Mistake?"
 date: 2026-12-25
-published_at: "2026-12-25T03:37:19+06:00"
+published_at: "2026-12-25T10:36:16+06:00"
 written_at: "2026-12-25T03:37:19+06:00"
 writing_timezone: America/Los_Angeles
 category: science
