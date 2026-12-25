@@ -102,8 +102,6 @@ summary: "জিন্নাহর সাংবিধানিক রাজন�
 
 **প্রস্তুতপ্রণালি:** প্রাথমিক দলিল ও প্রকাশিত ঐতিহাসিক গবেষণার ভিত্তিতে এআই-সহায়তায় প্রস্তুত উৎসনির্ভর পর্যালোচনা। এটি নতুন আর্কাইভাল গবেষণা বা সহকর্মী-পর্যালোচিত গবেষণাপত্র নয়।
 
-## তথ্যসূত্র
-
 [^1]: Government of Pakistan, [Muhammad Ali Jinnah](https://pid.gov.pk/site/profile/1)।
 [^2]: Ayesha Jalal, *The Sole Spokesman: Jinnah, the Muslim League and the Demand for Pakistan* (Cambridge University Press, 1985), [Jinnah between the wars](https://www.cambridge.org/core/books/abs/sole-spokesman/jinnah-between-the-wars/825D27D2666AADEA6742CBACD596EDB7)।
 [^3]: Jalal, [Jinnah’s ‘Pakistan’ and the Cabinet Mission plan](https://www.cambridge.org/core/books/abs/sole-spokesman/jinnahs-pakistan-and-the-cabinet-mission-plan/243CEF96C6FB44A51C829AAB48EF7C5D)।
