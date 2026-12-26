@@ -77,6 +77,12 @@ One centre, three research clusters: state, law and democracy; human rights and 
 
 [Explore clusters and data](observatories-en.html) · [বাংলা](observatories.html)
 
+### Why Humans Behave the Way They Do — collective human behaviour and civilization
+
+A proposed interdisciplinary series on cooperation, group identity, authority, livelihoods, institutions and technology, from hunter-gatherer societies to the algorithmic age. Historical and anthropological inquiry, statistics and computational social science; no confirmed fieldwork or compulsory schedule.
+
+[Introductory article, timeline, interactive model and reading list (Bangla)](why-humans-behave-collective-behavior.html) · [Integrated Observatory research track](observatories-en.html#collective-human-behavior)
+
 ### Delta-based Ecological Democratic Socialism
 
 A proposed interdisciplinary research programme on land, rivers, labour, ecological justice and economic democracy in the Bengal delta.
