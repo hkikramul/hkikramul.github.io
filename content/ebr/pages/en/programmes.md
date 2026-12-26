@@ -274,6 +274,8 @@ Not every item on the site is the same kind of research. This page highlights wo
 
 ### Labour, political economy and public policy {#labour}
 
+- [Whose State Is Bangladesh? The Political Economy of Wealth Distribution, Class Power and Social Welfare](whose-state-is-bangladesh-1972-2026.html) · Bangla research working paper, data appendix and proposed empirical research.
+
 - [What Does a Public Intellectual Do? Working-Class Knowledge, Power and Accountability](working-class-intellectuals-en.html) · [বাংলা সংস্করণ](working-class-intellectuals.html)
 - [Whose Crisis? Owners, Workers and Bangladesh's Cost-of-Living Squeeze](crisis-owners-workers-bangladesh-en.html) · [বাংলা সংস্করণ](crisis-owners-workers-bangladesh.html)
 - [An Open Letter to Fellow Teachers in Bangladesh: Leadership, Responsibility and Bangladesh](silicon-river-open-letter-teachers-en.html)

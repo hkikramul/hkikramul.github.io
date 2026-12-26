@@ -269,6 +269,8 @@ EBR এখন সমাজ, ইতিহাস, সাধারণ বিজ্�
 
 ### শ্রম, রাজনৈতিক অর্থনীতি ও জননীতি {#labour}
 
+- [বাংলাদেশ কার রাষ্ট্র? স্বাধীনতার পর জাতীয় সম্পদের উৎপাদন, বণ্টন, শ্রেণিচরিত্র ও জনকল্যাণের রাজনৈতিক অর্থনীতি (১৯৭২–২০২৬)](whose-state-is-bangladesh-1972-2026.html) · উৎসনির্ভর গবেষণা নিবন্ধ, ৩৫৭টি তথ্য-পর্যবেক্ষণ ও ডেটাসেট।
+
 - [জনবুদ্ধিজীবীর কাজ কী? শ্রমজীবী মানুষের জ্ঞান, ক্ষমতা ও জবাবদিহি](working-class-intellectuals.html) · [English edition](working-class-intellectuals-en.html)
 - [সংকট কার? মালিক আর শ্রমিকের বাংলাদেশ](crisis-owners-workers-bangladesh.html) · [English edition](crisis-owners-workers-bangladesh-en.html)
 - [বাংলাদেশের শিক্ষক সহকর্মীদের উদ্দেশে খোলা চিঠি: নেতৃত্ব, দায়িত্ব এবং বাংলাদেশ](silicon-river-open-letter-teachers.html) · [English edition](silicon-river-open-letter-teachers-en.html)
