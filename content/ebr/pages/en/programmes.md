@@ -321,3 +321,8 @@ Community participation begins with listening and requires consent. Where a proj
 We welcome proposals to collaborate on research questions, sources, translation, manuscript review or defined projects. The scope and timeline will be set project by project, respecting both the quality of the work and contributors’ time.
 
 [Contact us](https://www.facebook.com/EastBengalRenaissance)
+
+
+### State formation and pluralism in the Indian subcontinent
+
+Historical inquiry into colonial representation, nationalism and constitutional alternatives. [Research proposal and eight simulations (Bangla)](subcontinent-state-formation-pluralism.html) · [Existing Integrated Observatory track](observatories-en.html#subcontinent-pluralism).
