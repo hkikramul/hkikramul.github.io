@@ -160,3 +160,22 @@ main.ebr-in.ebr-feature{max-width:64rem;padding-inline:clamp(1rem,4vw,2.5rem)}
 @media(min-width:900px){.ebr-feature .ebr-body>figure:is(.editorial-visual,.ev-photo){margin-inline:-5rem}.ebr-feature .ebr-body>figure.ev-photo figcaption{max-width:43rem;margin-inline:auto}}
 @media(max-width:520px){.ebr-feature .ebr-post>header{margin-bottom:1.6rem}.ebr-feature .ebr-body>figure:is(.editorial-visual,.ev-photo){margin-block:1.8rem}}
 @media print{body.ebr{background:white;color:black}.ebr-feature .ebr-body>figure:is(.editorial-visual,.ev-photo){margin-inline:0}}
+
+/* A calm, curated reading entrance. Archive/article typography stays intact. */
+body.ebr:has(.ebr-home) .ebr-bar .ebr-in{max-width:calc(66rem - 40px)}
+body.ebr:has(.ebr-home) .ebr-bar{margin-bottom:2.2rem}
+main.ebr-in.ebr-home{max-width:66rem;padding-inline:clamp(1rem,4vw,2.5rem)}
+.ebr-home .ebr-home-intro{padding:clamp(1.5rem,6vw,4rem) clamp(1rem,5vw,3.5rem);border-block:1px solid var(--e-rule);background:color-mix(in srgb,var(--e-brand) 7%,var(--e-paper));margin:0 0 2.5rem}
+:root[lang] .ebr-bar~main.ebr-home h1{font:700 clamp(2rem,4.5vw,3.5rem)/1.45 var(--e-serif)!important;color:var(--e-brand)!important;max-width:22ch!important;margin:0 0 .75rem!important;text-wrap:balance}
+.ebr-home-intro p{max-width:44rem;font-size:clamp(1.05rem,1.7vw,1.22rem);margin:0;color:var(--e-soft)}
+.ebr-home-paths>h2{font:700 1.45rem/1.6 var(--e-serif);color:var(--e-brand);margin:0 0 1.2rem}
+.ebr-path-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.5rem,5vw,3rem)}
+.ebr-path{padding:1.35rem 0 1.65rem;border-top:1px solid var(--e-rule);min-width:0}
+.ebr-path h3{font:700 clamp(1.2rem,2vw,1.42rem)/1.6 var(--e-serif);color:var(--e-brand);margin:0 0 .35rem}
+.ebr-path p{color:var(--e-soft);font:400 1rem/1.8 var(--e-sans);margin:0 0 .6rem;max-width:32rem}
+.ebr-path ul{list-style:none;margin:0;padding:0}
+.ebr-path li{font:500 1.03rem/1.75 var(--e-serif);margin:.4rem 0;overflow-wrap:anywhere}
+.ebr-path li a{display:inline-block;padding:.15rem 0}
+.ebr-home-archive{border-top:1px solid var(--e-rule);padding:1.25rem 0 0;color:var(--e-soft);font:400 .98rem/1.8 var(--e-sans)}
+.ebr-home-archive p{margin:0}
+@media(max-width:620px){.ebr-path-grid{grid-template-columns:minmax(0,1fr)}.ebr-home .ebr-home-intro{margin-bottom:1.8rem}.ebr-path{padding:1.15rem 0 1.4rem}}

@@ -4,50 +4,391 @@
   "posts_per_page": 15,
   "bn": {
     "name": "পূর্ববঙ্গ নবজাগরণ",
-    "tagline": "ভূমি, শ্রম, জনসমাজ ও জ্ঞান",
-    "description": "বাংলার বদ্বীপকে কেন্দ্র করে তৃণমূলভিত্তিক গবেষণা: সমবায় ও কৃষি, ভূমি ও নদী, বাস্তুতন্ত্র, ইতিহাস, দর্শন, শ্রম এবং প্রমাণভিত্তিক জননীতি।",
+    "tagline": "মানুষ, প্রকৃতি ও জ্ঞানের আনন্দ",
+    "description": "মানুষের মন ও আচরণ, বিবর্তন, প্রকৃতি ও বাস্তুতন্ত্র, বাংলার কৃষি ও নদী, ইতিহাস, সংস্কৃতি, দর্শন এবং বিজ্ঞান নিয়ে শান্ত, স্বাধীন জ্ঞানচর্চার কেন্দ্র।",
     "nav": [
-      ["হোম", "./"],
-      ["আর্কাইভ", "archive.html"],
-      ["বিষয়", "topics.html"],
-      ["গবেষণা", "programmes.html"],
-      ["বই", "reading.html"],
-      ["দুনিয়া বুঝি", "duniabujhi/"],
-      ["আমাদের কথা", "our-commitment.html"],
-      ["সার্চ", "search.html"]
+      [
+        "হোম",
+        "./"
+      ],
+      [
+        "পাঠের বিষয়",
+        "./#reading-paths"
+      ],
+      [
+        "পাঠাগার",
+        "reading.html"
+      ],
+      [
+        "দুনিয়া বুঝি",
+        "duniabujhi/"
+      ],
+      [
+        "গবেষণা",
+        "programmes.html"
+      ],
+      [
+        "আর্কাইভ",
+        "archive.html"
+      ],
+      [
+        "আমাদের কথা",
+        "our-commitment.html"
+      ],
+      [
+        "সার্চ",
+        "search.html"
+      ]
     ],
     "footer": [
-      ["সম্পাদকীয় ডেস্ক", "editor.html"],
-      ["সম্পাদকীয় নীতি ও সংশোধন", "editorial-policy.html"],
-      ["পর্যবেক্ষণকেন্দ্র", "observatories.html"],
-      ["পড়ার তালিকা", "app-library.html"],
-      ["লাইসেন্স: CC BY-NC-ND 4.0", "reuse-privacy.html#free-to-read"],
-      ["ইউটিউব", "https://www.youtube.com/@eastbengalrenaissance"],
-      ["আরএসএস", "feed.xml"]
-    ]
+      [
+        "সম্পাদকীয় ডেস্ক",
+        "editor.html"
+      ],
+      [
+        "সম্পাদকীয় নীতি ও সংশোধন",
+        "editorial-policy.html"
+      ],
+      [
+        "পর্যবেক্ষণকেন্দ্র",
+        "observatories.html"
+      ],
+      [
+        "পড়ার তালিকা",
+        "app-library.html"
+      ],
+      [
+        "লাইসেন্স: CC BY-NC-ND 4.0",
+        "reuse-privacy.html#free-to-read"
+      ],
+      [
+        "ইউটিউব",
+        "https://www.youtube.com/@eastbengalrenaissance"
+      ],
+      [
+        "আরএসএস",
+        "feed.xml"
+      ]
+    ],
+    "home": {
+      "heading": "মানুষকে বুঝি, প্রকৃতির সঙ্গে বাঁচি।",
+      "intro": "জ্ঞানচর্চা হোক কৌতূহল, আনন্দ ও গভীর উপলব্ধির জায়গা। মানুষের মন থেকে জীবন্ত পৃথিবী, বাংলার বদ্বীপ থেকে সভ্যতার ইতিহাস—চলুন ধীরে পড়ি, প্রমাণের আলোকে ভাবি এবং শিখি।",
+      "paths_heading": "যে বিষয় দিয়ে শুরু করতে চাই",
+      "archive_caption": "আগের সমস্ত লেখা ও গবেষণা আর্কাইভে সংরক্ষিত।",
+      "archive_link": "সম্পূর্ণ আর্কাইভ",
+      "paths": [
+        [
+          "প্রকৃতি ও বাস্তুতন্ত্র",
+          "জীববৈচিত্র্য, টেকসই সহাবস্থান, প্রাকৃতিক সম্পদ ও জীবমণ্ডল।",
+          [
+            [
+              "বাংলার হারিয়ে যাওয়া জলজ জীবন",
+              "vanishing-aquatic-life-of-bengal.html"
+            ],
+            [
+              "বাস্তুতান্ত্রিক সহাবস্থানের দর্শন",
+              "ecological-commons-conditional-usufruct.html"
+            ]
+          ]
+        ],
+        [
+          "মানুষ ও মন",
+          "মানব আচরণ, মনোবিজ্ঞান, নিউরোসায়েন্স ও চেতনা।",
+          [
+            [
+              "আমাদের মনের অদৃশ্য পক্ষপাত",
+              "hidden-biases-of-the-human-mind.html"
+            ],
+            [
+              "ফলের মাছির মস্তিষ্ক-মানচিত্র",
+              "archive/science/virtual-fruit-fly-connectome-body.html"
+            ]
+          ]
+        ],
+        [
+          "বিবর্তন ও নৃবিজ্ঞান",
+          "মানুষের উৎপত্তি, সামাজিক আচরণ, বৈচিত্র্য ও সংস্কৃতির বিকাশ।",
+          [
+            [
+              "মানুষ কেন এমন?",
+              "why-humans-behave-collective-behavior.html"
+            ],
+            [
+              "নৃবিজ্ঞানের পাঠ ও গবেষণার উৎস",
+              "reading.html#anthropology-resources"
+            ]
+          ]
+        ],
+        [
+          "কৃষি, নদী ও জনজীবন",
+          "মাটি, জল, খাদ্যব্যবস্থা, কৃষি ও বাংলার বদ্বীপ।",
+          [
+            [
+              "বাংলার জলজ জীবন ও কৃষি",
+              "vanishing-aquatic-life-of-bengal.html"
+            ],
+            [
+              "কৃষি সম্প্রসারণের ঐতিহাসিক অনুসন্ধান",
+              "beyond-the-agrarian-frontier.html"
+            ]
+          ]
+        ],
+        [
+          "ইতিহাস, সংস্কৃতি ও শিল্প",
+          "মানুষের অতীত, ভাষা, সভ্যতা, লোকঐতিহ্য ও শিল্প।",
+          [
+            [
+              "এস এম সুলতানের কল্পলোক",
+              "sm-sultan-imagined-world.html"
+            ],
+            [
+              "আল-বিরুনির কিতাব আল-হিন্দ",
+              "al-biruni-kitab-al-hind.html"
+            ]
+          ]
+        ],
+        [
+          "দর্শন ও জীবনচর্চা",
+          "অর্থপূর্ণ জীবন, সম্পর্ক, নৈতিকতা, স্বাধীন চিন্তা ও প্রশান্তি।",
+          [
+            [
+              "দর্শন ও মননচর্চা",
+              "mindful-living.html"
+            ],
+            [
+              "আরজ আলী মাতুব্বর",
+              "arj-ali-matubbar.html"
+            ]
+          ]
+        ],
+        [
+          "বিজ্ঞান ও গবেষণা",
+          "গণিত, পরিসংখ্যান, বৈজ্ঞানিক পদ্ধতি ও প্রমাণ। প্রযুক্তি তখনই, যখন তা বুঝতে সাহায্য করে।",
+          [
+            [
+              "দেবব্রত বসু",
+              "archive/science/debabrata-basu.html"
+            ],
+            [
+              "পরিসংখ্যানের স্থপতিরা",
+              "archive/science/architects-of-statistics.html"
+            ]
+          ]
+        ],
+        [
+          "মুক্ত পাঠাগার",
+          "বাংলা বই, শেখার উপকরণ এবং নিজের গতিতে জ্ঞানচর্চা।",
+          [
+            [
+              "নির্বাচিত বই ও শিক্ষাসামগ্রী",
+              "reading.html"
+            ],
+            [
+              "দুনিয়া বুঝি — মুক্ত জ্ঞানকোষ",
+              "duniabujhi/"
+            ],
+            [
+              "পড়াশোনা.bd — বাংলায় পাঠ্যবই",
+              "reading.html#porashona-bd"
+            ]
+          ]
+        ]
+      ]
+    }
   },
   "en": {
     "name": "East Bengal Renaissance",
-    "tagline": "Land, labour, community and knowledge",
-    "description": "A grassroots think tank rooted in the Bengal delta: community-led agriculture, land and rivers, ecosystems, history, philosophy, labour and evidence-based public policy.",
+    "tagline": "Humanity, nature and the joy of knowledge",
+    "description": "A quiet, independent space for learning about human behaviour, mind and evolution, nature and ecosystems, Bengal's farms and rivers, history, culture, philosophy and science.",
     "nav": [
-      ["Home", "index-en.html"],
-      ["Archive", "archive-en.html"],
-      ["Topics", "topics-en.html"],
-      ["Research", "programmes-en.html"],
-      ["Dunia Bujhi (বাংলা)", "duniabujhi/"],
-      ["About", "our-commitment-en.html"],
-      ["Search", "search-en.html"]
+      [
+        "Home",
+        "index-en.html"
+      ],
+      [
+        "Reading paths",
+        "index-en.html#reading-paths"
+      ],
+      [
+        "Library (বাংলা)",
+        "reading.html"
+      ],
+      [
+        "Dunia Bujhi (বাংলা)",
+        "duniabujhi/"
+      ],
+      [
+        "Research",
+        "programmes-en.html"
+      ],
+      [
+        "Archive",
+        "archive-en.html"
+      ],
+      [
+        "About",
+        "our-commitment-en.html"
+      ],
+      [
+        "Search",
+        "search-en.html"
+      ]
     ],
     "footer": [
-      ["Editorial desk", "editor-en.html"],
-      ["Editorial policy and corrections", "editorial-policy-en.html"],
-      ["Observatory", "observatories-en.html"],
-      ["Reading list", "app-library.html"],
-      ["Licence: CC BY-NC-ND 4.0", "reuse-privacy-en.html#free-to-read"],
-      ["YouTube", "https://www.youtube.com/@eastbengalrenaissance"],
-      ["RSS", "feed.xml"]
-    ]
+      [
+        "Editorial desk",
+        "editor-en.html"
+      ],
+      [
+        "Editorial policy and corrections",
+        "editorial-policy-en.html"
+      ],
+      [
+        "Observatory",
+        "observatories-en.html"
+      ],
+      [
+        "Reading list",
+        "app-library.html"
+      ],
+      [
+        "Licence: CC BY-NC-ND 4.0",
+        "reuse-privacy-en.html#free-to-read"
+      ],
+      [
+        "YouTube",
+        "https://www.youtube.com/@eastbengalrenaissance"
+      ],
+      [
+        "RSS",
+        "feed.xml"
+      ]
+    ],
+    "home": {
+      "heading": "Understand humanity. Live with nature.",
+      "intro": "A place for curiosity, the joy of learning and deeper understanding. From the human mind to the living Earth, from the Bengal delta to the history of civilization—read slowly, think with evidence and learn at your own pace.",
+      "paths_heading": "Choose a reading path",
+      "archive_caption": "All earlier writing and research remain preserved in the archive.",
+      "archive_link": "Complete archive",
+      "paths": [
+        [
+          "Nature and ecosystems",
+          "Biodiversity, ecological coexistence, natural resources and the living world.",
+          [
+            [
+              "The vanishing aquatic life of Bengal",
+              "vanishing-aquatic-life-of-bengal-en.html"
+            ],
+            [
+              "Ecological coexistence (বাংলা)",
+              "ecological-commons-conditional-usufruct.html"
+            ]
+          ]
+        ],
+        [
+          "Human behaviour and mind",
+          "Psychology, neuroscience, cognition and consciousness.",
+          [
+            [
+              "The hidden biases of the human mind",
+              "hidden-biases-of-the-human-mind-en.html"
+            ],
+            [
+              "A map of the fruit fly’s brain",
+              "archive/science/virtual-fruit-fly-connectome-body-en.html"
+            ]
+          ]
+        ],
+        [
+          "Evolution and anthropology",
+          "Human origins, social behaviour, diversity and cultural evolution.",
+          [
+            [
+              "Why humans behave the way they do (বাংলা)",
+              "why-humans-behave-collective-behavior.html"
+            ],
+            [
+              "Anthropology reading resources (বাংলা)",
+              "reading.html#anthropology-resources"
+            ]
+          ]
+        ],
+        [
+          "Agriculture, rivers and livelihoods",
+          "Soil, water, food systems, farming and the Bengal delta.",
+          [
+            [
+              "Aquatic life and agriculture in Bengal",
+              "vanishing-aquatic-life-of-bengal-en.html"
+            ],
+            [
+              "Beyond the agrarian frontier",
+              "beyond-the-agrarian-frontier-en.html"
+            ]
+          ]
+        ],
+        [
+          "History, culture and art",
+          "Human history, language, civilizations, folk traditions and art.",
+          [
+            [
+              "S. M. Sultan’s imagined world",
+              "sm-sultan-imagined-world-en.html"
+            ],
+            [
+              "Al-Biruni’s Kitab al-Hind",
+              "al-biruni-kitab-al-hind-en.html"
+            ]
+          ]
+        ],
+        [
+          "Philosophy and mindful living",
+          "Meaningful life, relationships, ethics, independent thinking and calm.",
+          [
+            [
+              "Philosophy & mindful living",
+              "mindful-living-en.html"
+            ],
+            [
+              "Arj Ali Matubbar",
+              "arj-ali-matubbar-en.html"
+            ]
+          ]
+        ],
+        [
+          "Science and research",
+          "Mathematics, statistics, scientific methods and evidence. Technology when it helps understanding.",
+          [
+            [
+              "Debabrata Basu",
+              "archive/science/debabrata-basu-en.html"
+            ],
+            [
+              "Architects of statistics",
+              "archive/science/architects-of-statistics-en.html"
+            ]
+          ]
+        ],
+        [
+          "Open reading library",
+          "Books, learning resources and self-paced inquiry.",
+          [
+            [
+              "Selected books and resources (বাংলা)",
+              "reading.html"
+            ],
+            [
+              "Dunia Bujhi (বাংলা)",
+              "duniabujhi/"
+            ],
+            [
+              "Porashona.bd textbook learning (বাংলা)",
+              "reading.html#porashona-bd"
+            ]
+          ]
+        ]
+      ]
+    }
   },
   "start_here": [
     "mindful-living.html",
@@ -57,38 +398,74 @@
     "cht-crisis-land-state-identity.html",
     "gini-coefficient.html"
   ],
-  "not_on_home": ["data"],
-  "moved_topics": {"culture": "history", "religion": "society", "personal": "society"},
+  "not_on_home": [
+    "data"
+  ],
+  "moved_topics": {
+    "culture": "history",
+    "religion": "society",
+    "personal": "society"
+  },
   "categories": {
-    "1971": ["একাত্তর", "1971",
+    "1971": [
+      "একাত্তর",
+      "1971",
       "মুক্তিযুদ্ধ, গণহত্যা, শ্রমজীবী মানুষের ভূমিকা ও স্মৃতির রাজনীতি।",
-      "The Liberation War, genocide, working people's part in it and the politics of memory."],
-    "history": ["ইতিহাস ও সংস্কৃতি", "History and culture",
+      "The Liberation War, genocide, working people's part in it and the politics of memory."
+    ],
+    "history": [
+      "ইতিহাস ও সংস্কৃতি",
+      "History and culture",
       "প্রাচীন বাংলা থেকে দেশভাগ ও ভাষা আন্দোলন, লোকঐতিহ্য ও শিল্প।",
-      "From early Bengal to Partition and the language movement, folk tradition and art."],
-    "labour": ["ভূমি, শ্রম ও অর্থনীতি", "Land, labour and economy",
+      "From early Bengal to Partition and the language movement, folk tradition and art."
+    ],
+    "labour": [
+      "ভূমি, শ্রম ও অর্থনীতি",
+      "Land, labour and economy",
       "মজুরি, কৃষি, জীবনযাত্রার খরচ, বৈষম্য ও ঋণ।",
-      "Wages, farming, the cost of living, inequality and debt."],
-    "politics": ["রাষ্ট্র ও রাজনীতি", "State and politics",
+      "Wages, farming, the cost of living, inequality and debt."
+    ],
+    "politics": [
+      "রাষ্ট্র ও রাজনীতি",
+      "State and politics",
       "সংবিধান, গণতন্ত্র, দল, মতাদর্শ ও সংস্কার।",
-      "Constitution, democracy, parties, ideology and reform."],
-    "society": ["সমাজ, ধর্ম ও চিন্তা", "Society, religion and thought",
+      "Constitution, democracy, parties, ideology and reform."
+    ],
+    "society": [
+      "সমাজ, ধর্ম ও চিন্তা",
+      "Society, religion and thought",
       "নারী, শিক্ষা, ধর্ম ও বুদ্ধিজীবীর দায়।",
-      "Women, education, religion and the duties of intellectuals."],
-    "philosophy": ["দর্শন ও মননচর্চা", "Philosophy & Mindful Living",
+      "Women, education, religion and the duties of intellectuals."
+    ],
+    "philosophy": [
+      "দর্শন ও মননচর্চা",
+      "Philosophy & Mindful Living",
       "বৌদ্ধ, সুফি ও স্টোয়িক দর্শন, বাংলার লোকদর্শন, চেতনা ও অর্থপূর্ণ জীবন।",
-      "Buddhist, Sufi and Stoic thought, Bengal's folk philosophy, consciousness and a meaningful life."],
-    "indigenous": ["আদিবাসী ও পাহাড়", "Indigenous peoples and the hills",
+      "Buddhist, Sufi and Stoic thought, Bengal's folk philosophy, consciousness and a meaningful life."
+    ],
+    "indigenous": [
+      "আদিবাসী ও পাহাড়",
+      "Indigenous peoples and the hills",
       "পার্বত্য চট্টগ্রাম ও সমতলের আদিবাসীদের ভূমি, পরিচয় ও অধিকার।",
-      "Land, identity and rights of indigenous peoples in the hills and the plains."],
-    "science": ["বিজ্ঞান ও প্রযুক্তি", "Science and technology",
+      "Land, identity and rights of indigenous peoples in the hills and the plains."
+    ],
+    "science": [
+      "বিজ্ঞান ও প্রযুক্তি",
+      "Science and technology",
       "পরিসংখ্যান, গণিত, চিকিৎসা ও কৃত্রিম বুদ্ধিমত্তা।",
-      "Statistics, mathematics, medicine and artificial intelligence."],
-    "news": ["সংবাদ ও মতামত", "News and opinion",
+      "Statistics, mathematics, medicine and artificial intelligence."
+    ],
+    "news": [
+      "সংবাদ ও মতামত",
+      "News and opinion",
       "চলমান ঘটনার প্রতিবেদন, বিশ্লেষণ ও সম্পাদকীয়।",
-      "Reports, analysis and editorials on current events."],
-    "data": ["ডেটা ট্র্যাকার", "Data trackers",
+      "Reports, analysis and editorials on current events."
+    ],
+    "data": [
+      "ডেটা ট্র্যাকার",
+      "Data trackers",
       "মানবাধিকার ও রাষ্ট্র সংস্কারের তথ্যভান্ডার।",
-      "Data sets on human rights and state reform."]
+      "Data sets on human rights and state reform."
+    ]
   }
 }

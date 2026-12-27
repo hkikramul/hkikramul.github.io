@@ -398,6 +398,24 @@ def write(path, text):
     return f
 
 
+def home_main(lang):
+    """A deliberately curated front page; current-affairs reporting stays in the archive."""
+    home = SITE[lang]["home"]
+    archive = f"archive{suffix(lang)}.html"
+    paths = "".join(
+        f'<section class="ebr-path"><h3>{esc(title)}</h3><p>{esc(desc)}</p><ul>'
+        + "".join(f'<li><a href="{esc(href(url))}">{esc(label)}</a></li>' for label, url in links)
+        + "</ul></section>"
+        for title, desc, links in home["paths"]
+    )
+    return (f'<main id="main" class="ebr-in ebr-home"><header class="ebr-home-intro">'
+            f'<h1>{esc(home["heading"])}</h1><p>{esc(home["intro"])}</p></header>'
+            f'<section class="ebr-home-paths" id="reading-paths"><h2>{esc(home["paths_heading"])}</h2>'
+            f'<div class="ebr-path-grid">{paths}</div></section>'
+            f'<div class="ebr-home-archive"><p>{esc(home["archive_caption"])} '
+            f'<a href="{esc(href(archive))}">{esc(home["archive_link"])}</a></p></div></main>')
+
+
 def build_lists(items):
     keep = set()
     for lang in LANGS:
@@ -421,6 +439,8 @@ def build_lists(items):
             main = (f'<main id="main" class="ebr-in"><h1 class="ebr-sr">{esc(c["name"])}</h1>{begin}<ul class="ebr-list">'
                     + "".join(entry(i, lang) for i in chunk)
                     + f'</ul><div class="ebr-pager">{newer}<span>{t["page"].format(num(n, lang), num(len(pages), lang))}</span>{older}</div></main>')
+            if n == 1 and c.get("home"):
+                main = home_main(lang)
             script = ""
             if n == 1:
                 script = ("<script>(function f(){onhashchange=f;var h=location.hash.slice(1);if(" + json.dumps(OLD_HOME_ANCHORS)

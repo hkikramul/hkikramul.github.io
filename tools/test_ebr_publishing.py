@@ -45,6 +45,16 @@ class PublishingTests(unittest.TestCase):
             finally:
                 builder.ROOT = original_root
 
+    def test_curated_home_uses_reading_paths_not_latest_feed(self):
+        for lang in ("bn", "en"):
+            page = builder.home_main(lang)
+            self.assertEqual(page.count('class="ebr-path"'), 8)
+            self.assertIn('id="reading-paths"', page)
+            self.assertIn('reading.html#porashona-bd', page)
+            self.assertIn(f'archive{builder.suffix(lang)}.html', page)
+            self.assertNotIn('class="ebr-list"', page)
+            self.assertNotIn('class="ebr-pager"', page)
+
     def test_plain_article_has_no_visual_dependencies(self):
         page = builder.shell("en", title="Example", desc="Summary", path="example.html",
                              main="<main><p>Text</p></main>")

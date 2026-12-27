@@ -1,7 +1,20 @@
 ---
 title: Research and programmes
-summary: "A grassroots think tank rooted in the Bengal delta: community-led agriculture, land and rivers, ecosystems, history, philosophy, labour and evidence-based public policy."
+summary: "A quiet, independent space for learning about human behaviour, mind and evolution, nature and ecosystems, Bengal's farms and rivers, history, culture, philosophy and science."
 ---
+
+
+Humanity, nature and the joy of knowledge · Independent inquiry
+
+## Our current direction
+
+East Bengal Renaissance is an independent, interdisciplinary space for understanding humans, nature and civilization. We prioritize human behaviour, psychology, neuroscience, evolution and anthropology; ecosystems, agriculture and rivers; history, culture, philosophy and science.
+
+Rather than a cycle of daily political reactions or technology hype, we emphasize evidence-led reading, meaningful questions and long-term inquiry. Earlier research proposals, the Integrated Research Observatory and the complete archive remain preserved. Previous programme proposals are still documented as proposals, not obligations to carry them out or a new publishing schedule.
+
+[Explore reading paths](index-en.html#reading-paths) · [Integrated Research Observatory](observatories-en.html)
+
+## Earlier programme proposals (preserved)
 
 Grassroots research · Community self-governance · Ecological renewal
 
@@ -328,4 +341,5 @@ We welcome proposals to collaborate on research questions, sources, translation,
 Historical inquiry into colonial representation, nationalism and constitutional alternatives. [Research proposal and eight simulations (Bangla)](subcontinent-state-formation-pluralism.html) · [Existing Integrated Observatory track](observatories-en.html#subcontinent-pluralism).
 
 Related research analysis (Bangla): [Consent-Based Multinational Political Union](consent-based-multinational-political-union.html) — constitutional comparison, fiscal model and two simulators.
+
 
