@@ -83,9 +83,9 @@ A proposed interdisciplinary series on cooperation, group identity, authority, l
 
 [Introductory article, timeline, interactive model and reading list (Bangla)](why-humans-behave-collective-behavior.html) · [Integrated Observatory research track](observatories-en.html#collective-human-behavior)
 
-### Philosophy of Ecological Commons and Conditional Usufruct
+### Philosophy of Ecological Non-Ownership, Social Stewardship, Conditional Usufruct and Coexistence
 
-A proposed seven-pillar study of the ethical basis of natural-resource ownership, secure usufruct, collective stewardship and ecological efficiency, with four mathematical models and seven testable hypotheses. Related to the existing delta-based ecological democratic socialism programme; no confirmed fieldwork or funding.
+Revised proposal v2.0: seven axioms and seven research pillars on non-ownership of nature, secure usufruct, social stewardship, land-tenure history and ecological coexistence; four core mathematical models, two extensions, seven primary and two supplementary hypotheses. Related to the existing delta-based ecological democratic socialism programme; no confirmed fieldwork or funding.
 
 [Full research proposal (Bangla)](ecological-commons-conditional-usufruct.html) · [Integrated Observatory track](observatories-en.html#ecological-commons-usufruct)
 
