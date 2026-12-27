@@ -83,6 +83,12 @@ A proposed interdisciplinary series on cooperation, group identity, authority, l
 
 [Introductory article, timeline, interactive model and reading list (Bangla)](why-humans-behave-collective-behavior.html) · [Integrated Observatory research track](observatories-en.html#collective-human-behavior)
 
+### Philosophy of Ecological Commons and Conditional Usufruct
+
+A proposed seven-pillar study of the ethical basis of natural-resource ownership, secure usufruct, collective stewardship and ecological efficiency, with four mathematical models and seven testable hypotheses. Related to the existing delta-based ecological democratic socialism programme; no confirmed fieldwork or funding.
+
+[Full research proposal (Bangla)](ecological-commons-conditional-usufruct.html) · [Integrated Observatory track](observatories-en.html#ecological-commons-usufruct)
+
 ### Delta-based Ecological Democratic Socialism
 
 A proposed interdisciplinary research programme on land, rivers, labour, ecological justice and economic democracy in the Bengal delta.
