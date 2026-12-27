@@ -326,3 +326,6 @@ We welcome proposals to collaborate on research questions, sources, translation,
 ### State formation and pluralism in the Indian subcontinent
 
 Historical inquiry into colonial representation, nationalism and constitutional alternatives. [Research proposal and eight simulations (Bangla)](subcontinent-state-formation-pluralism.html) · [Existing Integrated Observatory track](observatories-en.html#subcontinent-pluralism).
+
+Related research analysis (Bangla): [Consent-Based Multinational Political Union](consent-based-multinational-political-union.html) — constitutional comparison, fiscal model and two simulators.
+
