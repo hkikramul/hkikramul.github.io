@@ -89,6 +89,8 @@ Revised proposal v2.0: seven axioms and seven research pillars on non-ownership 
 
 [Full research proposal (Bangla)](ecological-commons-conditional-usufruct.html) · [Integrated Observatory track](observatories-en.html#ecological-commons-usufruct)
 
+Global extension: [Shared Earth — humanizing existing global governance (Bangla)](shared-earth-state-philosophy.html) · [Proposed research](shared-earth-state-philosophy.html#research-proposal). Part of the same track, not a separate observatory.
+
 ### Delta-based Ecological Democratic Socialism
 
 A proposed interdisciplinary research programme on land, rivers, labour, ecological justice and economic democracy in the Bengal delta.
