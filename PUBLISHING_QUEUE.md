@@ -6,6 +6,7 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | Title | Destination | Language | Stage | Next action |
 | --- | --- | --- | --- | --- |
+| ভূমি থেকে জীবন: পুঁজির বিবর্তন ও মানবসভ্যতার ভবিষ্যৎ / From Land to Life: The Evolution of Capital and the Future of Human Civilization | East Bengal Renaissance (ভূমি, শ্রম ও অর্থনীতি; বিশ্লেষণ) | Bangla (bilingual title) | Submitted | Single-article source check passed; 13 source notes and two static data charts, no interactive model. Verify build and live page. |
 | ১,৪০০ না ৮৪৩: জুলাইয়ের মৃত্যুর হিসাব কীভাবে পড়ব | East Bengal Renaissance (রাষ্ট্র ও রাজনীতি; দাবি যাচাই) | Bangla | Submitted | First entry of the claim-check page (claim-checks.html); check build and live page. Inu judgment quotations remain unverified. |
 | মিম্বর যখন নারীর শরীর মাপে | East Bengal Renaissance (সমাজ, ধর্ম ও চিন্তা; মতামত) | Bangla | Submitted | Source validated; 23 numbered notes, verified MICS denominators and attribution; check build and live page. No new fieldwork, tracker, schedule or interactive model. |
 | শেখ হাসিনার প্রত্যর্পণ ও বাংলাদেশ-ভারত সম্পর্ক: আন্তর্জাতিক আইন, সার্বভৌমত্ব ও কূটনৈতিক দায়বদ্ধতা | East Bengal Renaissance (state and politics; diplomatic analysis) | Bangla (bilingual title) | Published | Build and editorial checks succeeded; live Bengali page, article index, static treaty table and 15 numbered sources verified; qualified legal analysis linked to the existing foreign-policy research track. No new observatory or interactive model. |
