@@ -6,6 +6,7 @@ Keep drafts outside this public repository until they are suitable for public vi
 
 | Title | Destination | Language | Stage | Next action |
 | --- | --- | --- | --- | --- |
+| ১,৪০০ না ৮৪৩: জুলাইয়ের মৃত্যুর হিসাব কীভাবে পড়ব | East Bengal Renaissance (রাষ্ট্র ও রাজনীতি; দাবি যাচাই) | Bangla | Submitted | First entry of the claim-check page (claim-checks.html); check build and live page. Inu judgment quotations remain unverified. |
 | মিম্বর যখন নারীর শরীর মাপে | East Bengal Renaissance (সমাজ, ধর্ম ও চিন্তা; মতামত) | Bangla | Submitted | Source validated; 23 numbered notes, verified MICS denominators and attribution; check build and live page. No new fieldwork, tracker, schedule or interactive model. |
 | শেখ হাসিনার প্রত্যর্পণ ও বাংলাদেশ-ভারত সম্পর্ক: আন্তর্জাতিক আইন, সার্বভৌমত্ব ও কূটনৈতিক দায়বদ্ধতা | East Bengal Renaissance (state and politics; diplomatic analysis) | Bangla (bilingual title) | Published | Build and editorial checks succeeded; live Bengali page, article index, static treaty table and 15 numbered sources verified; qualified legal analysis linked to the existing foreign-policy research track. No new observatory or interactive model. |
 | স্বাধীন বাংলাদেশের পররাষ্ট্রনীতি, আন্তর্জাতিক চুক্তি ও আধিপত্যের রাজনৈতিক অর্থনীতি (১৯৭২–২০২৬) | East Bengal Renaissance / Integrated Research Observatory (state, law and democracy) | Bangla (bilingual title) | Submitted | Selected 37-event public-document pilot; 36 sources, two hypothetical models and CSV; verify build and live. No new observatory, tracker, fieldwork or schedule. |
