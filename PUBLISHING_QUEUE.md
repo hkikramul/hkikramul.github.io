@@ -126,3 +126,5 @@ Archive review is a continuing editorial task: published work is reviewed in top
 | জ্ঞানচর্চায় পিতৃতন্ত্র: নারীর বুদ্ধিবৃত্তিক শ্রম, একাডেমিক ক্ষমতা ও প্রাতিষ্ঠানিক জবাবদিহির সংকট | East Bengal Renaissance — Integrated Research Observatory | Bangla (bilingual title) | Published (source) | Verify build and live article; proposed research only; protect testimonial anonymity. |
 
 | আমরা ও তারা: আদিম গোষ্ঠীবদ্ধতা থেকে ধর্ম, বর্ণ, জাতি ও পরিচয়ের রাজনৈতিক অর্থনীতি | East Bengal Renaissance — Integrated Research Observatory (related analysis) | Bangla (bilingual title) | Published (source) | Verify build and live article; maintain evidence/interpretation distinctions and accessible cluster comparison. |
+
+| বহিঃশত্রু নির্মাণের রাজনীতি: পাকিস্তান থেকে বাংলাদেশ, হিন্দু জাতীয়তাবাদ ও দক্ষিণ এশিয়ার ভূরাজনৈতিক ভবিষ্যৎ | East Bengal Renaissance | Bangla (bilingual title) | Published (source) | Verify deployment; 1947–December 2026 selective documentary analysis, static charts, two licensed photos; enemy replacement remains an untested hypothesis. |
